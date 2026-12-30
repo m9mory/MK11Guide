@@ -37,6 +37,16 @@ struct FighterListView: View {
                 FighterDetailView(fighter: fighter)
             }
             .searchable(text: $searchText, prompt: "Поиск бойца")
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) {
+                    NavigationLink {
+                        SettingsView()
+                    } label: {
+                        Image(systemName: "gearshape")
+                    }
+                    .accessibilityLabel("Настройки")
+                }
+            }
         }
         .preferredColorScheme(.dark)
     }
@@ -177,6 +187,16 @@ struct FighterDetailView: View {
 
 struct FatalityCard: View {
     let fatality: Fatality
+    @AppStorage("controllerPlatform") private var platformRawValue = ControllerPlatform.xbox.rawValue
+    @State private var copied = false
+
+    private var platform: ControllerPlatform {
+        ControllerPlatform(rawValue: platformRawValue) ?? .xbox
+    }
+
+    private var displayedSequence: String {
+        InputNotation.display(fatality.sequence, for: platform)
+    }
     @State private var copied = false
 
     var body: some View {
@@ -201,13 +221,13 @@ struct FatalityCard: View {
             }
             .foregroundStyle(.secondary)
 
-            Text(fatality.sequence)
+            Text(displayedSequence)
                 .font(.system(.title3, design: .rounded).weight(.bold))
                 .foregroundStyle(.white)
                 .padding(.vertical, 6)
 
             Button {
-                UIPasteboard.general.string = fatality.sequence
+                UIPasteboard.general.string = displayedSequence
                 copied = true
                 DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) { copied = false }
             } label: {
@@ -232,6 +252,16 @@ struct FatalityCard: View {
 
 struct ComboCard: View {
     let combo: Combo
+    @AppStorage("controllerPlatform") private var platformRawValue = ControllerPlatform.xbox.rawValue
+    @State private var copied = false
+
+    private var platform: ControllerPlatform {
+        ControllerPlatform(rawValue: platformRawValue) ?? .xbox
+    }
+
+    private var displayedSequence: String {
+        InputNotation.display(combo.sequence, for: platform)
+    }
     @State private var copied = false
 
     var body: some View {
@@ -248,7 +278,7 @@ struct ComboCard: View {
                     .background(difficultyColor.opacity(0.28), in: Capsule())
                     .foregroundStyle(.white)
             }
-            Text(combo.sequence)
+            Text(displayedSequence)
                 .font(.system(.body, design: .rounded).weight(.semibold))
                 .foregroundStyle(.white)
                 .padding(.vertical, 2)
@@ -259,7 +289,7 @@ struct ComboCard: View {
                     .foregroundStyle(.secondary)
                 Spacer()
                 Button {
-                    UIPasteboard.general.string = combo.sequence
+                    UIPasteboard.general.string = displayedSequence
                     copied = true
                     DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) { copied = false }
                 } label: {
@@ -349,3 +379,5 @@ struct RemoteImageView: View {
             .foregroundStyle(.secondary)
     }
 }
+
+

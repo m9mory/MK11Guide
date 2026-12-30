@@ -91,3 +91,56 @@ final class DataStore: ObservableObject {
         }
     }
 }
+
+enum ControllerPlatform: String, CaseIterable, Identifiable {
+    case xbox
+    case playStation
+
+    var id: String { rawValue }
+
+    var title: String {
+        switch self {
+        case .xbox: return "Xbox"
+        case .playStation: return "PlayStation"
+        }
+    }
+
+    func buttonLabel(for notation: String) -> String {
+        switch self {
+        case .xbox:
+            switch notation {
+            case "1": return "X"
+            case "2": return "Y"
+            case "3": return "A"
+            case "4": return "B"
+            default: return notation
+            }
+        case .playStation:
+            switch notation {
+            case "1": return "□"
+            case "2": return "△"
+            case "3": return "×"
+            case "4": return "○"
+            default: return notation
+            }
+        }
+    }
+}
+
+enum InputNotation {
+    static func display(_ sequence: String, for platform: ControllerPlatform) -> String {
+        var result = sequence
+        for (word, arrow) in [("Right", "→"), ("Left", "←"), ("Up", "↑"), ("Down", "↓")] {
+            result = result.replacingOccurrences(of: word, with: arrow, options: .caseInsensitive)
+        }
+        for number in ["1", "2", "3", "4"] {
+            let pattern = "(?<![0-9])\\(number)(?![0-9])"
+            result = result.replacingOccurrences(
+                of: pattern,
+                with: platform.buttonLabel(for: number),
+                options: .regularExpression
+            )
+        }
+        return result
+    }
+}
