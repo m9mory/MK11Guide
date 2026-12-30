@@ -134,7 +134,7 @@ enum InputNotation {
             result = result.replacingOccurrences(of: word, with: arrow, options: .caseInsensitive)
         }
         for number in ["1", "2", "3", "4"] {
-            let pattern = "(?<![0-9])\\(number)(?![0-9])"
+            let pattern = "(?<![0-9])\(number)(?![0-9])"
             result = result.replacingOccurrences(
                 of: pattern,
                 with: platform.buttonLabel(for: number),
@@ -144,3 +144,4 @@ enum InputNotation {
         return result
     }
 }
+

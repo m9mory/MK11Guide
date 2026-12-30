@@ -24,7 +24,7 @@ struct SettingsView: View {
                 }
 
                 Section("Кнопки ввода") {
-                    ForEach(["1", "2", "3", "4"], id: \\.self) { notation in
+                    ForEach(["1", "2", "3", "4"], id: \.self) { notation in
                         HStack {
                             Text(notation)
                                 .foregroundStyle(.secondary)
@@ -48,3 +48,4 @@ struct SettingsView: View {
         .preferredColorScheme(.dark)
     }
 }
+
