@@ -197,7 +197,6 @@ struct FatalityCard: View {
     private var displayedSequence: String {
         InputNotation.display(fatality.sequence, for: platform)
     }
-    @State private var copied = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
@@ -262,7 +261,6 @@ struct ComboCard: View {
     private var displayedSequence: String {
         InputNotation.display(combo.sequence, for: platform)
     }
-    @State private var copied = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
@@ -379,6 +377,7 @@ struct RemoteImageView: View {
             .foregroundStyle(.secondary)
     }
 }
+
 
 
 
