@@ -20,6 +20,8 @@ targets:
     sources:
       - path: MortalKombat11Guide/Sources
       - path: MortalKombat11Guide/Resources
+        excludes:
+          - LaunchScreen.storyboard
         buildPhase: resources
     info:
       path: MortalKombat11Guide/Info.plist
@@ -39,3 +41,4 @@ targets:
         CODE_SIGN_STYLE: Manual
         CODE_SIGN_IDENTITY: ""
         TARGETED_DEVICE_FAMILY: "1"
+
