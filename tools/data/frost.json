@@ -1,0 +1,392 @@
+{
+ "slug": "frost",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "Blade Spin",
+    "href": "move/mortal-kombat-11-special-move/blade-spin",
+    "tokens": [
+     "down",
+     "right",
+     "plus",
+     "button_2",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Core Discharge",
+    "href": "move/mortal-kombat-11-special-move/core-discharge",
+    "tokens": [
+     "down",
+     "left",
+     "plus",
+     "button_2",
+     "down",
+     "left",
+     "plus",
+     "button_2",
+     "left",
+     "down",
+     "left",
+     "plus",
+     "button_2",
+     "right"
+    ]
+   },
+   {
+    "name": "Cyber-Head",
+    "href": "move/mortal-kombat-11-special-move/cyber-head",
+    "tokens": [
+     "down",
+     "left",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Fatal Blow",
+    "href": "move/mortal-kombat-11-special-move/fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "Arctic Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/arctic-strike",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Blade Lunge",
+    "href": "move/mortal-kombat-11-basic-attacks/blade-lunge",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Chest Cold",
+    "href": "move/mortal-kombat-11-basic-attacks/chest-cold",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Chin Breaker",
+    "href": "move/mortal-kombat-11-basic-attacks/chin-breaker",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Cold Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/cold-punch",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Core Burst (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/core-burst",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Frigid Palm",
+    "href": "move/mortal-kombat-11-basic-attacks/frigid-palm",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Frosted Uppercut",
+    "href": "move/mortal-kombat-11-basic-attacks/frosted-uppercut",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Headbutt",
+    "href": "move/mortal-kombat-11-basic-attacks/headbutt",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Hinged Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/hinged-kick",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Hop Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/hop-kick",
+    "tokens": [
+     "up",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hop Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/hop-punch",
+    "tokens": [
+     "up",
+     "button_1",
+     "or",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Ice Spike (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/ice-spike",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Icy Maul",
+    "href": "move/mortal-kombat-11-basic-attacks/icy-maul",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump 1",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-1",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Jump 2",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-2",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-kick",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Polar Pound",
+    "href": "move/mortal-kombat-11-basic-attacks/polar-pound",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Serrated",
+    "href": "move/mortal-kombat-11-basic-attacks/serrated",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Strong Step",
+    "href": "move/mortal-kombat-11-basic-attacks/strong-step",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "Avalanche",
+    "href": "move/mortal-kombat-11-kombo-attacks/avalanche",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Blizzard",
+    "href": "move/mortal-kombat-11-kombo-attacks/blizzard",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Blood Sweat and Circuits",
+    "href": "move/mortal-kombat-11-kombo-attacks/blood-sweat-circuits",
+    "tokens": [
+     "button_1",
+     "button_3",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Freezer Burn",
+    "href": "move/mortal-kombat-11-kombo-attacks/freezer-burn",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Freezing Point",
+    "href": "move/mortal-kombat-11-kombo-attacks/freezing-point",
+    "tokens": [
+     "button_3",
+     "button_4",
+     "button_4",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Frozen in Time",
+    "href": "move/mortal-kombat-11-kombo-attacks/frozen-time",
+    "tokens": [
+     "button_1",
+     "button_3",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Ice-Olated",
+    "href": "move/mortal-kombat-11-kombo-attacks/ice-olated",
+    "tokens": [
+     "button_4",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Icy Tomb",
+    "href": "move/mortal-kombat-11-kombo-attacks/icy-tomb",
+    "tokens": [
+     "button_3",
+     "button_4",
+     "button_4"
+    ]
+   },
+   {
+    "name": "No Humility",
+    "href": "move/mortal-kombat-11-kombo-attacks/no-humility",
+    "tokens": [
+     "button_2",
+     "button_2",
+     "button_3"
+    ]
+   },
+   {
+    "name": "One True Warrioress",
+    "href": "move/mortal-kombat-11-kombo-attacks/one-true-warrioress",
+    "tokens": [
+     "button_2",
+     "button_2",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Out Cold",
+    "href": "move/mortal-kombat-11-kombo-attacks/out-cold",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_2",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Power-Hungry Kunoichi",
+    "href": "move/mortal-kombat-11-kombo-attacks/power-hungry-kunoichi",
+    "tokens": [
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Reborn",
+    "href": "move/mortal-kombat-11-kombo-attacks/reborn",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_2",
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Seeking Control",
+    "href": "move/mortal-kombat-11-kombo-attacks/seeking-control",
+    "tokens": [
+     "button_1",
+     "button_3"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Ice Sculpture (Klose) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/ice-sculpture",
+    "tokens": [
+     "left",
+     "right",
+     "down",
+     "button_1"
+    ]
+   }
+  ]
+ }
+}

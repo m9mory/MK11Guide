@@ -1,0 +1,460 @@
+{
+ "slug": "kollector",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "Damned Bola",
+    "href": "move/mortal-kombat-11-special-move/damned-bola",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_4",
+     "button_hold_4",
+     "down",
+     "down",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Demonic Mace",
+    "href": "move/mortal-kombat-11-special-move/demonic-mace",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_2",
+     "button_hold_2",
+     "down",
+     "down",
+     "right",
+     "right",
+     "or",
+     "left",
+     "left"
+    ]
+   },
+   {
+    "name": "Fatal Blow",
+    "href": "move/mortal-kombat-11-special-move/donation-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Relic Absorb",
+    "href": "move/mortal-kombat-11-special-move/relic-absorb",
+    "tokens": [
+     "down",
+     "left",
+     "plus",
+     "button_4",
+     "button_interact"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Bloody Nails",
+    "href": "move/mortal-kombat-11-basic-attacks/bloody-nails",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Claw Swipe",
+    "href": "move/mortal-kombat-11-basic-attacks/claw-swipe",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Death Spin",
+    "href": "move/mortal-kombat-11-basic-attacks/death-spin",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Flailing Mace (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/flailing-mace",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Hop Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/hop-kick",
+    "tokens": [
+     "up",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hop Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/hop-punch",
+    "tokens": [
+     "up",
+     "button_1",
+     "or",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump 1",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-1",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Jump 2",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-2",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-kick",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Knee Breaker",
+    "href": "move/mortal-kombat-11-basic-attacks/knee-breaker",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Korrupted Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/korrupted-kick",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Lantern Burst",
+    "href": "move/mortal-kombat-11-basic-attacks/lantern-burst",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Lantern Slam",
+    "href": "move/mortal-kombat-11-basic-attacks/lantern-slam",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Leg Check",
+    "href": "move/mortal-kombat-11-basic-attacks/leg-check",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Low Mace",
+    "href": "move/mortal-kombat-11-basic-attacks/low-mace",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Mace Drop",
+    "href": "move/mortal-kombat-11-basic-attacks/mace-drop",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Malice Mace",
+    "href": "move/mortal-kombat-11-basic-attacks/malice-mace",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Raising Hell",
+    "href": "move/mortal-kombat-11-basic-attacks/raising-hell",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Rising Claws",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-claws",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Rising Flames (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-flames",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Sickle Slice",
+    "href": "move/mortal-kombat-11-basic-attacks/sickle-slice",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Tax Burden",
+    "href": "move/mortal-kombat-11-basic-attacks/tax-burden",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Toward Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/toward-throw",
+    "tokens": [
+     "button_grab",
+     "plus",
+     "right",
+     "or",
+     "right",
+     "plus",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "Blood Money",
+    "href": "move/mortal-kombat-11-kombo-attacks/blood-money",
+    "tokens": [
+     "button_1",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Debt is Paid",
+    "href": "move/mortal-kombat-11-kombo-attacks/debt-paid",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_2",
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Greed",
+    "href": "move/mortal-kombat-11-kombo-attacks/greed",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_3",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Lie and Cheat",
+    "href": "move/mortal-kombat-11-kombo-attacks/lie-cheat",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Mine Mine Mine",
+    "href": "move/mortal-kombat-11-kombo-attacks/mine-mine-mine",
+    "tokens": [
+     "button_2",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "No Collateral",
+    "href": "move/mortal-kombat-11-kombo-attacks/no-collateral",
+    "tokens": [
+     "button_4",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Paid in Full",
+    "href": "move/mortal-kombat-11-kombo-attacks/paid-full",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Pillaged",
+    "href": "move/mortal-kombat-11-kombo-attacks/pillaged",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Play for Souls",
+    "href": "move/mortal-kombat-11-kombo-attacks/play-souls",
+    "tokens": [
+     "button_2",
+     "button_1",
+     "plus",
+     "button_3",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Price to Pay",
+    "href": "move/mortal-kombat-11-kombo-attacks/price-pay",
+    "tokens": [
+     "button_1",
+     "button_3",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Ravages of Time",
+    "href": "move/mortal-kombat-11-kombo-attacks/ravages-time",
+    "tokens": [
+     "button_4",
+     "button_4",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Slice and Dice",
+    "href": "move/mortal-kombat-11-kombo-attacks/slice-dice",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_2",
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Take and Deny",
+    "href": "move/mortal-kombat-11-kombo-attacks/take-deny",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3",
+     "button_1",
+     "button_2",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Take it All",
+    "href": "move/mortal-kombat-11-kombo-attacks/take-all",
+    "tokens": [
+     "button_3",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Taxed",
+    "href": "move/mortal-kombat-11-kombo-attacks/taxed",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_2",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "The Enforcer",
+    "href": "move/mortal-kombat-11-kombo-attacks/enforcer",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_2"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "For the Kollection (Klose) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/kollection-klose-fatality",
+    "tokens": [
+     "down",
+     "down",
+     "down",
+     "down",
+     "button_4"
+    ]
+   }
+  ]
+ }
+}

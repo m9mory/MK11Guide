@@ -1,0 +1,482 @@
+{
+ "slug": "joker",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "Batsy Pew Pew",
+    "href": "move/mortal-kombat-11-special-move/batsy-pew-pew",
+    "tokens": [
+     "left",
+     "right",
+     "button_3",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Batsy-Poo",
+    "href": "move/mortal-kombat-11-special-move/batsy-poo",
+    "tokens": [
+     "left",
+     "right",
+     "button_1",
+     "button_hold_1",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Birdboy Beatdown",
+    "href": "move/mortal-kombat-11-special-move/birdboy-beatdown",
+    "tokens": [
+     "left",
+     "right",
+     "button_2",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "CCDDEGEC",
+    "href": "move/mortal-kombat-11-special-move/ccddegec",
+    "tokens": [
+     "left",
+     "right",
+     "button_4",
+     "button_hold_4",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Close Jumping Jester",
+    "href": "move/mortal-kombat-11-special-move/close-jumping-jester",
+    "tokens": [
+     "down",
+     "left",
+     "button_1",
+     "left",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Far Jumping Jester",
+    "href": "move/mortal-kombat-11-special-move/far-jumping-jester",
+    "tokens": [
+     "down",
+     "left",
+     "button_1",
+     "right",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Getting Lit",
+    "href": "move/mortal-kombat-11-special-move/getting-lit",
+    "tokens": [
+     "down",
+     "left",
+     "button_3",
+     "button_hold_3",
+     "button_interact"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "(Air) Breakaway",
+    "href": "move/mortal-kombat-11-basic-attacks/air-breakaway",
+    "tokens": [
+     "down",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Astaire Step (Get Up/Flawless Block)",
+    "href": "move/mortal-kombat-11-basic-attacks/astaire-step-get-flawless-block",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Big Finish",
+    "href": "move/mortal-kombat-11-basic-attacks/big-finish",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Chuck Chapp Lyn",
+    "href": "move/mortal-kombat-11-basic-attacks/chuck-chapp-lyn",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Clown Shoes",
+    "href": "move/mortal-kombat-11-basic-attacks/clown-shoes",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Ehh",
+    "href": "move/mortal-kombat-11-basic-attacks/ehh",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Flying Clown",
+    "href": "move/mortal-kombat-11-basic-attacks/flying-clown",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "FOOOOOORE (Get Up/Flawless Block)",
+    "href": "move/mortal-kombat-11-basic-attacks/foooooore-get-flawless-block",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Fritz Slam (Hop Attack)",
+    "href": "move/mortal-kombat-11-basic-attacks/fritz-slam-hop-attack",
+    "tokens": [
+     "up",
+     "plus",
+     "button_1",
+     "or",
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Fritz Trip",
+    "href": "move/mortal-kombat-11-basic-attacks/fritz-trip",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Full Swing",
+    "href": "move/mortal-kombat-11-basic-attacks/full-swing",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Getup Backward Roll",
+    "href": "move/mortal-kombat-11-basic-attacks/getup-backward-roll",
+    "tokens": [
+     "left",
+     "plus",
+     "button_stance"
+    ]
+   },
+   {
+    "name": "Getup Forward Roll",
+    "href": "move/mortal-kombat-11-basic-attacks/getup-forward-roll",
+    "tokens": [
+     "right",
+     "plus",
+     "button_stance"
+    ]
+   },
+   {
+    "name": "Joking Jab",
+    "href": "move/mortal-kombat-11-basic-attacks/joking-jab",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Kard Trick",
+    "href": "move/mortal-kombat-11-basic-attacks/kard-trick",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Kurb Stomp",
+    "href": "move/mortal-kombat-11-basic-attacks/kurb-stomp",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Laughing Lunge",
+    "href": "move/mortal-kombat-11-basic-attacks/laughing-lunge",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Rise Up",
+    "href": "move/mortal-kombat-11-basic-attacks/rise",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Silly Sidestep",
+    "href": "move/mortal-kombat-11-basic-attacks/silly-sidestep",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Ta-Da (Hop Attack)",
+    "href": "move/mortal-kombat-11-basic-attacks/ta-da-hop-attack",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3",
+     "or",
+     "up",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "The Joker Poker",
+    "href": "move/mortal-kombat-11-basic-attacks/joker-poker",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Toward Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/toward-throw",
+    "tokens": [
+     "right",
+     "plus",
+     "button_grab",
+     "or",
+     "right",
+     "plus",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Vaudeville Hook",
+    "href": "move/mortal-kombat-11-basic-attacks/vaudeville-hook",
+    "tokens": [
+     "button_1"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "Anarchy In The Air",
+    "href": "move/mortal-kombat-11-kombo-attacks/anarchy-air",
+    "tokens": [
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Calmed By Chaos",
+    "href": "move/mortal-kombat-11-kombo-attacks/calmed-chaos",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Clown Prince",
+    "href": "move/mortal-kombat-11-kombo-attacks/clown-prince",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Grand Entrance",
+    "href": "move/mortal-kombat-11-kombo-attacks/grand-entrance",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Harlequin Of Hate",
+    "href": "move/mortal-kombat-11-kombo-attacks/harlequin-hate",
+    "tokens": [
+     "button_2",
+     "button_1",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Have A Laugh",
+    "href": "move/mortal-kombat-11-kombo-attacks/have-laugh",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1",
+     "button_4",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jester Of Genocide",
+    "href": "move/mortal-kombat-11-kombo-attacks/jester-genocide",
+    "tokens": [
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Joke's On You",
+    "href": "move/mortal-kombat-11-kombo-attacks/jokes-you",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_2",
+     "button_4"
+    ]
+   },
+   {
+    "name": "One Bad Day",
+    "href": "move/mortal-kombat-11-kombo-attacks/one-bad-day",
+    "tokens": [
+     "button_1",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Pale Moonlight",
+    "href": "move/mortal-kombat-11-kombo-attacks/pale-moonlight",
+    "tokens": [
+     "button_2",
+     "button_1",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Power Of Laughter",
+    "href": "move/mortal-kombat-11-kombo-attacks/power-laughter",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Show's Over",
+    "href": "move/mortal-kombat-11-kombo-attacks/shows-over",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Super Sanity",
+    "href": "move/mortal-kombat-11-kombo-attacks/super-sanity",
+    "tokens": [
+     "button_1",
+     "button_2",
+     "button_2"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Party Pooper (Mid) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/party-pooper-mid-fatality",
+    "tokens": [
+     "down",
+     "right",
+     "left",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Playful Puppet (Brutality)",
+    "href": "move/mortal-kombat-11-finishing-moves/playful-puppet",
+    "tokens": [
+     "down",
+     "left",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Pop Goes The Mortal (Mid) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/pop-goes-mortal-mid-fatality",
+    "tokens": [
+     "left",
+     "down",
+     "left",
+     "button_1"
+    ]
+   },
+   {
+    "name": "SMILE (Fatal Blow)",
+    "href": "move/mortal-kombat-11-finishing-moves/smile-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block",
+     "button_stance",
+     "plus",
+     "button_block",
+     "left",
+     "left",
+     "or",
+     "right",
+     "right"
+    ]
+   }
+  ]
+ }
+}

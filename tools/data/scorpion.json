@@ -1,0 +1,378 @@
+{
+ "slug": "scorpion",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "(Air) Demon Slam",
+    "href": "move/mortal-kombat-11-special-move/air-demon-slam",
+    "tokens": [
+     "jump",
+     "down",
+     "plus",
+     "button_grab",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "(Air) Hell Port",
+    "href": "move/mortal-kombat-11-special-move/air-hell-port",
+    "tokens": [
+     "jump",
+     "down",
+     "left",
+     "plus",
+     "button_3",
+     "hold_down",
+     "or",
+     "hold_right",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Fatal Blow",
+    "href": "move/mortal-kombat-11-special-move/get-over-here-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Hell Port",
+    "href": "move/mortal-kombat-11-special-move/hell-port",
+    "tokens": [
+     "down",
+     "left",
+     "plus",
+     "button_3",
+     "hold_down",
+     "or",
+     "hold_right",
+     "button_interact"
+    ]
+   }
+  ],
+  "Variation B Moves": [
+   {
+    "name": "Death Spear Kombo",
+    "href": "move/mortal-kombat-11-variation-b-mov/death-spear-kombo",
+    "tokens": [
+     "button_2",
+     "button_1",
+     "button_2",
+     "plus",
+     "button_4"
+    ]
+   }
+  ],
+  "Variation C Moves": [
+   {
+    "name": "Demon Breath",
+    "href": "move/mortal-kombat-11-variation-c-mov/demon-breath",
+    "tokens": [
+     "down",
+     "right",
+     "plus",
+     "button_3"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Flick Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/flick-kick",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Flip Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/flip-kick",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Gut Slice",
+    "href": "move/mortal-kombat-11-basic-attacks/gut-slice",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Hinge Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/hinge-kick",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Hop Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/corkscrew-kick-quick-jumping-att",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hop Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/spear-stab-quick-jumping-attack",
+    "tokens": [
+     "up",
+     "plus",
+     "button_1",
+     "or",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump 1",
+    "href": "move/mortal-kombat-11-basic-attacks/hell-hook",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Jump 2",
+    "href": "move/mortal-kombat-11-basic-attacks/straight-stab",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/devil-kick",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Low Jab",
+    "href": "move/mortal-kombat-11-basic-attacks/low-jab",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Quick Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/quick-kick",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Rising Blade (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-blade-get-attack",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Rising Cut",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-cut",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Rising Spear",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-spear",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Shin Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/shin-strike",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Side Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/side-strike",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Spear Slice (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/spear-slice-get-attack",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Specter Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/specter-strike",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Step Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/step-kick",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Straight Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/straight-punch",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Sweep",
+    "href": "move/mortal-kombat-11-basic-attacks/sweep",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "The Damned",
+    "href": "move/mortal-kombat-11-kombo-attacks/damned",
+    "tokens": [
+     "button_1",
+     "button_1"
+    ]
+   },
+   {
+    "name": "The Killing",
+    "href": "move/mortal-kombat-11-kombo-attacks/killing",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_4",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Torment",
+    "href": "move/mortal-kombat-11-kombo-attacks/torment",
+    "tokens": [
+     "button_1",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Banished",
+    "href": "move/mortal-kombat-11-kombo-attacks/banished",
+    "tokens": [
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Dark Soul",
+    "href": "move/mortal-kombat-11-kombo-attacks/dark-soul",
+    "tokens": [
+     "button_2",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Eternal Vengeance",
+    "href": "move/mortal-kombat-11-kombo-attacks/eternal-vengeance",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Falling Ashes",
+    "href": "move/mortal-kombat-11-kombo-attacks/falling-ashes",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Haunted",
+    "href": "move/mortal-kombat-11-kombo-attacks/haunted",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_4",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Inner Demon",
+    "href": "move/mortal-kombat-11-kombo-attacks/inner-demon",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4",
+     "button_2"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Chain Reaction (Mid) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/chain-reaction-mid",
+    "tokens": [
+     "down",
+     "right",
+     "left",
+     "button_2"
+    ]
+   }
+  ]
+ }
+}

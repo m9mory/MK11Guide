@@ -1,0 +1,508 @@
+{
+ "slug": "rambo",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "Far Whip Trap",
+    "href": "move/mortal-kombat-11-special-move/far-whip-trap",
+    "tokens": [
+     "down",
+     "left",
+     "button_4",
+     "right"
+    ]
+   },
+   {
+    "name": "Hunting Bow",
+    "href": "move/mortal-kombat-11-special-move/hunting-bow",
+    "tokens": [
+     "down",
+     "left",
+     "button_2",
+     "down",
+     "down",
+     "button_hold_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Leopard Krawl",
+    "href": "move/mortal-kombat-11-special-move/leopard-krawl",
+    "tokens": [
+     "left",
+     "right",
+     "button_4",
+     "right",
+     "button_4",
+     "button_1",
+     "button_2",
+     "down",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Lone Wolf (Fatal Blow)",
+    "href": "move/mortal-kombat-11-special-move/lone-wolf-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Snare Trap",
+    "href": "move/mortal-kombat-11-special-move/snare-trap",
+    "tokens": [
+     "down",
+     "left",
+     "button_3",
+     "button_interact"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "(Air) Breakaway",
+    "href": "move/mortal-kombat-11-basic-attacks/air-breakaway",
+    "tokens": [
+     "down",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Air Raid",
+    "href": "move/mortal-kombat-11-basic-attacks/air-raid",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Backward Getup Roll",
+    "href": "move/mortal-kombat-11-basic-attacks/backward-getup-roll",
+    "tokens": [
+     "left",
+     "plus",
+     "button_stance"
+    ]
+   },
+   {
+    "name": "Basic Training",
+    "href": "move/mortal-kombat-11-basic-attacks/basic-training",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Bloody Knuckles",
+    "href": "move/mortal-kombat-11-basic-attacks/bloody-knuckles",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Boot Bash",
+    "href": "move/mortal-kombat-11-basic-attacks/boot-bash",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Bow Slam (Hop Attack)",
+    "href": "move/mortal-kombat-11-basic-attacks/bow-slam-hop-attack",
+    "tokens": [
+     "up",
+     "button_1",
+     "or",
+     "up",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Brutal Boots",
+    "href": "move/mortal-kombat-11-basic-attacks/brutal-boots",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Deep Cuts",
+    "href": "move/mortal-kombat-11-basic-attacks/deep-cuts",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Double Down",
+    "href": "move/mortal-kombat-11-basic-attacks/double-down",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Drop Kick (Hop Attack)",
+    "href": "move/mortal-kombat-11-basic-attacks/drop-kick-hop-attack",
+    "tokens": [
+     "up",
+     "button_3",
+     "or",
+     "up",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Fist Of Glory",
+    "href": "move/mortal-kombat-11-basic-attacks/fist-glory",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Gut Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/gut-punch",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "KA-BAR Slash",
+    "href": "move/mortal-kombat-11-basic-attacks/ka-bar-slash",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Knockout Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/knockout-punch",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Lieutenant Drop",
+    "href": "move/mortal-kombat-11-basic-attacks/lieutenant-drop",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Low Blow",
+    "href": "move/mortal-kombat-11-basic-attacks/low-blow",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Nose Buster",
+    "href": "move/mortal-kombat-11-basic-attacks/nose-buster",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Quick Detonation (Get Up/Flawless Block)",
+    "href": "move/mortal-kombat-11-basic-attacks/quick-detonation-get-flawless-bl",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Recon Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/recon-kick",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Rising KA-BAR",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-ka-bar",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Service Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/service-strike",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Steel Toe",
+    "href": "move/mortal-kombat-11-basic-attacks/steel-toe",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Survival Sweep",
+    "href": "move/mortal-kombat-11-basic-attacks/survival-sweep",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Swinging Bow (Get Up/Flawless Block)",
+    "href": "move/mortal-kombat-11-basic-attacks/swinging-bow-get-flawless-block",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "Blood Trail",
+    "href": "move/mortal-kombat-11-kombo-attacks/blood-trail",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Civilian Life",
+    "href": "move/mortal-kombat-11-kombo-attacks/civilian-life",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Code Of Honor",
+    "href": "move/mortal-kombat-11-kombo-attacks/code-honor",
+    "tokens": [
+     "button_1",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Day By Day",
+    "href": "move/mortal-kombat-11-kombo-attacks/day-day",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Deadly Boondocks",
+    "href": "move/mortal-kombat-11-kombo-attacks/deadly-boondocks",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Diddy-Bopping",
+    "href": "move/mortal-kombat-11-kombo-attacks/diddy-bopping",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_2",
+     "button_4"
+    ]
+   },
+   {
+    "name": "First Blood",
+    "href": "move/mortal-kombat-11-kombo-attacks/first-blood",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "I'd Die For It!",
+    "href": "move/mortal-kombat-11-kombo-attacks/id-die-it",
+    "tokens": [
+     "button_2",
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "I'll Give You A War",
+    "href": "move/mortal-kombat-11-kombo-attacks/ill-give-you-war",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Lethal Tactics",
+    "href": "move/mortal-kombat-11-kombo-attacks/lethal-tactics",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Mad Minute",
+    "href": "move/mortal-kombat-11-kombo-attacks/mad-minute",
+    "tokens": [
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Mission Accomplished",
+    "href": "move/mortal-kombat-11-kombo-attacks/mission-accomplished",
+    "tokens": [
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Most Ricky-Tick",
+    "href": "move/mortal-kombat-11-kombo-attacks/most-ricky-tick",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1",
+     "button_4"
+    ]
+   },
+   {
+    "name": "No More POWs",
+    "href": "move/mortal-kombat-11-kombo-attacks/no-more-pows",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_2",
+     "button_1"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Demolition Man (Mid) (Friendship)",
+    "href": "move/mortal-kombat-11-finishing-moves/demolition-man-mid-friendship",
+    "tokens": [
+     "right",
+     "left",
+     "right",
+     "left",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Parrilla Thrilla (Close)",
+    "href": "move/mortal-kombat-11-finishing-moves/parrilla-thrilla-close",
+    "tokens": [
+     "down",
+     "right",
+     "down",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Silenced (Brutality)",
+    "href": "move/mortal-kombat-11-finishing-moves/silenced-brutality",
+    "tokens": [
+     "right",
+     "plus",
+     "button_grab",
+     "or",
+     "right",
+     "plus",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Splitting Headache (Brutality)",
+    "href": "move/mortal-kombat-11-finishing-moves/splitting-headache-brutality",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Stage Fatality (Close)",
+    "href": "move/mortal-kombat-11-finishing-moves/stage-fatality-close",
+    "tokens": [
+     "down",
+     "down",
+     "left",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Straight To Valhalla (Far)",
+    "href": "move/mortal-kombat-11-finishing-moves/straight-valhalla-far",
+    "tokens": [
+     "left",
+     "right",
+     "down",
+     "button_1"
+    ]
+   }
+  ]
+ }
+}

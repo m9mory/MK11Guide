@@ -1,0 +1,528 @@
+{
+ "slug": "rain",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "(Air) Diving Quantum Slice",
+    "href": "move/mortal-kombat-11-special-move/air-diving-quantum-slice",
+    "tokens": [
+     "jump",
+     "left",
+     "right",
+     "button_3",
+     "down",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "(Air) Quantum Slice",
+    "href": "move/mortal-kombat-11-special-move/air-quantum-slice",
+    "tokens": [
+     "jump",
+     "left",
+     "right",
+     "button_3",
+     "button_interact",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Geyser Kick",
+    "href": "move/mortal-kombat-11-special-move/geyser-kick",
+    "tokens": [
+     "left",
+     "right",
+     "button_4",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Katar Toss",
+    "href": "move/mortal-kombat-11-special-move/katar-toss",
+    "tokens": [
+     "left",
+     "right",
+     "button_2",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Quantum Rift",
+    "href": "move/mortal-kombat-11-special-move/quantum-rift",
+    "tokens": [
+     "down",
+     "left",
+     "button_4",
+     "button_interact"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "(Air) Breakaway",
+    "href": "move/mortal-kombat-11-basic-attacks/air-breakaway",
+    "tokens": [
+     "down",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Backward Getup Roll",
+    "href": "move/mortal-kombat-11-basic-attacks/backward-getup-roll",
+    "tokens": [
+     "left",
+     "plus",
+     "button_stance"
+    ]
+   },
+   {
+    "name": "Downpour",
+    "href": "move/mortal-kombat-11-basic-attacks/downpour",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Edenian Step",
+    "href": "move/mortal-kombat-11-basic-attacks/edenian-step",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Edenian Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/edenian-strike",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Forward Getup Roll",
+    "href": "move/mortal-kombat-11-basic-attacks/forward-getup-roll",
+    "tokens": [
+     "right",
+     "plus",
+     "button_stance"
+    ]
+   },
+   {
+    "name": "Heavy Slice",
+    "href": "move/mortal-kombat-11-basic-attacks/heavy-slice",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Heavy Tide",
+    "href": "move/mortal-kombat-11-basic-attacks/heavy-tide",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Katar Kutter",
+    "href": "move/mortal-kombat-11-basic-attacks/katar-kutter",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Katar Lunge (Hop Attack)",
+    "href": "move/mortal-kombat-11-basic-attacks/katar-lunge-hop-attack",
+    "tokens": [
+     "up",
+     "button_1",
+     "or",
+     "up",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Katar Stab",
+    "href": "move/mortal-kombat-11-basic-attacks/katar-stab",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Katar Swipe (Get Up/Flawless Block)",
+    "href": "move/mortal-kombat-11-basic-attacks/katar-swipe-get-flawless-block",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Kickflip (Hop Attack)",
+    "href": "move/mortal-kombat-11-basic-attacks/kickflip-hop-attack",
+    "tokens": [
+     "up",
+     "button_3",
+     "or",
+     "up",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Low Chop",
+    "href": "move/mortal-kombat-11-basic-attacks/low-chop",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Low Tide",
+    "href": "move/mortal-kombat-11-basic-attacks/low-tide",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Power Blast",
+    "href": "move/mortal-kombat-11-basic-attacks/power-blast",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Quick Splash (Get Up/Flawless Block)",
+    "href": "move/mortal-kombat-11-basic-attacks/quick-splash-get-flawless-block",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Rising Spike",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-spike",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Royal Heel",
+    "href": "move/mortal-kombat-11-basic-attacks/royal-heel",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Shallow Break",
+    "href": "move/mortal-kombat-11-basic-attacks/shallow-break",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Spinning Blade",
+    "href": "move/mortal-kombat-11-basic-attacks/spinning-blade",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Straight Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/straight-punch",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Sweeping Prince",
+    "href": "move/mortal-kombat-11-basic-attacks/sweeping-prince",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Toward Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/toward-throw",
+    "tokens": [
+     "right",
+     "plus",
+     "button_grab",
+     "or",
+     "right",
+     "plus",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Tubular Toe",
+    "href": "move/mortal-kombat-11-basic-attacks/tubular-toe",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "Deadly Tsunami",
+    "href": "move/mortal-kombat-11-kombo-attacks/deadly-tsunami",
+    "tokens": [
+     "button_2",
+     "button_4",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Insatiable Prince",
+    "href": "move/mortal-kombat-11-kombo-attacks/insatiable-prince",
+    "tokens": [
+     "button_2",
+     "button_4",
+     "button_2",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Let's Get Krazy",
+    "href": "move/mortal-kombat-11-kombo-attacks/lets-get-krazy",
+    "tokens": [
+     "button_1",
+     "button_3",
+     "button_3"
+    ]
+   },
+   {
+    "name": "No Rain, No Gain",
+    "href": "move/mortal-kombat-11-kombo-attacks/no-rain-no-gain",
+    "tokens": [
+     "button_2",
+     "button_4",
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Prince Of Pain",
+    "href": "move/mortal-kombat-11-kombo-attacks/prince-pain",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1",
+     "plus",
+     "button_3",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Rain And Suffering",
+    "href": "move/mortal-kombat-11-kombo-attacks/rain-and-suffering",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Rain Or Shine",
+    "href": "move/mortal-kombat-11-kombo-attacks/rain-or-shine",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Rising Water",
+    "href": "move/mortal-kombat-11-kombo-attacks/rising-water",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Scandalous",
+    "href": "move/mortal-kombat-11-kombo-attacks/scandalous",
+    "tokens": [
+     "button_1",
+     "button_3",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Soggy Bottoms",
+    "href": "move/mortal-kombat-11-kombo-attacks/soggy-bottoms",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_4",
+     "hold_left"
+    ]
+   },
+   {
+    "name": "Thicker Than Water",
+    "href": "move/mortal-kombat-11-kombo-attacks/thicker-water",
+    "tokens": [
+     "button_1",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Thieves In Edenian Temple",
+    "href": "move/mortal-kombat-11-kombo-attacks/thieves-edenian-temple",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "What The Hail",
+    "href": "move/mortal-kombat-11-kombo-attacks/what-hail",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_4",
+     "button_hold_4"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Bubbling Up (Brutality)",
+    "href": "move/mortal-kombat-11-finishing-moves/bubbling-brutality",
+    "tokens": [
+     "left",
+     "right",
+     "button_2",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Eye-Solated (Anywhere)",
+    "href": "move/mortal-kombat-11-finishing-moves/eye-solated-anywhere",
+    "tokens": [
+     "left",
+     "right",
+     "left",
+     "downleft",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Far Rain Check (Fatal Blow)",
+    "href": "move/mortal-kombat-11-finishing-moves/far-rain-check-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block",
+     "plus",
+     "right"
+    ]
+   },
+   {
+    "name": "Power Washer (Close)",
+    "href": "move/mortal-kombat-11-finishing-moves/power-washer-close",
+    "tokens": [
+     "left",
+     "down",
+     "down",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Rain Check (Fatal Blow)",
+    "href": "move/mortal-kombat-11-finishing-moves/rain-check-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Royal Execution (Brutality)",
+    "href": "move/mortal-kombat-11-finishing-moves/royal-execution-brutality",
+    "tokens": [
+     "right",
+     "plus",
+     "button_grab",
+     "or",
+     "right",
+     "plus",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Sofishticated (Mid) (Friendship)",
+    "href": "move/mortal-kombat-11-finishing-moves/sofishticated-mid-friendship",
+    "tokens": [
+     "down",
+     "right",
+     "left",
+     "down",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Stage Fatality (Close)",
+    "href": "move/mortal-kombat-11-finishing-moves/stage-fatality-close",
+    "tokens": [
+     "right",
+     "left",
+     "down",
+     "down",
+     "button_3"
+    ]
+   }
+  ]
+ }
+}

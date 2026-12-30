@@ -1,0 +1,542 @@
+{
+ "slug": "sonya",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "Air Control",
+    "href": "move/mortal-kombat-11-special-move/air-control",
+    "tokens": [
+     "down",
+     "left",
+     "plus",
+     "button_2",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "(Air) Energy Rings",
+    "href": "move/mortal-kombat-11-special-move/air-energy-rings",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_1",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Ass Whooping",
+    "href": "move/mortal-kombat-11-special-move/ass-whooping",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_2",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Energy Rings",
+    "href": "move/mortal-kombat-11-special-move/energy-rings",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_1",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Fatal Blow",
+    "href": "move/mortal-kombat-11-special-move/die-already-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Leg Breaker",
+    "href": "move/mortal-kombat-11-special-move/leg-breaker",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_4",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Low Kounter",
+    "href": "move/mortal-kombat-11-special-move/low-kounter",
+    "tokens": [
+     "left",
+     "down",
+     "plus",
+     "button_3",
+     "button_interact"
+    ]
+   }
+  ],
+  "Variation B Moves": [
+   {
+    "name": "Summon B.U.D.-E. Turret",
+    "href": "move/mortal-kombat-11-variation-b-mov/summon-bud-e-turret",
+    "tokens": [
+     "down",
+     "left",
+     "plus",
+     "button_4"
+    ]
+   }
+  ],
+  "Variation C Moves": [
+   {
+    "name": "(Air) Downward Energy Rings",
+    "href": "move/mortal-kombat-11-variation-c-mov/air-downward-energy-rings",
+    "tokens": [
+     "down"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "Backflip Kick (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/backflip-kick-get-attack",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Bo Bash",
+    "href": "move/mortal-kombat-11-basic-attacks/bo-bash",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Boot Kamp",
+    "href": "move/mortal-kombat-11-basic-attacks/boot-kamp",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Controlled Energy",
+    "href": "move/mortal-kombat-11-basic-attacks/controlled-energy",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Damaged Boot",
+    "href": "move/mortal-kombat-11-basic-attacks/damaged-boot",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Energy Burst",
+    "href": "move/mortal-kombat-11-basic-attacks/energy-burst",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Energy Discharge (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/energy-discharge-get-attack",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Flying Knee",
+    "href": "move/mortal-kombat-11-basic-attacks/flying-knee",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Heavy Blast",
+    "href": "move/mortal-kombat-11-basic-attacks/heavy-blast",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Hellish Hook",
+    "href": "move/mortal-kombat-11-basic-attacks/hellish-hook",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Hop Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/flip-kick",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hop Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/boot-licker-bash",
+    "tokens": [
+     "up",
+     "plus",
+     "button_1",
+     "or",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump 1",
+    "href": "move/mortal-kombat-11-basic-attacks/overpowered",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Jump 2",
+    "href": "move/mortal-kombat-11-basic-attacks/military-jab",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/kevlar-kicker",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Knuckle Buster",
+    "href": "move/mortal-kombat-11-basic-attacks/knuckle-buster",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Leg Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/leg-strike",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Low Burst",
+    "href": "move/mortal-kombat-11-basic-attacks/low-burst",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Rising Stars",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-stars",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Side Boot",
+    "href": "move/mortal-kombat-11-basic-attacks/side-boot",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Spinning General",
+    "href": "move/mortal-kombat-11-basic-attacks/spinning-general",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Steel Toe Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/steel-toe-strike",
+    "tokens": [
+     "button_3"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "Advanced Warfare",
+    "href": "move/mortal-kombat-11-kombo-attacks/advanced-warfare",
+    "tokens": [
+     "button_1",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Ambush",
+    "href": "move/mortal-kombat-11-kombo-attacks/ambush",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "At Ease",
+    "href": "move/mortal-kombat-11-kombo-attacks/ease",
+    "tokens": [
+     "button_1",
+     "button_3",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Bravo Zulu",
+    "href": "move/mortal-kombat-11-kombo-attacks/bravo-zulu",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4",
+     "button_1",
+     "plus",
+     "button_3",
+     "mash_button_2"
+    ]
+   },
+   {
+    "name": "Frontal Assault",
+    "href": "move/mortal-kombat-11-kombo-attacks/frontal-assault",
+    "tokens": [
+     "button_2",
+     "button_1",
+     "button_2",
+     "button_2",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Going In Loud",
+    "href": "move/mortal-kombat-11-kombo-attacks/going-loud",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "up",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Going Rogue",
+    "href": "move/mortal-kombat-11-kombo-attacks/going-rogue",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "HOOAH",
+    "href": "move/mortal-kombat-11-kombo-attacks/hooah",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_3",
+     "button_4",
+     "hold_down"
+    ]
+   },
+   {
+    "name": "Kounter Attack",
+    "href": "move/mortal-kombat-11-kombo-attacks/kounter-attack",
+    "tokens": [
+     "button_2",
+     "button_1",
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Last Patrol",
+    "href": "move/mortal-kombat-11-kombo-attacks/last-patrol",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "up",
+     "plus",
+     "button_4",
+     "button_3"
+    ]
+   },
+   {
+    "name": "No Back Up",
+    "href": "move/mortal-kombat-11-kombo-attacks/no-back",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1",
+     "button_4"
+    ]
+   },
+   {
+    "name": "No Withdrawal",
+    "href": "move/mortal-kombat-11-kombo-attacks/no-withdrawal",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "On My Mark",
+    "href": "move/mortal-kombat-11-kombo-attacks/my-mark",
+    "tokens": [
+     "button_3",
+     "button_3",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Overwatch",
+    "href": "move/mortal-kombat-11-kombo-attacks/overwatch",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_2",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Pulling Rank",
+    "href": "move/mortal-kombat-11-kombo-attacks/pulling-rank",
+    "tokens": [
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Raided",
+    "href": "move/mortal-kombat-11-kombo-attacks/raided",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Shoot And Scoot",
+    "href": "move/mortal-kombat-11-kombo-attacks/shoot-and-scoot",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Stars And Stripes",
+    "href": "move/mortal-kombat-11-kombo-attacks/stars-and-stripes",
+    "tokens": [
+     "button_1",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Target Acquired",
+    "href": "move/mortal-kombat-11-kombo-attacks/target-acquired",
+    "tokens": [
+     "button_1",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Unconditional Surrender",
+    "href": "move/mortal-kombat-11-kombo-attacks/unconditional-surrender",
+    "tokens": [
+     "button_3",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Under Siege",
+    "href": "move/mortal-kombat-11-kombo-attacks/under-siege",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_3",
+     "down",
+     "plus",
+     "button_3"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Supply Drop (Klose) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/supply-drop-klose-fatality",
+    "tokens": [
+     "left",
+     "right",
+     "down",
+     "button_3"
+    ]
+   }
+  ]
+ }
+}

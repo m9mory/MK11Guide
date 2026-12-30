@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.swift text eol=lf
+*.js text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.storyboard text eol=lf

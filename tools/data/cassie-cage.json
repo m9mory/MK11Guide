@@ -1,0 +1,420 @@
+{
+ "slug": "cassie-cage",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "Ball Buster",
+    "href": "move/mortal-kombat-11-special-move/ball-buster",
+    "tokens": [
+     "left",
+     "down",
+     "plus",
+     "button_3",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Dual Wielding",
+    "href": "move/mortal-kombat-11-special-move/dual-wielding",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_1",
+     "button_hold_1",
+     "down",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Fatal Blow",
+    "href": "move/mortal-kombat-11-special-move/pissed-af-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block",
+     "left",
+     "plus",
+     "button_stance",
+     "plus",
+     "button_block",
+     "right",
+     "plus",
+     "button_stance",
+     "plus",
+     "button_block",
+     "jump",
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "Backhand",
+    "href": "move/mortal-kombat-11-basic-attacks/backhand",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Bloody Knuckles",
+    "href": "move/mortal-kombat-11-basic-attacks/bloody-knuckles",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Cunning Sweep",
+    "href": "move/mortal-kombat-11-basic-attacks/cunning-sweep",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Flick Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/flick-kick",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Flip Kick (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/flip-kick",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Glow Burst",
+    "href": "move/mortal-kombat-11-basic-attacks/blow-burst",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "High Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/high-kick",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Hop Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/hop-kick",
+    "tokens": [
+     "up",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hop Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/hop-punch",
+    "tokens": [
+     "up",
+     "button_1",
+     "or",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump 1",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-1",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Jump 2",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-2",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-kick",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Justice Jab",
+    "href": "move/mortal-kombat-11-basic-attacks/justice-jab",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Low Shot",
+    "href": "move/mortal-kombat-11-basic-attacks/low-shot",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Nut Punch (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/nut-punch",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Quick Hook",
+    "href": "move/mortal-kombat-11-basic-attacks/quick-hook",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Roundhouse",
+    "href": "move/mortal-kombat-11-basic-attacks/roundhouse",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Side Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/side-kick",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Spin Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/spin-kick",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Steel Toe",
+    "href": "move/mortal-kombat-11-basic-attacks/steel-toe",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Straight Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/straight-punch",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Throwin' Bows",
+    "href": "move/mortal-kombat-11-basic-attacks/throwin-bows",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "Active Duty",
+    "href": "move/mortal-kombat-11-kombo-attacks/active-duty",
+    "tokens": [
+     "button_1",
+     "button_2",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Assaulted",
+    "href": "move/mortal-kombat-11-kombo-attacks/assaulted",
+    "tokens": [
+     "button_2",
+     "button_1",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Belly Buster",
+    "href": "move/mortal-kombat-11-kombo-attacks/belly-buster",
+    "tokens": [
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Double Down",
+    "href": "move/mortal-kombat-11-kombo-attacks/double-down",
+    "tokens": [
+     "button_1",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Heavy Hitter",
+    "href": "move/mortal-kombat-11-kombo-attacks/heavy-hitter",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3",
+     "button_4",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Hooks and Hammers",
+    "href": "move/mortal-kombat-11-kombo-attacks/hooks-hammers",
+    "tokens": [
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Hot Take",
+    "href": "move/mortal-kombat-11-kombo-attacks/hot-take",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Keepin' it Classy",
+    "href": "move/mortal-kombat-11-kombo-attacks/keepin-classy",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_4",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Marching Orders",
+    "href": "move/mortal-kombat-11-kombo-attacks/marching-orders",
+    "tokens": [
+     "button_3",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Military Dance",
+    "href": "move/mortal-kombat-11-kombo-attacks/military-dance",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3",
+     "button_4"
+    ]
+   },
+   {
+    "name": "No Breaks",
+    "href": "move/mortal-kombat-11-kombo-attacks/no-breaks",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_4"
+    ]
+   },
+   {
+    "name": "One in the Chamber",
+    "href": "move/mortal-kombat-11-kombo-attacks/one-chamber",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Poppin' Bubbles",
+    "href": "move/mortal-kombat-11-kombo-attacks/poppin-bubbles",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Shocker",
+    "href": "move/mortal-kombat-11-kombo-attacks/shocker",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "The Rushdown",
+    "href": "move/mortal-kombat-11-kombo-attacks/rushdown",
+    "tokens": [
+     "button_2",
+     "button_1",
+     "down",
+     "plus",
+     "button_2"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "#GirlPower (Mid) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/girlpower-mid-fatality",
+    "tokens": [
+     "left",
+     "down",
+     "down",
+     "left",
+     "button_2"
+    ]
+   }
+  ]
+ }
+}

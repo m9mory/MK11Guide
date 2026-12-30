@@ -1,0 +1,371 @@
+{
+ "slug": "noob-saibot",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "Fatal Blow",
+    "href": "move/mortal-kombat-11-special-move/together-again-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Rising Shadow Kick",
+    "href": "move/mortal-kombat-11-special-move/rising-shadow-kick",
+    "tokens": [
+     "down",
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Tele-Slam",
+    "href": "move/mortal-kombat-11-special-move/tele-slam",
+    "tokens": [
+     "down",
+     "up",
+     "button_interact",
+     "jump",
+     "down",
+     "up",
+     "button_interact"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "Dark Push",
+    "href": "move/mortal-kombat-11-basic-attacks/dark-push",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Sickle Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/sickle-strike",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Heavy Knuckles",
+    "href": "move/mortal-kombat-11-basic-attacks/heavy-knuckles",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Jump 1",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-1",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Shadow Slice",
+    "href": "move/mortal-kombat-11-basic-attacks/shadow-slice",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Toward Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/toward-throw",
+    "tokens": [
+     "button_grab",
+     "plus",
+     "right",
+     "or",
+     "right",
+     "plus",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Boot Slide",
+    "href": "move/mortal-kombat-11-basic-attacks/boot-slide",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Straight Fist",
+    "href": "move/mortal-kombat-11-basic-attacks/straight-fist",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Turning Chop",
+    "href": "move/mortal-kombat-11-basic-attacks/turning-chop",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "High Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/high-kick",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Knee Hook",
+    "href": "move/mortal-kombat-11-basic-attacks/knee-hook",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Shadow Poke",
+    "href": "move/mortal-kombat-11-basic-attacks/shadow-poke",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Jump 2",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-2",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-kick",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Rising Sickle",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-sickle",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Sickle Sweep",
+    "href": "move/mortal-kombat-11-basic-attacks/sickle-sweep",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Slick Sickle (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/slick-sickle",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Sneaky Saibot",
+    "href": "move/mortal-kombat-11-basic-attacks/sneaky-saibot",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Wraith Boot (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/wraith-boot",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Dark Heel",
+    "href": "move/mortal-kombat-11-basic-attacks/dark-heel",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hop Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/hop-kick",
+    "tokens": [
+     "up",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hop Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/hop-punch",
+    "tokens": [
+     "up",
+     "button_1",
+     "or",
+     "button_2"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "As One",
+    "href": "move/mortal-kombat-11-kombo-attacks/as-one",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Total Darkness",
+    "href": "move/mortal-kombat-11-kombo-attacks/total-darkness",
+    "tokens": [
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Evil Within",
+    "href": "move/mortal-kombat-11-kombo-attacks/evil-within",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "For the Brotherhood",
+    "href": "move/mortal-kombat-11-kombo-attacks/brotherhood",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_1",
+     "plus",
+     "button_3",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Tormented Souls",
+    "href": "move/mortal-kombat-11-kombo-attacks/tormented-souls",
+    "tokens": [
+     "button_1",
+     "button_1",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Resurrected",
+    "href": "move/mortal-kombat-11-kombo-attacks/resurrected",
+    "tokens": [
+     "button_2",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Fade to Black",
+    "href": "move/mortal-kombat-11-kombo-attacks/fade-black",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Sinister Silhouette",
+    "href": "move/mortal-kombat-11-kombo-attacks/sinister-silhouette",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Waiting Wraith",
+    "href": "move/mortal-kombat-11-kombo-attacks/waiting-wraith",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_2",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Empty Grave",
+    "href": "move/mortal-kombat-11-kombo-attacks/empty-grave",
+    "tokens": [
+     "button_1",
+     "button_1",
+     "button_2"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Double Trouble (Mid) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/double-trouble-mid-fatality",
+    "tokens": [
+     "left",
+     "right",
+     "left",
+     "right",
+     "button_4"
+    ]
+   }
+  ]
+ }
+}

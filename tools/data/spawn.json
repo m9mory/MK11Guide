@@ -1,0 +1,433 @@
+{
+ "slug": "spawn",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "(Air) Fallen Angel",
+    "href": "move/mortal-kombat-11-special-move/air-fallen-angel",
+    "tokens": [
+     "down",
+     "left",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Blaze Of Glory",
+    "href": "move/mortal-kombat-11-special-move/blaze-glory",
+    "tokens": [
+     "down",
+     "left",
+     "button_1",
+     "button_hold_1",
+     "down",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Fatal Phantasm",
+    "href": "move/mortal-kombat-11-special-move/fatal-phantasm",
+    "tokens": [
+     "down",
+     "left",
+     "button_3",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Gun Blazing",
+    "href": "move/mortal-kombat-11-special-move/gun-blazing",
+    "tokens": [
+     "left",
+     "right",
+     "button_1",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Soul Shattering War Club",
+    "href": "move/mortal-kombat-11-special-move/soul-shattering-war-club",
+    "tokens": [
+     "left",
+     "right",
+     "button_3",
+     "button_interact"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "(Air) Breakaway",
+    "href": "move/mortal-kombat-11-basic-attacks/air-breakaway",
+    "tokens": [
+     "down",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Chain Poke",
+    "href": "move/mortal-kombat-11-basic-attacks/chain-poke",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Devil's Boot",
+    "href": "move/mortal-kombat-11-basic-attacks/devils-boot",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Getup Backward Roll",
+    "href": "move/mortal-kombat-11-basic-attacks/getup-backward-roll",
+    "tokens": [
+     "left",
+     "plus",
+     "button_stance"
+    ]
+   },
+   {
+    "name": "Getup Forward Roll",
+    "href": "move/mortal-kombat-11-basic-attacks/getup-forward-roll",
+    "tokens": [
+     "right",
+     "plus",
+     "button_stance"
+    ]
+   },
+   {
+    "name": "Hammering Chains (Hop Attack)",
+    "href": "move/mortal-kombat-11-basic-attacks/hammering-chains-hop-attack",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3",
+     "or",
+     "up",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Haunting Reflection",
+    "href": "move/mortal-kombat-11-basic-attacks/haunting-reflection",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hellish Hook",
+    "href": "move/mortal-kombat-11-basic-attacks/hellish-hook",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Hell's General",
+    "href": "move/mortal-kombat-11-basic-attacks/hells-general",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Leetha-Lash (Hop Attack)",
+    "href": "move/mortal-kombat-11-basic-attacks/leetha-lash-hop-attack",
+    "tokens": [
+     "up",
+     "plus",
+     "button_1",
+     "or",
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Low Claw",
+    "href": "move/mortal-kombat-11-basic-attacks/low-claw",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Necro Burst",
+    "href": "move/mortal-kombat-11-basic-attacks/necro-burst",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Reflections (Get Up/Flawless Block)",
+    "href": "move/mortal-kombat-11-basic-attacks/reflections-get-flawless-block",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Rising Cape",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-cape",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Shroud Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/shroud-strike",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Side Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/side-kick",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Spinning Heel",
+    "href": "move/mortal-kombat-11-basic-attacks/spinning-heel",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Spinning K7",
+    "href": "move/mortal-kombat-11-basic-attacks/spinning-k7",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Straight Pain",
+    "href": "move/mortal-kombat-11-basic-attacks/straight-pain",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "The Betrayer",
+    "href": "move/mortal-kombat-11-basic-attacks/betrayer",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "The Hunt (Get Up/Flawless Block)",
+    "href": "move/mortal-kombat-11-basic-attacks/hunt-get-flawless-block",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Toward Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/toward-throw",
+    "tokens": [
+     "right",
+     "plus",
+     "button_grab",
+     "or",
+     "right",
+     "plus",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "Back From Hell",
+    "href": "move/mortal-kombat-11-kombo-attacks/back-hell",
+    "tokens": [
+     "button_1",
+     "button_1"
+    ]
+   },
+   {
+    "name": "D-E-D, Dead!",
+    "href": "move/mortal-kombat-11-kombo-attacks/d-e-d-dead",
+    "tokens": [
+     "button_1",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Fighting The Phlebiacs",
+    "href": "move/mortal-kombat-11-kombo-attacks/fighting-phlebiacs",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "For Wanda",
+    "href": "move/mortal-kombat-11-kombo-attacks/wanda",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4",
+     "button_1",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Heaven And Hell",
+    "href": "move/mortal-kombat-11-kombo-attacks/heaven-and-hell",
+    "tokens": [
+     "button_2",
+     "button_4",
+     "up",
+     "plus",
+     "button_3",
+     "button_2"
+    ]
+   },
+   {
+    "name": "I'm Already Dead",
+    "href": "move/mortal-kombat-11-kombo-attacks/im-already-dead",
+    "tokens": [
+     "button_2",
+     "button_4"
+    ]
+   },
+   {
+    "name": "It's About Power",
+    "href": "move/mortal-kombat-11-kombo-attacks/its-about-power",
+    "tokens": [
+     "button_3",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Soul Chamber",
+    "href": "move/mortal-kombat-11-kombo-attacks/soul-chamber",
+    "tokens": [
+     "button_1",
+     "button_1",
+     "hold_left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "The King Of Hell",
+    "href": "move/mortal-kombat-11-kombo-attacks/king-hell",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Vacillator's Decision",
+    "href": "move/mortal-kombat-11-kombo-attacks/vacillators-decision",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1",
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Vaporizer's Visage",
+    "href": "move/mortal-kombat-11-kombo-attacks/vaporizers-visage",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Rest In Pieces (Mid) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/rest-pieces-mid-fatality",
+    "tokens": [
+     "right",
+     "left",
+     "down",
+     "down",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Speared (Brutality)",
+    "href": "move/mortal-kombat-11-finishing-moves/speared-brutality",
+    "tokens": [
+     "right",
+     "plus",
+     "button_grab",
+     "or",
+     "right",
+     "plus",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "The Eighth Circle of Hell (Fatal Blow)",
+    "href": "move/mortal-kombat-11-finishing-moves/eighth-circle-hell-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "The Klassic (Brutality)",
+    "href": "move/mortal-kombat-11-finishing-moves/klassic-brutality",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   }
+  ]
+ }
+}

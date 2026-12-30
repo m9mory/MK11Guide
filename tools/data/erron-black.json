@@ -1,0 +1,327 @@
+{
+ "slug": "erron-black",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "Fatal Blow",
+    "href": "move/mortal-kombat-11-special-move/ghost-koins-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Locked and Loaded",
+    "href": "move/mortal-kombat-11-special-move/locked-loaded",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_4",
+     "button_block",
+     "button_1",
+     "mash_button_1",
+     "down",
+     "plus",
+     "button_1",
+     "left",
+     "right",
+     "plus",
+     "button_4",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Rattle Snake Slide",
+    "href": "move/mortal-kombat-11-special-move/rattle-snake-slide",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_3",
+     "button_interact"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Boot Drop",
+    "href": "move/mortal-kombat-11-basic-attacks/boot-drop",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Boot Flick",
+    "href": "move/mortal-kombat-11-basic-attacks/boot-flick",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Bounty Bash",
+    "href": "move/mortal-kombat-11-basic-attacks/bounty-bash",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Dusty Knuckles",
+    "href": "move/mortal-kombat-11-basic-attacks/dusty-knuckles",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Grip Slam",
+    "href": "move/mortal-kombat-11-basic-attacks/grip-slam",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Hop Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/hop-kick",
+    "tokens": [
+     "up",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hop Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/hop-punch",
+    "tokens": [
+     "up",
+     "button_1",
+     "or",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump 1",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-1",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Jump 2",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-2",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-kick",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Low Boot",
+    "href": "move/mortal-kombat-11-basic-attacks/low-boot",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Low Spur",
+    "href": "move/mortal-kombat-11-basic-attacks/low-spur",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Pocket Sand (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/pocket-sand",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Quick Shot (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/quick-shot",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Rising Outlaw",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-outlaw",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Saloon Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/saloon-strike",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Sandy Sole",
+    "href": "move/mortal-kombat-11-basic-attacks/sandy-sole",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Shoulder Shimmy",
+    "href": "move/mortal-kombat-11-basic-attacks/shoulder-shimmy",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Spinning Revolver",
+    "href": "move/mortal-kombat-11-basic-attacks/spinning-revolver",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Spinning Spur",
+    "href": "move/mortal-kombat-11-basic-attacks/spinning-spur",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Straight Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/straight-punch",
+    "tokens": [
+     "button_1"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "At the Dooooor",
+    "href": "move/mortal-kombat-11-kombo-attacks/dooooor",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Dead Man's Hand",
+    "href": "move/mortal-kombat-11-kombo-attacks/dead-mans-hand",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "up",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Deal in Lead",
+    "href": "move/mortal-kombat-11-kombo-attacks/deal-lead",
+    "tokens": [
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "High Noon",
+    "href": "move/mortal-kombat-11-kombo-attacks/high-noon",
+    "tokens": [
+     "button_1",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Into the Badlands",
+    "href": "move/mortal-kombat-11-kombo-attacks/into-badlands",
+    "tokens": [
+     "button_1",
+     "button_1",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Keep 'em Honest",
+    "href": "move/mortal-kombat-11-kombo-attacks/keep-honest",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3",
+     "button_2"
+    ]
+   },
+   {
+    "name": "On the Shoot",
+    "href": "move/mortal-kombat-11-kombo-attacks/shoot",
+    "tokens": [
+     "button_2",
+     "button_1",
+     "button_2",
+     "button_1",
+     "button_2"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Death Trap (Mid) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/death-trap-mid-fatality",
+    "tokens": [
+     "down",
+     "right",
+     "down",
+     "button_2"
+    ]
+   }
+  ]
+ }
+}

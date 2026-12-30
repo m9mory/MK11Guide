@@ -1,0 +1,383 @@
+{
+ "slug": "jax",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "Fatal Blow",
+    "href": "move/mortal-kombat-11-special-move/honorable-discharge-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Ground Pound",
+    "href": "move/mortal-kombat-11-special-move/ground-pound",
+    "tokens": [
+     "down",
+     "down",
+     "plus",
+     "button_4",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Heating Up",
+    "href": "move/mortal-kombat-11-special-move/heating-up",
+    "tokens": [
+     "down",
+     "down",
+     "plus",
+     "button_3",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Heat Missile",
+    "href": "move/mortal-kombat-11-special-move/heat-missile",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_3",
+     "button_1"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "Ankle Breaker",
+    "href": "move/mortal-kombat-11-basic-attacks/ankle-breaker",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Basic Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/basic-punch",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Boot Bash",
+    "href": "move/mortal-kombat-11-basic-attacks/boot-bash",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Get Back",
+    "href": "move/mortal-kombat-11-basic-attacks/get-back",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Ground Slam (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/ground-slam",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Gur-Knee",
+    "href": "move/mortal-kombat-11-basic-attacks/gur-knee",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hammer Hook",
+    "href": "move/mortal-kombat-11-basic-attacks/hammer-hook",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Head Slammer",
+    "href": "move/mortal-kombat-11-basic-attacks/head-slammer",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Hop Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/hop-kick",
+    "tokens": [
+     "up",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hop Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/hop-punch",
+    "tokens": [
+     "up",
+     "button_1",
+     "or",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump 1",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-1",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Jump 2",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-2",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-kick",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Knee Jab",
+    "href": "move/mortal-kombat-11-basic-attacks/knee-jab",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Knee Shatter",
+    "href": "move/mortal-kombat-11-basic-attacks/knee-shatter",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Krushing Backhand (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/krushing-backhand",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Power Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/power-punch",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Side Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/side-strike",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Steel Toe",
+    "href": "move/mortal-kombat-11-basic-attacks/steel-toe",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Step Back",
+    "href": "move/mortal-kombat-11-basic-attacks/step-back",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Straight Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/straight-punch",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Toward Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/toward-throw",
+    "tokens": [
+     "button_grab",
+     "plus",
+     "right",
+     "or",
+     "right",
+     "plus",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "Active Duty",
+    "href": "move/mortal-kombat-11-kombo-attacks/active-duty",
+    "tokens": [
+     "button_1",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "America Strong",
+    "href": "move/mortal-kombat-11-kombo-attacks/america-strong",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_3",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Boot Kamp",
+    "href": "move/mortal-kombat-11-kombo-attacks/boot-kamp",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Breakdown",
+    "href": "move/mortal-kombat-11-kombo-attacks/breakdown",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Get In Line",
+    "href": "move/mortal-kombat-11-kombo-attacks/get-line",
+    "tokens": [
+     "button_2",
+     "button_2",
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Get Outta Here",
+    "href": "move/mortal-kombat-11-kombo-attacks/get-outta-here",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Last Chance",
+    "href": "move/mortal-kombat-11-kombo-attacks/last-chance",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Outranked",
+    "href": "move/mortal-kombat-11-kombo-attacks/outranked",
+    "tokens": [
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Quick Drill",
+    "href": "move/mortal-kombat-11-kombo-attacks/quick-drill",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Sleep",
+    "href": "move/mortal-kombat-11-kombo-attacks/sleep",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_2",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "The Briggs",
+    "href": "move/mortal-kombat-11-kombo-attacks/briggs",
+    "tokens": [
+     "button_1",
+     "button_2"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Coming In Hot (Close) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/coming-hot",
+    "tokens": [
+     "right",
+     "down",
+     "right",
+     "button_3"
+    ]
+   }
+  ]
+ }
+}

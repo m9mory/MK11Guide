@@ -1,0 +1,396 @@
+{
+ "slug": "kung-lao",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "Air Shaolin Drop",
+    "href": "move/mortal-kombat-11-special-move/air-shaolin-drop",
+    "tokens": [
+     "jump",
+     "down",
+     "plus",
+     "button_4",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Fatal Blow",
+    "href": "move/mortal-kombat-11-special-move/beaten-broken-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Hat Toss",
+    "href": "move/mortal-kombat-11-special-move/hat-toss",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Spin",
+    "href": "move/mortal-kombat-11-special-move/spin",
+    "tokens": [
+     "down",
+     "right",
+     "plus",
+     "button_1",
+     "button_interact"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "Toward Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/toward-throw",
+    "tokens": [
+     "button_grab",
+     "plus",
+     "right",
+     "or",
+     "right",
+     "plus",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Sweeping Razor",
+    "href": "move/mortal-kombat-11-basic-attacks/sweeping-razor",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hop Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/hop-kick",
+    "tokens": [
+     "up",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Back Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/back-kick",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Dragon Step",
+    "href": "move/mortal-kombat-11-basic-attacks/dragon-step",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Flip Kick (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/flip-kick",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Hat Slice",
+    "href": "move/mortal-kombat-11-basic-attacks/hat-slice",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "High Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/high-kick",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Hop Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/hop-punch",
+    "tokens": [
+     "up",
+     "button_1",
+     "or",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump 1",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-1",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Jump 2",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-2",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-kick",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Low Palm",
+    "href": "move/mortal-kombat-11-basic-attacks/low-palm",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Rising Hat (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-hat",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Rising Rim",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-rim",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Shaolin Fist",
+    "href": "move/mortal-kombat-11-basic-attacks/shaolin-fist",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Side Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/side-kick",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Spin Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/spin-kick",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Step Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/step-punch",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Straight Poke",
+    "href": "move/mortal-kombat-11-basic-attacks/straight-poke",
+    "tokens": [
+     "button_2"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "Monk Dunk",
+    "href": "move/mortal-kombat-11-kombo-attacks/monk-dunk",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Deadly Path",
+    "href": "move/mortal-kombat-11-kombo-attacks/deadly-path",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1",
+     "button_3",
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Flowing Water",
+    "href": "move/mortal-kombat-11-kombo-attacks/flowing-water",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Lost Soul",
+    "href": "move/mortal-kombat-11-kombo-attacks/lost-soul",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Broken Faith",
+    "href": "move/mortal-kombat-11-kombo-attacks/broken-faith",
+    "tokens": [
+     "button_2",
+     "button_1",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Disrespect",
+    "href": "move/mortal-kombat-11-kombo-attacks/disrespect",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Double Yang",
+    "href": "move/mortal-kombat-11-kombo-attacks/double-yang",
+    "tokens": [
+     "button_2",
+     "button_1",
+     "button_2",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Fatal Attack",
+    "href": "move/mortal-kombat-11-kombo-attacks/fatal-attack",
+    "tokens": [
+     "button_1",
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Fist Fury",
+    "href": "move/mortal-kombat-11-kombo-attacks/fist-fury",
+    "tokens": [
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Heavy Mountain",
+    "href": "move/mortal-kombat-11-kombo-attacks/heavy-mountain",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Iron Broom",
+    "href": "move/mortal-kombat-11-kombo-attacks/iron-broom",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Kung Tang",
+    "href": "move/mortal-kombat-11-kombo-attacks/kung-tang",
+    "tokens": [
+     "button_2",
+     "button_1",
+     "button_2",
+     "button_1",
+     "button_2",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Order of Light",
+    "href": "move/mortal-kombat-11-kombo-attacks/order-light",
+    "tokens": [
+     "button_1",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Plum Water",
+    "href": "move/mortal-kombat-11-kombo-attacks/plum-water",
+    "tokens": [
+     "button_3",
+     "button_4"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Headed Nowhere (Klose) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/headed-nowhere",
+    "tokens": [
+     "down",
+     "right",
+     "left",
+     "down",
+     "button_2"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,470 @@
+{
+ "slug": "terminator",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "Close Endo Lunge",
+    "href": "move/mortal-kombat-11-special-move/close-endo-lunge",
+    "tokens": [
+     "left",
+     "right",
+     "button_4",
+     "left",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Endo Lunge",
+    "href": "move/mortal-kombat-11-special-move/endo-lunge",
+    "tokens": [
+     "left",
+     "right",
+     "button_4",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Far Endo Lunge",
+    "href": "move/mortal-kombat-11-special-move/far-endo-lunge",
+    "tokens": [
+     "left",
+     "right",
+     "button_4",
+     "right",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Gorilla Press Slam",
+    "href": "move/mortal-kombat-11-special-move/gorilla-press-slam",
+    "tokens": [
+     "down",
+     "left",
+     "right",
+     "button_2",
+     "button_interact",
+     "button_interact",
+     "hold_down"
+    ]
+   },
+   {
+    "name": "Infiltrator Toss",
+    "href": "move/mortal-kombat-11-special-move/infiltrator-toss",
+    "tokens": [
+     "down",
+     "left",
+     "button_2",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Sawed Off",
+    "href": "move/mortal-kombat-11-special-move/sawed",
+    "tokens": [
+     "left",
+     "right",
+     "button_1",
+     "button_interact",
+     "button_interact",
+     "button_interact",
+     "hold_right",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Killing Machine",
+    "href": "move/mortal-kombat-11-special-move/killing-machine",
+    "tokens": [
+     "down",
+     "left",
+     "button_3",
+     "button_hold_3"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "Gut Buster",
+    "href": "move/mortal-kombat-11-basic-attacks/gut-buster",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Rising Boot",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-boot",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Aerial Dominance",
+    "href": "move/mortal-kombat-11-basic-attacks/aerial-dominance",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Alloy Hammer (Hop Attack)",
+    "href": "move/mortal-kombat-11-basic-attacks/alloy-hammer-hop-attack",
+    "tokens": [
+     "up",
+     "plus",
+     "button_1",
+     "or",
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Barrel Bash",
+    "href": "move/mortal-kombat-11-basic-attacks/barrel-bash",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Big Boot",
+    "href": "move/mortal-kombat-11-basic-attacks/big-boot",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Double Barrel",
+    "href": "move/mortal-kombat-11-basic-attacks/double-barrel",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Endo Stomp",
+    "href": "move/mortal-kombat-11-basic-attacks/endo-stomp",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Endo Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/endo-strike",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Getup Backward Roll",
+    "href": "move/mortal-kombat-11-basic-attacks/getup-backward-roll",
+    "tokens": [
+     "left",
+     "plus",
+     "button_stance"
+    ]
+   },
+   {
+    "name": "Getup Forward Roll",
+    "href": "move/mortal-kombat-11-basic-attacks/getup-forward-roll",
+    "tokens": [
+     "right",
+     "plus",
+     "button_stance"
+    ]
+   },
+   {
+    "name": "Hammer Slammer",
+    "href": "move/mortal-kombat-11-basic-attacks/hammer-slammer",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Heavy Hook",
+    "href": "move/mortal-kombat-11-basic-attacks/heavy-hook",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Heavy Sole",
+    "href": "move/mortal-kombat-11-basic-attacks/heavy-sole",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "High Altitude Bomber",
+    "href": "move/mortal-kombat-11-basic-attacks/high-altitude-bomber",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Rising Piston",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-piston",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Shin Breaker",
+    "href": "move/mortal-kombat-11-basic-attacks/shin-breaker",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Skull Crush",
+    "href": "move/mortal-kombat-11-basic-attacks/skull-crush",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Steel Heel",
+    "href": "move/mortal-kombat-11-basic-attacks/steel-heel",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Toward Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/toward-throw",
+    "tokens": [
+     "right",
+     "plus",
+     "button_grab",
+     "or",
+     "right",
+     "plus",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Unbending Frame (Get Up/Flawless Block)",
+    "href": "move/mortal-kombat-11-basic-attacks/unbending-frame-get-flawless-blo",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Wrecking Ball",
+    "href": "move/mortal-kombat-11-basic-attacks/wrecking-ball",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Controlled Demolition (Hop Attack)",
+    "href": "move/mortal-kombat-11-basic-attacks/controlled-demolition-hop-attack",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3",
+     "or",
+     "up",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Piston Launcher (Get Up/Flawless Block)",
+    "href": "move/mortal-kombat-11-basic-attacks/piston-launcher-get-flawless-blo",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Rising Shrapnel",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-shrapnel",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "Robot Apocalypse",
+    "href": "move/mortal-kombat-11-kombo-attacks/robot-apocalypse",
+    "tokens": [
+     "button_2",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Rose From Ashes",
+    "href": "move/mortal-kombat-11-kombo-attacks/rose-ashes",
+    "tokens": [
+     "button_1",
+     "button_2",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Say Goodbye",
+    "href": "move/mortal-kombat-11-kombo-attacks/say-goodbye",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "System Overload",
+    "href": "move/mortal-kombat-11-kombo-attacks/system-overload",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Catastrophic Crash",
+    "href": "move/mortal-kombat-11-kombo-attacks/catastrophic-crash",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Eliminate All Humanity",
+    "href": "move/mortal-kombat-11-kombo-attacks/eliminate-all-humanity",
+    "tokens": [
+     "button_1",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "No Escape",
+    "href": "move/mortal-kombat-11-kombo-attacks/no-escape",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Security Threat",
+    "href": "move/mortal-kombat-11-kombo-attacks/security-threat",
+    "tokens": [
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Unstoppable Machine",
+    "href": "move/mortal-kombat-11-kombo-attacks/unstoppable-machine",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3",
+     "button_4"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Chill Out (Fatal Blow)",
+    "href": "move/mortal-kombat-11-finishing-moves/chill-out-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Efficient Execution (Brutality)",
+    "href": "move/mortal-kombat-11-finishing-moves/efficient-execution-brutality",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Future Assassin (Brutality)",
+    "href": "move/mortal-kombat-11-finishing-moves/future-assassin-brutality",
+    "tokens": [
+     "left",
+     "right",
+     "button_1"
+    ]
+   },
+   {
+    "name": "I'm Back (Klose) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/im-back-close",
+    "tokens": [
+     "left",
+     "right",
+     "left",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Target Terminated (Mid) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/target-terminated-mid-fatality",
+    "tokens": [
+     "down",
+     "right",
+     "down",
+     "button_4"
+    ]
+   }
+  ]
+ }
+}

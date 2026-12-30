@@ -1,0 +1,483 @@
+{
+ "slug": "sheeva",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "Behind Dragon Drop",
+    "href": "move/mortal-kombat-11-special-move/behind-dragon-drop",
+    "tokens": [
+     "down",
+     "up",
+     "right",
+     "button_stance",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Death March",
+    "href": "move/mortal-kombat-11-special-move/death-march",
+    "tokens": [
+     "left",
+     "right",
+     "button_3",
+     "button_hold_3",
+     "button_3",
+     "button_hold_3",
+     "up",
+     "button_hold_3",
+     "down",
+     "left",
+     "left"
+    ]
+   },
+   {
+    "name": "Dragon Drop",
+    "href": "move/mortal-kombat-11-special-move/dragon-drop",
+    "tokens": [
+     "down",
+     "up",
+     "button_stance",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "In-Front Dragon Drop",
+    "href": "move/mortal-kombat-11-special-move/-front-dragon-drop",
+    "tokens": [
+     "down",
+     "up",
+     "left",
+     "button_stance",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Shokan Flame",
+    "href": "move/mortal-kombat-11-special-move/shokan-flame",
+    "tokens": [
+     "left",
+     "right",
+     "button_1",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Tremor",
+    "href": "move/mortal-kombat-11-special-move/tremor",
+    "tokens": [
+     "down",
+     "left",
+     "button_3",
+     "button_interact"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "(Air) Breakaway",
+    "href": "move/mortal-kombat-11-basic-attacks/air-breakaway",
+    "tokens": [
+     "down",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Backward Getup Roll",
+    "href": "move/mortal-kombat-11-basic-attacks/backward-getup-roll",
+    "tokens": [
+     "left",
+     "plus",
+     "button_stance"
+    ]
+   },
+   {
+    "name": "Battle Cry (Get Up/Flawless Block)",
+    "href": "move/mortal-kombat-11-basic-attacks/battle-cry-get-flawless-block",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Big Leg",
+    "href": "move/mortal-kombat-11-basic-attacks/big-leg",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Crushing Backhand",
+    "href": "move/mortal-kombat-11-basic-attacks/crushing-backhand",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Disrespect Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/disrespect-kick",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Double Bop",
+    "href": "move/mortal-kombat-11-basic-attacks/double-bop",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Double Dragon Fists",
+    "href": "move/mortal-kombat-11-basic-attacks/double-dragon-fists",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Dragon Claw",
+    "href": "move/mortal-kombat-11-basic-attacks/dragon-claw",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Forward Getup Roll",
+    "href": "move/mortal-kombat-11-basic-attacks/forward-getup-roll",
+    "tokens": [
+     "right",
+     "plus",
+     "button_stance"
+    ]
+   },
+   {
+    "name": "Hard Heel (Hop Attack)",
+    "href": "move/mortal-kombat-11-basic-attacks/hard-heel-hop-attack",
+    "tokens": [
+     "up",
+     "button_3",
+     "or",
+     "up",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Headbutt (Get Up/Flawless Block)",
+    "href": "move/mortal-kombat-11-basic-attacks/headbutt-get-flawless-block",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Heavy Knee",
+    "href": "move/mortal-kombat-11-basic-attacks/heavy-knee",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Kintaro Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/kintaro-kick",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Kuatan Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/kuatan-kick",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Lethal Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/lethal-strike",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Queen Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/queen-kick",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Rising Dragon",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-dragon",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Shield Swipe",
+    "href": "move/mortal-kombat-11-basic-attacks/shield-swipe",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Shokan Slam (Hop Attack)",
+    "href": "move/mortal-kombat-11-basic-attacks/shokan-slam-hop-attack",
+    "tokens": [
+     "up",
+     "button_1",
+     "or",
+     "up",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Shokan Stomp",
+    "href": "move/mortal-kombat-11-basic-attacks/shokan-stomp",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Shokan Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/shokan-strike",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Short Hammer",
+    "href": "move/mortal-kombat-11-basic-attacks/short-hammer",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Straight Hammers",
+    "href": "move/mortal-kombat-11-basic-attacks/straight-hammers",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Sweeping Shield",
+    "href": "move/mortal-kombat-11-basic-attacks/sweeping-shield",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "Blood Lust",
+    "href": "move/mortal-kombat-11-kombo-attacks/blood-lust",
+    "tokens": [
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Centurian Hunter",
+    "href": "move/mortal-kombat-11-kombo-attacks/centurian-hunter",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Deadly Kuatan",
+    "href": "move/mortal-kombat-11-kombo-attacks/deadly-kuatan",
+    "tokens": [
+     "button_1",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Draco's Guidance",
+    "href": "move/mortal-kombat-11-kombo-attacks/dracos-guidance",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Dragon Blood",
+    "href": "move/mortal-kombat-11-kombo-attacks/dragon-blood",
+    "tokens": [
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Goddess Of Destruction",
+    "href": "move/mortal-kombat-11-kombo-attacks/goddess-destruction",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4",
+     "button_4",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Heir To The Throne",
+    "href": "move/mortal-kombat-11-kombo-attacks/heir-throne",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_1",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Outworld Warrior",
+    "href": "move/mortal-kombat-11-kombo-attacks/outworld-warrior",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Queen Of The Shokan",
+    "href": "move/mortal-kombat-11-kombo-attacks/queen-shokan",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_2",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Ruthless Shokan",
+    "href": "move/mortal-kombat-11-kombo-attacks/ruthless-shokan",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Shokan Beauty",
+    "href": "move/mortal-kombat-11-kombo-attacks/shokan-beauty",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_1",
+     "button_1"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Battered And Broken (Fatal Blow)",
+    "href": "move/mortal-kombat-11-finishing-moves/battered-and-broken-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Krystal Clear (Mid) (Friendship)",
+    "href": "move/mortal-kombat-11-finishing-moves/krystal-clear-mid-friendship",
+    "tokens": [
+     "right",
+     "left",
+     "down",
+     "down",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Skinned (Brutality)",
+    "href": "move/mortal-kombat-11-finishing-moves/skinned-brutality",
+    "tokens": [
+     "button_grab"
+    ]
+   },
+   {
+    "name": "Spinal Tap (Close) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/spinal-tap-close-fatality",
+    "tokens": [
+     "right",
+     "down",
+     "down",
+     "right",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Stage Fatality (Close)",
+    "href": "move/mortal-kombat-11-finishing-moves/stage-fatality-close",
+    "tokens": [
+     "right",
+     "down",
+     "left",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Stomp The Yard (Close) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/stomp-yard-close-fatality",
+    "tokens": [
+     "down",
+     "down",
+     "down",
+     "button_1"
+    ]
+   }
+  ]
+ }
+}

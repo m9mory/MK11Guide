@@ -1,0 +1,4023 @@
+{
+  "game": "Mortal Kombat 11",
+  "characters": [
+    {
+      "id": "baraka",
+      "name": "Baraka",
+      "image": "https://media.eventhubs.com/images/characters/mk11/baraka.png",
+      "combos": [
+        {
+          "name": "Bloodthirsty",
+          "sequence": "1 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Easy Kill",
+          "sequence": "1 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Mangled",
+          "sequence": "1 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Outworld Bash",
+          "sequence": "1 2 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Doom Kicks",
+          "sequence": "Right+ 4 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Painful Swipes",
+          "sequence": "Right+ 2 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Splintered",
+          "sequence": "2 1+ 3",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Bloody Mess",
+          "sequence": "Right+ 2 1 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Kutting Loose",
+          "sequence": "Left+ 3 1 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Food For Thought",
+          "position": "Close",
+          "sequence": "Left Down Left 2",
+          "tokens": [
+            "Left",
+            "Down",
+            "Left",
+            "2"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Rock, Paper, Baraka",
+          "position": "Close",
+          "sequence": "Left Right Left 3",
+          "tokens": [
+            "Left",
+            "Right",
+            "Left",
+            "3"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "cassie-cage",
+      "name": "Cassie Cage",
+      "image": "https://media.eventhubs.com/images/characters/mk11/cassie-cage.png",
+      "combos": [
+        {
+          "name": "Belly Buster",
+          "sequence": "1 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Double Down",
+          "sequence": "1 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Hooks and Hammers",
+          "sequence": "2 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Marching Orders",
+          "sequence": "3 4",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Active Duty",
+          "sequence": "1 2 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Assaulted",
+          "sequence": "2 1 1 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Hot Take",
+          "sequence": "Left+ 1 3",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Military Dance",
+          "sequence": "Right+ 3 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "No Breaks",
+          "sequence": "Left+ 2 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Poppin' Bubbles",
+          "sequence": "Right+ 4 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Heavy Hitter",
+          "sequence": "Right+ 3 4 3",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Keepin' it Classy",
+          "sequence": "Left+ 2 4 3",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "One in the Chamber",
+          "sequence": "Right+ 4 1 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "The Rushdown",
+          "sequence": "2 1 Down+ 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Shocker",
+          "sequence": "Right+ 2 1+ 3",
+          "buttons": 6,
+          "difficulty": "easy"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "#GirlPower",
+          "position": "Mid",
+          "sequence": "Left Down Down Left 2",
+          "tokens": [
+            "Left",
+            "Down",
+            "Down",
+            "Left",
+            "2"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "I &lt;3 U",
+          "position": "Mid",
+          "sequence": "Down Down Right 4",
+          "tokens": [
+            "Down",
+            "Down",
+            "Right",
+            "4"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "cetrion",
+      "name": "Cetrion",
+      "image": "https://media.eventhubs.com/images/characters/mk11/cetrion.png",
+      "combos": [
+        {
+          "name": "Blaze",
+          "sequence": "2 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Violent Gust",
+          "sequence": "1 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Fire and Brimstone",
+          "sequence": "2 1 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Fire-Nado",
+          "sequence": "2 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Imminent Eruption",
+          "sequence": "1 1 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Lifecycle",
+          "sequence": "Left+ 3 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Natural Ending",
+          "sequence": "Right+ 2 3",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Natures Wrath",
+          "sequence": "Right+ 1 3",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Seismic Energy",
+          "sequence": "Right+ 1 3 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Unlimited Potential",
+          "sequence": "Right+ 2 3 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Good And Evil",
+          "position": "Mid",
+          "sequence": "Left Down Left 3",
+          "tokens": [
+            "Left",
+            "Down",
+            "Left",
+            "3"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Maintaining Balance",
+          "position": "Mid",
+          "sequence": "Left Down Right Down 4",
+          "tokens": [
+            "Left",
+            "Down",
+            "Right",
+            "Down",
+            "4"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "dvorah",
+      "name": "D'Vorah",
+      "image": "https://media.eventhubs.com/images/characters/mk11/dvorah.png",
+      "combos": [
+        {
+          "name": "Assassin Bug",
+          "sequence": "2 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Lonomia",
+          "sequence": "4 4",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Black Widow",
+          "sequence": "1 2 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Bot Fly",
+          "sequence": "Right+ 1 3",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Killer Bee",
+          "sequence": "Left+ 3 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Siafu",
+          "sequence": "Right+ 2 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Bugging Out",
+          "sequence": "Right+ 2 2 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Wandering Spider",
+          "sequence": "2 1 2 2 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Can't Die",
+          "position": "Mid",
+          "sequence": "Left Down Down 4",
+          "tokens": [
+            "Left",
+            "Down",
+            "Down",
+            "4"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "New Species",
+          "position": "Close",
+          "sequence": "Left Right Left 3",
+          "tokens": [
+            "Left",
+            "Right",
+            "Left",
+            "3"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "erron-black",
+      "name": "Erron Black",
+      "image": "https://media.eventhubs.com/images/characters/mk11/erron-black.png",
+      "combos": [
+        {
+          "name": "Deal in Lead",
+          "sequence": "2 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "High Noon",
+          "sequence": "1 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Into the Badlands",
+          "sequence": "1 1 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Keep 'em Honest",
+          "sequence": "Right+ 3 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "At the Dooooor",
+          "sequence": "Left+ 2 2 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "On the Shoot",
+          "sequence": "2 1 2 1 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Dead Man's Hand",
+          "sequence": "Left+ 2 Up+ 4",
+          "buttons": 6,
+          "difficulty": "easy"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Death Trap",
+          "position": "Mid",
+          "sequence": "Down Right Down 2",
+          "tokens": [
+            "Down",
+            "Right",
+            "Down",
+            "2"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Melted",
+          "position": "Mid",
+          "sequence": "Down Down Down 1",
+          "tokens": [
+            "Down",
+            "Down",
+            "Down",
+            "1"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "frost",
+      "name": "Frost",
+      "image": "https://media.eventhubs.com/images/characters/mk11/frost.png",
+      "combos": [
+        {
+          "name": "Ice-Olated",
+          "sequence": "4 3",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Power-Hungry Kunoichi",
+          "sequence": "2 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Seeking Control",
+          "sequence": "1 3",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Blood Sweat and Circuits",
+          "sequence": "1 3 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Frozen in Time",
+          "sequence": "1 3 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Icy Tomb",
+          "sequence": "3 4 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "No Humility",
+          "sequence": "2 2 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "One True Warrioress",
+          "sequence": "2 2 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Avalanche",
+          "sequence": "Left+ 3 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Freezer Burn",
+          "sequence": "Left+ 1 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Freezing Point",
+          "sequence": "3 4 4 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Blizzard",
+          "sequence": "Left+ 1 2 1",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Out Cold",
+          "sequence": "Left+ 2 2 1 2",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Reborn",
+          "sequence": "Left+ 3 2 Down+ 1",
+          "buttons": 7,
+          "difficulty": "medium"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Ice Sculpture",
+          "position": "Close",
+          "sequence": "Left Right Down 1",
+          "tokens": [
+            "Left",
+            "Right",
+            "Down",
+            "1"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "The Cyber Initiative",
+          "position": "Mid",
+          "sequence": "Left Right Down Right 4",
+          "tokens": [
+            "Left",
+            "Right",
+            "Down",
+            "Right",
+            "4"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "fujin",
+      "name": "Fujin",
+      "image": "https://media.eventhubs.com/images/characters/mk11/fujin.png",
+      "combos": [
+        {
+          "name": "Funnel Cloud",
+          "sequence": "1 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Heavenly Hilt",
+          "sequence": "2 3",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Kool Breeze",
+          "sequence": "1 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Typhoon Release",
+          "sequence": "4 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Blown Away",
+          "sequence": "4 2 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Fatal Edge",
+          "sequence": "Left+ 1 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Krushing Zephyr",
+          "sequence": "Right+ 4 3",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Tornado Twist",
+          "sequence": "2 3 1 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Aerokinesis",
+          "sequence": "1 2 4 3 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Calm Before The Storm",
+          "sequence": "2 3 2+ 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Gusting Cyclone",
+          "sequence": "1 1 Up+ 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Tailwind",
+          "sequence": "Right+ 2 1+ 3",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Whirlwind",
+          "sequence": "Left+ 2 1+ 3",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Howling Winds",
+          "sequence": "Left+ 1 1 2 1 2",
+          "buttons": 7,
+          "difficulty": "medium"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Twisted Twister",
+          "position": "Close",
+          "sequence": "Right Left Down 2",
+          "tokens": [
+            "Right",
+            "Left",
+            "Down",
+            "2"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Wind Blade",
+          "position": "Far",
+          "sequence": "Left Down Down Left 1",
+          "tokens": [
+            "Left",
+            "Down",
+            "Down",
+            "Left",
+            "1"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Stage Fatality",
+          "position": "Close",
+          "sequence": "Down Down Down 4",
+          "tokens": [
+            "Down",
+            "Down",
+            "Down",
+            "4"
+          ],
+          "type": "stage"
+        }
+      ]
+    },
+    {
+      "id": "geras",
+      "name": "Geras",
+      "image": "https://media.eventhubs.com/images/characters/mk11/geras.png",
+      "combos": [
+        {
+          "name": "Time Immemorial",
+          "sequence": "2 4",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Without Beginning",
+          "sequence": "1 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "The Undying",
+          "sequence": "2 4 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Without End",
+          "sequence": "1 1 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Ripple In Time",
+          "sequence": "Right+ 3 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Sand Blaster",
+          "sequence": "Right+ 2 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "The Deathless Giant",
+          "sequence": "Right+ 2 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Timeless",
+          "sequence": "Left+ 2 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Matter Of Time",
+          "sequence": "Right+ 2 1 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Eternal Hate",
+          "sequence": "Right+ 1 1+ 3",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Out Of Time",
+          "sequence": "1 1 1 1+ 3",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Dangerous Chronology",
+          "sequence": "Right+ 2 2 1+ 3",
+          "buttons": 7,
+          "difficulty": "medium"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Peeling Black",
+          "position": "Close",
+          "sequence": "Down Right Left 1",
+          "tokens": [
+            "Down",
+            "Right",
+            "Left",
+            "1"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Phasing Through Time",
+          "position": "Anywhere",
+          "sequence": "Left Down Down 3",
+          "tokens": [
+            "Left",
+            "Down",
+            "Down",
+            "3"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "jacqui",
+      "name": "Jacqui",
+      "image": "https://media.eventhubs.com/images/characters/mk11/jacqui.png",
+      "combos": [
+        {
+          "name": "Danger Zone",
+          "sequence": "3 3",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Jab Kombo",
+          "sequence": "1 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Lost Dog Tags",
+          "sequence": "4 4",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "True Hero",
+          "sequence": "2 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Ground Recon",
+          "sequence": "1 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Snake Eater",
+          "sequence": "2 2 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Energy Overdrive (Rapidly)",
+          "sequence": "Right+ 2 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Fallin' Soldier",
+          "sequence": "Right+ 4 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Going Ballistic",
+          "sequence": "Right+ 3 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Hawkeye",
+          "sequence": "Left+ 3 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Total Overload",
+          "sequence": "Left+ 3 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Trained To Kill",
+          "sequence": "Left+ 2 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "All For One",
+          "sequence": "Right+ 3 1 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "In The Trenches",
+          "sequence": "Left+ 3 2 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Justice For All",
+          "sequence": "Right+ 3 1 4 1+ 3",
+          "buttons": 8,
+          "difficulty": "medium"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Nothin' But Neck",
+          "position": "Mid",
+          "sequence": "Left Right Left 4",
+          "tokens": [
+            "Left",
+            "Right",
+            "Left",
+            "4"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Spider Mines",
+          "position": "Mid",
+          "sequence": "Right Left Right 3",
+          "tokens": [
+            "Right",
+            "Left",
+            "Right",
+            "3"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "image": "https://media.eventhubs.com/images/characters/mk11/jade.png",
+      "combos": [
+        {
+          "name": "Edenian Warrior",
+          "sequence": "2 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Killer Charisma",
+          "sequence": "4 3",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Simple Seduction",
+          "sequence": "1 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Baited",
+          "sequence": "1 2 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "My Pleasure",
+          "sequence": "Right+ 4 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Poll Dancer",
+          "sequence": "Right+ 2 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Royal Guard",
+          "sequence": "Right+ 3 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Teaser",
+          "sequence": "Left+ 1 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Edenian Rush",
+          "sequence": "Right+ 3 4 3",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Enchanted",
+          "sequence": "Left+ 3 4 3",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Fatal Attraction",
+          "sequence": "Left+ 3 4 3 4",
+          "buttons": 6,
+          "difficulty": "easy"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Bow Before Me",
+          "position": "Anywhere",
+          "sequence": "Down Down Right Down 4",
+          "tokens": [
+            "Down",
+            "Down",
+            "Right",
+            "Down",
+            "4"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Pole Dance",
+          "position": "Close",
+          "sequence": "Left Right Down Right 1",
+          "tokens": [
+            "Left",
+            "Right",
+            "Down",
+            "Right",
+            "1"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "jax",
+      "name": "Jax",
+      "image": "https://media.eventhubs.com/images/characters/mk11/jax.png",
+      "combos": [
+        {
+          "name": "Outranked",
+          "sequence": "2 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "The Briggs",
+          "sequence": "1 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Active Duty",
+          "sequence": "1 2 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Boot Kamp",
+          "sequence": "Left+ 3 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Breakdown",
+          "sequence": "Right+ 2 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Get Outta Here",
+          "sequence": "Right+ 4 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Last Chance",
+          "sequence": "Left+ 3 3",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Quick Drill",
+          "sequence": "Down+ 1 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "America Strong",
+          "sequence": "Left+ 3 3 1",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Get In Line",
+          "sequence": "2 2 Down+ 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Sleep",
+          "sequence": "Left+ 3 2 1+ 3",
+          "buttons": 7,
+          "difficulty": "medium"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Coming In Hot",
+          "position": "Close",
+          "sequence": "Right Down Right 3",
+          "tokens": [
+            "Right",
+            "Down",
+            "Right",
+            "3"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Still Got It",
+          "position": "Close",
+          "sequence": "Left Right Left Down 1",
+          "tokens": [
+            "Left",
+            "Right",
+            "Left",
+            "Down",
+            "1"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "johnny-cage",
+      "name": "Johnny Cage",
+      "image": "https://media.eventhubs.com/images/characters/mk11/johnny-cage.png",
+      "combos": [
+        {
+          "name": "Almost Famous",
+          "sequence": "3 4",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Stand-In",
+          "sequence": "1 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Comedy and Tragedy",
+          "sequence": "2 4 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Fix It In Post",
+          "sequence": "1 2 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Post Credits",
+          "sequence": "1 2 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "No Autographs",
+          "sequence": "Left+ 3 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Silent But Deadly",
+          "sequence": "Right+ 2 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Tear Jerker",
+          "sequence": "Right+ 4 3",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Cage Match",
+          "sequence": "3 4 Up+ 3",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Director's Cut",
+          "sequence": "Right+ 3 4 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Sell Out",
+          "sequence": "3 4 Down+ 3",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Bad Scripts",
+          "sequence": "2 4 4 Up+ 4",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Kind of a Big Deal",
+          "sequence": "Right+ 3 4 4 Up+ 4",
+          "buttons": 8,
+          "difficulty": "medium"
+        },
+        {
+          "name": "Making Headlines",
+          "sequence": "Left+ 3 4 Up+ 3+ 4",
+          "buttons": 9,
+          "difficulty": "medium"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Mr. Cage's Neighborhood",
+          "position": "Close",
+          "sequence": "Right Left Down Down 4",
+          "tokens": [
+            "Right",
+            "Left",
+            "Down",
+            "Down",
+            "4"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Who Hired This Guy",
+          "position": "Close",
+          "sequence": "Right Down Right 1",
+          "tokens": [
+            "Right",
+            "Down",
+            "Right",
+            "1"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "joker",
+      "name": "Joker",
+      "image": "https://media.eventhubs.com/images/characters/mk11/joker.png",
+      "combos": [
+        {
+          "name": "Anarchy In The Air",
+          "sequence": "2 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Jester Of Genocide",
+          "sequence": "1 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Harlequin Of Hate",
+          "sequence": "2 1 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "One Bad Day",
+          "sequence": "1 2 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Pale Moonlight",
+          "sequence": "2 1 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Super Sanity",
+          "sequence": "1 2 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Calmed By Chaos",
+          "sequence": "Left+ 3 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Clown Prince",
+          "sequence": "Right+ 1 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Grand Entrance",
+          "sequence": "Right+ 3 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Power Of Laughter",
+          "sequence": "Right+ 2 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Have A Laugh",
+          "sequence": "Right+ 1 4 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Joke's On You",
+          "sequence": "Left+ 3 2 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Show's Over",
+          "sequence": "Right+ 2 1 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Party Pooper",
+          "position": "Mid",
+          "sequence": "Down Right Left 2",
+          "tokens": [
+            "Down",
+            "Right",
+            "Left",
+            "2"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Pop Goes The Mortal",
+          "position": "Mid",
+          "sequence": "Left Down Left 1",
+          "tokens": [
+            "Left",
+            "Down",
+            "Left",
+            "1"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "kabal",
+      "name": "Kabal",
+      "image": "https://media.eventhubs.com/images/characters/mk11/kabal.png",
+      "combos": [
+        {
+          "name": "Last Breath",
+          "sequence": "1 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Sandman",
+          "sequence": "2 3",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Scary Face",
+          "sequence": "2 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Hooks and Blood Splatters",
+          "sequence": "1 1 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Eviscerated",
+          "sequence": "Left+ 1 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Kabal's Deep",
+          "sequence": "Right+ 2 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Maimed and Mangled",
+          "sequence": "Right+ 2 2 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Left For Dead",
+          "sequence": "Right+ 4 1+ 3",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Extermination Squad",
+          "sequence": "Left+ 1 2 Down+ 2",
+          "buttons": 7,
+          "difficulty": "medium"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Hooked",
+          "position": "Close",
+          "sequence": "Down Down Down 4",
+          "tokens": [
+            "Down",
+            "Down",
+            "Down",
+            "4"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Road Rash",
+          "position": "Mid",
+          "sequence": "Left Right Down Right 3",
+          "tokens": [
+            "Left",
+            "Right",
+            "Down",
+            "Right",
+            "3"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "kano",
+      "name": "Kano",
+      "image": "https://media.eventhubs.com/images/characters/mk11/kano.png",
+      "combos": [
+        {
+          "name": "Come A Gutter",
+          "sequence": "1 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Cut Snake",
+          "sequence": "2 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Deadly Digger",
+          "sequence": "2 4",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Blood Worth Bottling",
+          "sequence": "1 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Blown Away",
+          "sequence": "Right+ 2 Up Down+ 4",
+          "buttons": 7,
+          "difficulty": "medium"
+        },
+        {
+          "name": "Fair Suck of the Sav",
+          "sequence": "Right+ 1 2 Left+ 2",
+          "buttons": 7,
+          "difficulty": "medium"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Face Like a Dropped Pie",
+          "position": "Close",
+          "sequence": "Left Down Right 2",
+          "tokens": [
+            "Left",
+            "Down",
+            "Right",
+            "2"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Last Dance",
+          "position": "Close",
+          "sequence": "Right Down Down 1",
+          "tokens": [
+            "Right",
+            "Down",
+            "Down",
+            "1"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "kitana",
+      "name": "Kitana",
+      "image": "https://media.eventhubs.com/images/characters/mk11/kitana.png",
+      "combos": [
+        {
+          "name": "Blood Sacrifice",
+          "sequence": "3 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Fan-Tastic",
+          "sequence": "2 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Learn Respect",
+          "sequence": "1 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Eternal Damnation",
+          "sequence": "Left+ 3 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "New Power",
+          "sequence": "Left+ 1 3",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Punishment",
+          "sequence": "3 2 1 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "A Royal Welcome",
+          "sequence": "Left+ 2 3 1",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Dark Deception",
+          "sequence": "Left+ 1 4 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Dark Empress",
+          "sequence": "1 2 Down+ 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Edenian Dance",
+          "sequence": "2 1 2 2 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Follow the Leader",
+          "sequence": "Right+ 2 3 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Noble Assault",
+          "sequence": "2 1 4 3 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "No Mercy",
+          "sequence": "Left+ 1 3 1",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Leave Now",
+          "sequence": "Right+ 2 2 2 2",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Dark Empress Variant",
+          "sequence": "Left+ 2 3 1 Down+ 2",
+          "buttons": 8,
+          "difficulty": "medium"
+        },
+        {
+          "name": "Follow Me",
+          "sequence": "Left+ 2 3 1 3 4 3",
+          "buttons": 8,
+          "difficulty": "medium"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Gore-Nado",
+          "position": "Mid",
+          "sequence": "Down Down Down Down 2",
+          "tokens": [
+            "Down",
+            "Down",
+            "Down",
+            "Down",
+            "2"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Royal Execution",
+          "position": "Mid",
+          "sequence": "Down Left Right 1",
+          "tokens": [
+            "Down",
+            "Left",
+            "Right",
+            "1"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "kollector",
+      "name": "Kollector",
+      "image": "https://media.eventhubs.com/images/characters/mk11/kollector.png",
+      "combos": [
+        {
+          "name": "Blood Money",
+          "sequence": "1 3",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "No Collateral",
+          "sequence": "4 4",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Take it All",
+          "sequence": "3 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Price to Pay",
+          "sequence": "1 3 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Ravages of Time",
+          "sequence": "4 4 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Lie and Cheat",
+          "sequence": "Left+ 2 3",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Mine Mine Mine",
+          "sequence": "2 1+ 3",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Paid in Full",
+          "sequence": "Right+ 3 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Pillaged",
+          "sequence": "Right+ 2 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "The Enforcer",
+          "sequence": "Left+ 1 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Greed",
+          "sequence": "Left+ 2 3 3",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Play for Souls",
+          "sequence": "2 1+ 3 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Take and Deny",
+          "sequence": "Right+ 3 1 2 3",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Debt is Paid",
+          "sequence": "Left+ 1 2 Down+ 2",
+          "buttons": 7,
+          "difficulty": "medium"
+        },
+        {
+          "name": "Slice and Dice",
+          "sequence": "Left+ 1 2 Down+ 1",
+          "buttons": 7,
+          "difficulty": "medium"
+        },
+        {
+          "name": "Taxed",
+          "sequence": "Right+ 2 2 1+ 3",
+          "buttons": 7,
+          "difficulty": "medium"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "For the Kollection",
+          "position": "Close",
+          "sequence": "Down Down Down Down 4",
+          "tokens": [
+            "Down",
+            "Down",
+            "Down",
+            "Down",
+            "4"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Head Lantern",
+          "position": "Close",
+          "sequence": "Down Right Left 1",
+          "tokens": [
+            "Down",
+            "Right",
+            "Left",
+            "1"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "kotal-kahn",
+      "name": "Kotal Kahn",
+      "image": "https://media.eventhubs.com/images/characters/mk11/kotal-kahn.png",
+      "combos": [
+        {
+          "name": "1, 2 Punch",
+          "sequence": "1 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Impitzoyo",
+          "sequence": "2 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Coatl Strikes",
+          "sequence": "2 2 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Soleil",
+          "sequence": "1 2 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Melahuac",
+          "sequence": "Right+ 3 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Metzli",
+          "sequence": "Right+ 1 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Tenchalli Bash",
+          "sequence": "Right+ 1 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Tlaneltocaz",
+          "sequence": "Right+ 2 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Tonaltzintli",
+          "sequence": "Left+ 2 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Cuazquia",
+          "sequence": "Right+ 1 2 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Mahuiztiquez",
+          "sequence": "Right+ 2 4 3",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Mehtizquia",
+          "sequence": "Left+ 2 2 3",
+          "buttons": 5,
+          "difficulty": "easy"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Kat Food",
+          "position": "Close",
+          "sequence": "Left Right Left Right 1",
+          "tokens": [
+            "Left",
+            "Right",
+            "Left",
+            "Right",
+            "1"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Totem Sacrifice",
+          "position": "Close",
+          "sequence": "Left Down Left 3",
+          "tokens": [
+            "Left",
+            "Down",
+            "Left",
+            "3"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "kung-lao",
+      "name": "Kung Lao",
+      "image": "https://media.eventhubs.com/images/characters/mk11/kung-lao.png",
+      "combos": [
+        {
+          "name": "Fist Fury",
+          "sequence": "1 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Plum Water",
+          "sequence": "3 4",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Broken Faith",
+          "sequence": "2 1 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Fatal Attack",
+          "sequence": "1 2 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Order of Light",
+          "sequence": "1 2 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Monk Dunk",
+          "sequence": "Right+ 1 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Lost Soul",
+          "sequence": "Right+ 1 3",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Disrespect",
+          "sequence": "Right+ 2 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Heavy Mountain",
+          "sequence": "Left+ 3 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Flowing Water",
+          "sequence": "Right+ 2 1 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Double Yang",
+          "sequence": "2 1 2 1 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Iron Broom",
+          "sequence": "Left+ 3 2 1",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Kung Tang",
+          "sequence": "2 1 2 1 2 4",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Deadly Path",
+          "sequence": "Right+ 1 3 Up+ 2",
+          "buttons": 7,
+          "difficulty": "medium"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Headed Nowhere",
+          "position": "Close",
+          "sequence": "Down Right Left Down 2",
+          "tokens": [
+            "Down",
+            "Right",
+            "Left",
+            "Down",
+            "2"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Meat Slicer",
+          "position": "Close",
+          "sequence": "Down Right Down 3",
+          "tokens": [
+            "Down",
+            "Right",
+            "Down",
+            "3"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "liu-kang",
+      "name": "Liu Kang",
+      "image": "https://media.eventhubs.com/images/characters/mk11/liu-kang.png",
+      "combos": [
+        {
+          "name": "No Loyalty",
+          "sequence": "3 4",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Total Destruction",
+          "sequence": "1 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "A Quick End",
+          "sequence": "3 4 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "The Time has Come",
+          "sequence": "2 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Done Listening",
+          "sequence": "2 1 2 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Shaolin Warrior",
+          "sequence": "Right+ 4 3",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "This Will Hurt",
+          "sequence": "Left+ 3 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Dark Orders",
+          "sequence": "Left+ 1 2 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Dragon's Breath",
+          "sequence": "Right+ 3 3 3 3",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Lost Soul",
+          "sequence": "Left+ 2 Down+ 2",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Chinese Warrior",
+          "sequence": "Right+ 4 3 Up+ 3",
+          "buttons": 7,
+          "difficulty": "medium"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Belly of the Beast",
+          "position": "Mid",
+          "sequence": "Left Down Left Right 2",
+          "tokens": [
+            "Left",
+            "Down",
+            "Left",
+            "Right",
+            "2"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Burn Out",
+          "position": "Close",
+          "sequence": "Down Left Down Right 1",
+          "tokens": [
+            "Down",
+            "Left",
+            "Down",
+            "Right",
+            "1"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "mileena",
+      "name": "Mileena",
+      "image": "https://media.eventhubs.com/images/characters/mk11/mileena.png",
+      "combos": [
+        {
+          "name": "Intimidating Ways",
+          "sequence": "3 4",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Bow Before Me",
+          "sequence": "1 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Sai-Onara",
+          "sequence": "2 3 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "A Little Unruly",
+          "sequence": "Right+ 2 3",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "All Or Nothing",
+          "sequence": "Right+ 4 3",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Bloodthirsty",
+          "sequence": "Left+ 1 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Flesh Pits",
+          "sequence": "2 3 3 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Let Us Dance",
+          "sequence": "Left+ 3 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Sai-Distic Ways",
+          "sequence": "Right+ 1 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Man Eater",
+          "sequence": "Left+ 1 1 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Miss Me?",
+          "sequence": "Left+ 1 1 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Play Time",
+          "sequence": "Right+ 1 2 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Spinning Out Of Control",
+          "position": "Mid",
+          "sequence": "Left Down Left 2",
+          "tokens": [
+            "Left",
+            "Down",
+            "Left",
+            "2"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Violent Delights",
+          "position": "Close",
+          "sequence": "Right Down Down 4",
+          "tokens": [
+            "Right",
+            "Down",
+            "Down",
+            "4"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Stage Fatality",
+          "position": "Close",
+          "sequence": "Down Down Down 1",
+          "tokens": [
+            "Down",
+            "Down",
+            "Down",
+            "1"
+          ],
+          "type": "stage"
+        }
+      ]
+    },
+    {
+      "id": "nightwolf",
+      "name": "Nightwolf",
+      "image": "https://media.eventhubs.com/images/characters/mk11/nightwolf.png",
+      "combos": [
+        {
+          "name": "Ambush Punch",
+          "sequence": "2 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Howling Wolf",
+          "sequence": "3 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Twin Hares",
+          "sequence": "1 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Axe Blast",
+          "sequence": "1 1 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Blade And Edge",
+          "sequence": "1 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Deadly Talon",
+          "sequence": "3 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Lie In Wait",
+          "sequence": "2 2 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Boar's Tusks",
+          "sequence": "Right+ 2 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Falcon Swap",
+          "sequence": "Right+ 3 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Natural Delay",
+          "sequence": "Left+ 1 3",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Tomahawk Smash",
+          "sequence": "Right+ 1 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Ancestral Rites",
+          "sequence": "Left+ 1 3 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Bull And Bear",
+          "sequence": "Right+ 2 1 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Deadly Dance",
+          "sequence": "Right+ 1 2 1 2",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Violent Divide",
+          "sequence": "Right+ 2 1 2 1",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Razor's Edge",
+          "sequence": "Right+ 3 4 1+ 3",
+          "buttons": 7,
+          "difficulty": "medium"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Komo-tose",
+          "position": "Close",
+          "sequence": "Down Down Down Down 4",
+          "tokens": [
+            "Down",
+            "Down",
+            "Down",
+            "Down",
+            "4"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "War Ritual",
+          "position": "Close",
+          "sequence": "Right Left Right Left 2",
+          "tokens": [
+            "Right",
+            "Left",
+            "Right",
+            "Left",
+            "2"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "noob-saibot",
+      "name": "Noob Saibot",
+      "image": "https://media.eventhubs.com/images/characters/mk11/noob-saibot.png",
+      "combos": [
+        {
+          "name": "Total Darkness",
+          "sequence": "2 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Tormented Souls",
+          "sequence": "1 1 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Resurrected",
+          "sequence": "2 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Empty Grave",
+          "sequence": "1 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Fade to Black",
+          "sequence": "Right+ 2 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Evil Within",
+          "sequence": "Right+ 2 2 1",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "As One",
+          "sequence": "Left+ 1 1+ 3",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Sinister Silhouette",
+          "sequence": "Left+ 3 1+ 3",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Waiting Wraith",
+          "sequence": "Right+ 2 2 1 2",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "For the Brotherhood",
+          "sequence": "Left+ 1 1+ 3 2",
+          "buttons": 7,
+          "difficulty": "medium"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Double Trouble",
+          "position": "Mid",
+          "sequence": "Left Right Left Right 4",
+          "tokens": [
+            "Left",
+            "Right",
+            "Left",
+            "Right",
+            "4"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Split Decision",
+          "position": "Close",
+          "sequence": "Down Down Down 1",
+          "tokens": [
+            "Down",
+            "Down",
+            "Down",
+            "1"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "raiden",
+      "name": "Raiden",
+      "image": "https://media.eventhubs.com/images/characters/mk11/raiden.png",
+      "combos": [
+        {
+          "name": "Flash Storm",
+          "sequence": "2 4",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "God's Might",
+          "sequence": "1 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Overload",
+          "sequence": "2 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Deadly Storm",
+          "sequence": "3 2 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Downpour",
+          "sequence": "1 2 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Immortal Strikes",
+          "sequence": "2 4 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Distant Thunder",
+          "sequence": "Left+ 1 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Divine Power",
+          "sequence": "Right+ 1 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Elder Fury",
+          "sequence": "Left+ 1 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Massive Destruction",
+          "sequence": "Right+ 3 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "The Calm",
+          "sequence": "Left+ 3 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Sudden Energy",
+          "sequence": "Right+ 1 1 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Might of Mordulus",
+          "sequence": "Left+ 3 1 2+ 4",
+          "buttons": 7,
+          "difficulty": "medium"
+        },
+        {
+          "name": "Power Discharge",
+          "sequence": "Left+ 1 2 1+ 3",
+          "buttons": 7,
+          "difficulty": "medium"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Alternating Kurrent",
+          "position": "Mid",
+          "sequence": "Left Down Left 1",
+          "tokens": [
+            "Left",
+            "Down",
+            "Left",
+            "1"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Direct Current",
+          "position": "Close",
+          "sequence": "Down Right Left 3",
+          "tokens": [
+            "Down",
+            "Right",
+            "Left",
+            "3"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "rain",
+      "name": "Rain",
+      "image": "https://media.eventhubs.com/images/characters/mk11/rain.png",
+      "combos": [
+        {
+          "name": "Thicker Than Water",
+          "sequence": "1 3",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Deadly Tsunami",
+          "sequence": "2 4 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Let's Get Krazy",
+          "sequence": "1 3 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Scandalous",
+          "sequence": "1 3 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Rain And Suffering",
+          "sequence": "Left+ 3 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Rising Water",
+          "sequence": "Left+ 2 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "No Rain, No Gain",
+          "sequence": "2 4 Down+ 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Soggy Bottoms",
+          "sequence": "Left+ 1 4+ ~Left",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Thieves In Edenian Temple",
+          "sequence": "Left+ 2 1 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "What The Hail",
+          "sequence": "Left+ 1 4 HOLD_4",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Insatiable Prince",
+          "sequence": "2 4 2 1+ 3",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Rain Or Shine",
+          "sequence": "Right+ 2 Down+ 4",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Prince Of Pain",
+          "sequence": "Right+ 2 1+ 3 4",
+          "buttons": 7,
+          "difficulty": "medium"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Eye-Solated",
+          "position": "Anywhere",
+          "sequence": "Left Right Left Down Left 2",
+          "tokens": [
+            "Left",
+            "Right",
+            "Left",
+            "Down Left",
+            "2"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Power Washer",
+          "position": "Close",
+          "sequence": "Left Down Down 1",
+          "tokens": [
+            "Left",
+            "Down",
+            "Down",
+            "1"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Stage Fatality",
+          "position": "Close",
+          "sequence": "Right Left Down Down 3",
+          "tokens": [
+            "Right",
+            "Left",
+            "Down",
+            "Down",
+            "3"
+          ],
+          "type": "stage"
+        }
+      ]
+    },
+    {
+      "id": "rambo",
+      "name": "Rambo",
+      "image": "https://media.eventhubs.com/images/characters/mk11/rambo.png",
+      "combos": [
+        {
+          "name": "Mad Minute",
+          "sequence": "1 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Mission Accomplished",
+          "sequence": "2 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Code Of Honor",
+          "sequence": "1 2 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "I'd Die For It!",
+          "sequence": "2 2 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Civilian Life",
+          "sequence": "Right+ 2 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Day By Day",
+          "sequence": "Left+ 2 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Deadly Boondocks",
+          "sequence": "Left+ 3 3",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "First Blood",
+          "sequence": "Right+ 1 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "I'll Give You A War",
+          "sequence": "Left+ 1 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Blood Trail",
+          "sequence": "Right+ 2 1 1",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Diddy-Bopping",
+          "sequence": "Left+ 2 2 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Lethal Tactics",
+          "sequence": "Left+ 1 2 1",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Most Ricky-Tick",
+          "sequence": "Right+ 2 1 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "No More POWs",
+          "sequence": "Left+ 2 2 1",
+          "buttons": 5,
+          "difficulty": "easy"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Parrilla Thrilla",
+          "position": "Close",
+          "sequence": "Down Right Down 4",
+          "tokens": [
+            "Down",
+            "Right",
+            "Down",
+            "4"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Straight To Valhalla",
+          "position": "Far",
+          "sequence": "Left Right Down 1",
+          "tokens": [
+            "Left",
+            "Right",
+            "Down",
+            "1"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Stage Fatality",
+          "position": "Close",
+          "sequence": "Down Down Left 2",
+          "tokens": [
+            "Down",
+            "Down",
+            "Left",
+            "2"
+          ],
+          "type": "stage"
+        }
+      ]
+    },
+    {
+      "id": "robocop",
+      "name": "RoboCop",
+      "image": "https://media.eventhubs.com/images/characters/mk11/robocop.png",
+      "combos": [
+        {
+          "name": "Officer Murphy's Law",
+          "sequence": "1 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Stay Out Of Trouble",
+          "sequence": "2 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Crime Prevention Unit 001",
+          "sequence": "1 2 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Don't Move Creep",
+          "sequence": "1 2 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Directive Klassified",
+          "sequence": "Right+ 4 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Heavy Hand Of The Law",
+          "sequence": "Left+ 1 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "I'll Call You An Ambulance",
+          "sequence": "Left+ 3 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Locked Down",
+          "sequence": "Right+ 2 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Serve The Public Trust",
+          "sequence": "Right+ 3 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Close Heavy Hand Of The Law",
+          "sequence": "Left+ 1 2 Left",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Far Heavy Hand Of The Law",
+          "sequence": "Left+ 1 2 Right",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "I'd Buy That For A Dollar!",
+          "sequence": "Right+ 2 1 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Protect The Innocent",
+          "sequence": "Right+ 3 2 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Uphold The Law",
+          "sequence": "Right+ 3 2 2 1 1 1",
+          "buttons": 8,
+          "difficulty": "medium"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Dead Or Alive",
+          "position": "Close",
+          "sequence": "Left Right Down Down 2",
+          "tokens": [
+            "Left",
+            "Right",
+            "Down",
+            "Down",
+            "2"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Thank You For Your Cooperation",
+          "position": "Mid",
+          "sequence": "Right Down Right 1",
+          "tokens": [
+            "Right",
+            "Down",
+            "Right",
+            "1"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Stage Fatality",
+          "position": "Close",
+          "sequence": "Left Down Down 1",
+          "tokens": [
+            "Left",
+            "Down",
+            "Down",
+            "1"
+          ],
+          "type": "stage"
+        }
+      ]
+    },
+    {
+      "id": "scorpion",
+      "name": "Scorpion",
+      "image": "https://media.eventhubs.com/images/characters/mk11/scorpion.png",
+      "combos": [
+        {
+          "name": "The Damned",
+          "sequence": "1 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Banished",
+          "sequence": "2 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Torment",
+          "sequence": "1 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Dark Soul",
+          "sequence": "2 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Eternal Vengeance",
+          "sequence": "Left+ 1 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Falling Ashes",
+          "sequence": "Right+ 3 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Inner Demon",
+          "sequence": "Right+ 4 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "The Killing",
+          "sequence": "Left+ 1 4 3",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Haunted",
+          "sequence": "Left+ 1 4 1",
+          "buttons": 5,
+          "difficulty": "easy"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Chain Reaction",
+          "position": "Mid",
+          "sequence": "Down Right Left 2",
+          "tokens": [
+            "Down",
+            "Right",
+            "Left",
+            "2"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "You're Next",
+          "position": "Mid",
+          "sequence": "Left Down Down 1",
+          "tokens": [
+            "Left",
+            "Down",
+            "Down",
+            "1"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "shang-tsung",
+      "name": "Shang Tsung",
+      "image": "https://media.eventhubs.com/images/characters/mk11/shang-tsung.png",
+      "combos": [
+        {
+          "name": "Restored Youth",
+          "sequence": "2 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Soul Stain",
+          "sequence": "1 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Bad Omen",
+          "sequence": "1 1 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Dark Arts",
+          "sequence": "1 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Playtime",
+          "sequence": "2 1 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Death Walker",
+          "sequence": "Left+ 1 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Raising Hell",
+          "sequence": "3 Up+ 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Shapeshifter",
+          "sequence": "Right+ 2 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Burning Evil",
+          "sequence": "Right+ 2 4 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Damned Souls",
+          "sequence": "Left+ 2 1 1",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Soul Torment",
+          "sequence": "Left+ 1 1 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Death Trap",
+          "sequence": "Left+ 2 1 1 2",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Reserved Pain",
+          "sequence": "Left+ 1 Down+ 2",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Ruthless",
+          "sequence": "Left+ 3 Up+ 4",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Sorcerer Sweep",
+          "sequence": "Left+ 3 Down+ 4",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Soul Stealer",
+          "sequence": "3 Up+ 2 Down+ 2",
+          "buttons": 7,
+          "difficulty": "medium"
+        },
+        {
+          "name": "Burning Vigor",
+          "sequence": "2 1 Up+ 2 Down+ 2",
+          "buttons": 8,
+          "difficulty": "medium"
+        },
+        {
+          "name": "Deadly Truth",
+          "sequence": "Left+ 3 Up+ 4 3 4",
+          "buttons": 8,
+          "difficulty": "medium"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Kondemned To The Damned",
+          "position": "Mid",
+          "sequence": "Left Right Down Down 1",
+          "tokens": [
+            "Left",
+            "Right",
+            "Down",
+            "Down",
+            "1"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Shokan Reborn",
+          "position": "Mid",
+          "sequence": "Left Right Left 4",
+          "tokens": [
+            "Left",
+            "Right",
+            "Left",
+            "4"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "shao-kahn",
+      "name": "Shao Kahn",
+      "image": "https://media.eventhubs.com/images/characters/mk11/shao-kahn.png",
+      "combos": [
+        {
+          "name": "Konquer All",
+          "sequence": "4 4",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Power of Shao Kahn",
+          "sequence": "2 3",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Takeover",
+          "sequence": "1 4",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Warlord",
+          "sequence": "1 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "You Will Die",
+          "sequence": "2 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Die by my hands",
+          "sequence": "2 3 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Is That Your Best",
+          "sequence": "2 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Merging Realms",
+          "sequence": "1 4 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Fear Me",
+          "sequence": "Right+ 2 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Will You Fail",
+          "sequence": "Right+ 2 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Bow to Me",
+          "sequence": "Right+ 2 1 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "DIE",
+          "sequence": "1 2 1+ 3",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Last Breath",
+          "sequence": "Right+ 3 1+ 3",
+          "buttons": 6,
+          "difficulty": "easy"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Back Blown Out",
+          "position": "Close",
+          "sequence": "Left Right Down Down 2",
+          "tokens": [
+            "Left",
+            "Right",
+            "Down",
+            "Down",
+            "2"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Kahn-Sequences",
+          "position": "Close",
+          "sequence": "Left Right Left 1",
+          "tokens": [
+            "Left",
+            "Right",
+            "Left",
+            "1"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "sheeva",
+      "name": "Sheeva",
+      "image": "https://media.eventhubs.com/images/characters/mk11/sheeva.png",
+      "combos": [
+        {
+          "name": "Blood Lust",
+          "sequence": "2 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Dragon Blood",
+          "sequence": "1 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Deadly Kuatan",
+          "sequence": "1 2 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Centurian Hunter",
+          "sequence": "Right+ 1 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Draco's Guidance",
+          "sequence": "Right+ 4 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Ruthless Shokan",
+          "sequence": "Left+ 2 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Goddess Of Destruction",
+          "sequence": "Right+ 4 4 3",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Outworld Warrior",
+          "sequence": "Left+ 1 2 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Shokan Beauty",
+          "sequence": "Left+ 2 1 1",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Heir To The Throne",
+          "sequence": "Left+ 2 1 1 2",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Queen Of The Shokan",
+          "sequence": "Left+ 1 2 2 1",
+          "buttons": 6,
+          "difficulty": "easy"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Spinal Tap",
+          "position": "Close",
+          "sequence": "Right Down Down Right 3",
+          "tokens": [
+            "Right",
+            "Down",
+            "Down",
+            "Right",
+            "3"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Stomp The Yard",
+          "position": "Close",
+          "sequence": "Down Down Down 1",
+          "tokens": [
+            "Down",
+            "Down",
+            "Down",
+            "1"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Stage Fatality",
+          "position": "Close",
+          "sequence": "Right Down Left 1",
+          "tokens": [
+            "Right",
+            "Down",
+            "Left",
+            "1"
+          ],
+          "type": "stage"
+        }
+      ]
+    },
+    {
+      "id": "sindel",
+      "name": "Sindel",
+      "image": "https://media.eventhubs.com/images/characters/mk11/sindel.png",
+      "combos": [
+        {
+          "name": "Pathetic And Weak",
+          "sequence": "2 3",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Banshee's Cry",
+          "sequence": "2 3 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Come Forward",
+          "sequence": "1 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Jerrod's Betrayer",
+          "sequence": "Left+ 3 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Queen's Wrath",
+          "sequence": "Right+ 2 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Back It Up",
+          "sequence": "Left+ 3 4 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Bride Of Kahn",
+          "sequence": "Left+ 3 4 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Dark Intentions",
+          "sequence": "Right+ 4 Up+ 3",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Evil Queen",
+          "sequence": "Right+ 2 1 Up+ 2",
+          "buttons": 7,
+          "difficulty": "medium"
+        },
+        {
+          "name": "Malevolent Queen",
+          "sequence": "Right+ 2 1 Down+ 2",
+          "buttons": 7,
+          "difficulty": "medium"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Hair Today Gone Tomorrow",
+          "position": "Mid",
+          "sequence": "Left Right Left 1",
+          "tokens": [
+            "Left",
+            "Right",
+            "Left",
+            "1"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Scream Queen",
+          "position": "Close",
+          "sequence": "Down Down Right 4",
+          "tokens": [
+            "Down",
+            "Down",
+            "Right",
+            "4"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "skarlet",
+      "name": "Skarlet",
+      "image": "https://media.eventhubs.com/images/characters/mk11/skarlet.png",
+      "combos": [
+        {
+          "name": "Koagulation",
+          "sequence": "4 4",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Komplete Karnage",
+          "sequence": "2 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Redrum",
+          "sequence": "1 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Marrow Massacre",
+          "sequence": "1 2 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "The End Is Nigh",
+          "sequence": "2 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Bleeding",
+          "sequence": "Right+ 4 3",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Quick Transfusion",
+          "sequence": "Right+ 2 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Simple Slaughter",
+          "sequence": "Left+ 3 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Bloody Mess",
+          "position": "Mid",
+          "sequence": "Right Left Down 3",
+          "tokens": [
+            "Right",
+            "Left",
+            "Down",
+            "3"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Heart Kondition",
+          "position": "Mid",
+          "sequence": "Down Down Right 4",
+          "tokens": [
+            "Down",
+            "Down",
+            "Right",
+            "4"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "sonya",
+      "name": "Sonya",
+      "image": "https://media.eventhubs.com/images/characters/mk11/sonya.png",
+      "combos": [
+        {
+          "name": "Advanced Warfare",
+          "sequence": "1 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Pulling Rank",
+          "sequence": "2 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Stars And Stripes",
+          "sequence": "1 3",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Unconditional Surrender",
+          "sequence": "3 3",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "At Ease",
+          "sequence": "1 3 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "On My Mark",
+          "sequence": "3 3 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Target Acquired",
+          "sequence": "1 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Ambush",
+          "sequence": "Left+ 1 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Kounter Attack",
+          "sequence": "2 1 2 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "No Withdrawal",
+          "sequence": "Right+ 2 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Raided",
+          "sequence": "Left+ 2 3",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Shoot And Scoot",
+          "sequence": "Left+ 1 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "No Back Up",
+          "sequence": "Right+ 2 1 4",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Overwatch",
+          "sequence": "Left+ 1 2 3",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Going In Loud",
+          "sequence": "Left+ 3 Up+ 4",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Going Rogue",
+          "sequence": "Left+ 3 Down+ 4",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "HOOAH",
+          "sequence": "Left+ 2 3 4+ ~Down",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Bravo Zulu",
+          "sequence": "Right+ 4 1+ 3 MASH_2",
+          "buttons": 7,
+          "difficulty": "medium"
+        },
+        {
+          "name": "Frontal Assault",
+          "sequence": "2 1 2 2 1+ 3",
+          "buttons": 7,
+          "difficulty": "medium"
+        },
+        {
+          "name": "Last Patrol",
+          "sequence": "Left+ 3 Up+ 4 3",
+          "buttons": 7,
+          "difficulty": "medium"
+        },
+        {
+          "name": "Under Siege",
+          "sequence": "Left+ 2 3 Down+ 3",
+          "buttons": 7,
+          "difficulty": "medium"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Supply Drop",
+          "position": "Close",
+          "sequence": "Left Right Down 3",
+          "tokens": [
+            "Left",
+            "Right",
+            "Down",
+            "3"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "To The Choppa",
+          "position": "Mid",
+          "sequence": "Down Right Left 2",
+          "tokens": [
+            "Down",
+            "Right",
+            "Left",
+            "2"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "spawn",
+      "name": "Spawn",
+      "image": "https://media.eventhubs.com/images/characters/mk11/spawn.png",
+      "combos": [
+        {
+          "name": "Back From Hell",
+          "sequence": "1 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "I'm Already Dead",
+          "sequence": "2 4",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "It's About Power",
+          "sequence": "3 4",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "D-E-D, Dead!",
+          "sequence": "1 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Fighting The Phlebiacs",
+          "sequence": "Left+ 1 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "The King Of Hell",
+          "sequence": "Right+ 2 3",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Vaporizer's Visage",
+          "sequence": "Right+ 2 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "For Wanda",
+          "sequence": "Right+ 4 1 3",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Soul Chamber",
+          "sequence": "1 1+ Left++2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Heaven And Hell",
+          "sequence": "2 4 Up+ 3 2",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Vacillator's Decision",
+          "sequence": "Right+ 2 1 Up+ 2",
+          "buttons": 7,
+          "difficulty": "medium"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Rest In Pieces",
+          "position": "Mid",
+          "sequence": "Right Left Down Down 3",
+          "tokens": [
+            "Right",
+            "Left",
+            "Down",
+            "Down",
+            "3"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Unchained",
+          "position": "Mid",
+          "sequence": "Right Left Right 4",
+          "tokens": [
+            "Right",
+            "Left",
+            "Right",
+            "4"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "sub-zero",
+      "name": "Sub-Zero",
+      "image": "https://media.eventhubs.com/images/characters/mk11/sub-zero.png",
+      "combos": [
+        {
+          "name": "Below Freezing",
+          "sequence": "3 3",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Chinese Ninja Warrior",
+          "sequence": "1 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Frozen Tundra",
+          "sequence": "2 1",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Kold Encounter",
+          "sequence": "1 2 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "New Threat",
+          "sequence": "2 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Icy Grave",
+          "sequence": "Left+ 1 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Permafrost",
+          "sequence": "Left+ 3 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Final Draw",
+          "sequence": "Right+ 2 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Frosty",
+          "sequence": "Left+ 3 2 1",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Frozen Over",
+          "sequence": "Left+ 1 4 3",
+          "buttons": 5,
+          "difficulty": "easy"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "Frozen In Time",
+          "position": "Mid",
+          "sequence": "Right Down Right 4",
+          "tokens": [
+            "Right",
+            "Down",
+            "Right",
+            "4"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Ice-Cutioner",
+          "position": "Mid",
+          "sequence": "Left Right Left 2",
+          "tokens": [
+            "Left",
+            "Right",
+            "Left",
+            "2"
+          ],
+          "type": "fatality"
+        }
+      ]
+    },
+    {
+      "id": "terminator",
+      "name": "Terminator",
+      "image": "https://media.eventhubs.com/images/characters/mk11/terminator.png",
+      "combos": [
+        {
+          "name": "Security Threat",
+          "sequence": "1 2",
+          "buttons": 2,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Robot Apocalypse",
+          "sequence": "2 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Rose From Ashes",
+          "sequence": "1 2 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Eliminate All Humanity",
+          "sequence": "1 2 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "System Overload",
+          "sequence": "Left+ 3 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "No Escape",
+          "sequence": "Right+ 3 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Unstoppable Machine",
+          "sequence": "Right+ 3 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Catastrophic Crash",
+          "sequence": "Left+ 3 1 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Say Goodbye",
+          "sequence": "Right+ 2 1+ 3",
+          "buttons": 6,
+          "difficulty": "easy"
+        }
+      ],
+      "fatalities": [
+        {
+          "name": "I'm Back",
+          "position": "Close",
+          "sequence": "Left Right Left 1",
+          "tokens": [
+            "Left",
+            "Right",
+            "Left",
+            "1"
+          ],
+          "type": "fatality"
+        },
+        {
+          "name": "Target Terminated",
+          "position": "Mid",
+          "sequence": "Down Right Down 4",
+          "tokens": [
+            "Down",
+            "Right",
+            "Down",
+            "4"
+          ],
+          "type": "fatality"
+        }
+      ]
+    }
+  ]
+}

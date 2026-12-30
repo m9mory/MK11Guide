@@ -1,0 +1,373 @@
+{
+ "slug": "kotal-kahn",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "Coatl Parry",
+    "href": "move/mortal-kombat-11-special-move/coatly-parry",
+    "tokens": [
+     "down",
+     "right",
+     "plus",
+     "button_1",
+     "button_hold_1"
+    ]
+   },
+   {
+    "name": "Fatal Blow",
+    "href": "move/mortal-kombat-11-special-move/kotal-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Mehtizquia Cut",
+    "href": "move/mortal-kombat-11-special-move/mehtizquia-cut",
+    "tokens": [
+     "down",
+     "right",
+     "plus",
+     "button_2",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Tonatiuh Beam",
+    "href": "move/mortal-kombat-11-special-move/tonatiuh-beam",
+    "tokens": [
+     "down",
+     "right",
+     "plus",
+     "button_4",
+     "button_interact"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Blade Push",
+    "href": "move/mortal-kombat-11-basic-attacks/blade-push",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Bloody Knuckles",
+    "href": "move/mortal-kombat-11-basic-attacks/bloody-knuckles",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Flick Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/flick-kick",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Heavy Blade",
+    "href": "move/mortal-kombat-11-basic-attacks/heavy-blade",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hop Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/hop-kick",
+    "tokens": [
+     "up",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hop Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/hop-punch",
+    "tokens": [
+     "up",
+     "button_1",
+     "or",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump 1",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-1",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Jump 2",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-2",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-kick",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Knee Shatter",
+    "href": "move/mortal-kombat-11-basic-attacks/knee-shatter",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Low Swipe",
+    "href": "move/mortal-kombat-11-basic-attacks/low-swipe",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Mace Sweep",
+    "href": "move/mortal-kombat-11-basic-attacks/mace-sweep",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Macuahuitl Swipe",
+    "href": "move/mortal-kombat-11-basic-attacks/macuahuitl-swipe",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Rising Kahn",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-kahn",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Rising Mehtizquia (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-mehtizquia",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Royal Backhand",
+    "href": "move/mortal-kombat-11-basic-attacks/royal-backhand",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Side Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/side-strike",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Temple Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/temple-punch",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Tonatiuh Blast (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/tonatiuh-blast",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Toward Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/toward-throw",
+    "tokens": [
+     "button_grab",
+     "plus",
+     "right",
+     "or",
+     "right",
+     "plus",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "1, 2 Punch",
+    "href": "move/mortal-kombat-11-kombo-attacks/basic-kombo",
+    "tokens": [
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Coatl Strikes",
+    "href": "move/mortal-kombat-11-kombo-attacks/coatl-strikes",
+    "tokens": [
+     "button_2",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Cuazquia",
+    "href": "move/mortal-kombat-11-kombo-attacks/cuazquia",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1",
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Impitzoyo",
+    "href": "move/mortal-kombat-11-kombo-attacks/impitzoyo",
+    "tokens": [
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Mahuiztiquez",
+    "href": "move/mortal-kombat-11-kombo-attacks/mahuiztiquez",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_4",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Mehtizquia",
+    "href": "move/mortal-kombat-11-kombo-attacks/mehtizquia",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_2",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Melahuac",
+    "href": "move/mortal-kombat-11-kombo-attacks/melahuac",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Metzli",
+    "href": "move/mortal-kombat-11-kombo-attacks/metzli",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Soleil",
+    "href": "move/mortal-kombat-11-kombo-attacks/soleil",
+    "tokens": [
+     "button_1",
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Tenchalli Bash",
+    "href": "move/mortal-kombat-11-kombo-attacks/tenchalli-bash",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Tlaneltocaz",
+    "href": "move/mortal-kombat-11-kombo-attacks/tlaneltocaz",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Tonaltzintli",
+    "href": "move/mortal-kombat-11-kombo-attacks/tonaltzintli",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_2"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Kat Food (Klose) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/kat-food-klose-fatality",
+    "tokens": [
+     "left",
+     "right",
+     "left",
+     "right",
+     "button_1"
+    ]
+   }
+  ]
+ }
+}

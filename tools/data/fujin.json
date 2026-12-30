@@ -1,0 +1,542 @@
+{
+ "slug": "fujin",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "Advancing Tornado",
+    "href": "move/mortal-kombat-11-special-move/advancing-tornado",
+    "tokens": [
+     "down",
+     "left",
+     "button_2",
+     "right",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Down Krossbow Blast",
+    "href": "move/mortal-kombat-11-special-move/down-krossbow-blast",
+    "tokens": [
+     "left",
+     "right",
+     "button_1",
+     "down",
+     "button_interact",
+     "up",
+     "plus",
+     "button_interact",
+     "down",
+     "plus",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Jet Stream",
+    "href": "move/mortal-kombat-11-special-move/jet-stream",
+    "tokens": [
+     "down",
+     "down",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Krossbow Blast",
+    "href": "move/mortal-kombat-11-special-move/krossbow-blast",
+    "tokens": [
+     "left",
+     "right",
+     "button_1",
+     "button_interact",
+     "up",
+     "plus",
+     "button_interact",
+     "down",
+     "plus",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Retreating Tornado",
+    "href": "move/mortal-kombat-11-special-move/retreating-tornado",
+    "tokens": [
+     "down",
+     "left",
+     "button_2",
+     "left",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Tornado",
+    "href": "move/mortal-kombat-11-special-move/tornado",
+    "tokens": [
+     "down",
+     "left",
+     "button_2",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Up Krossbow Blast",
+    "href": "move/mortal-kombat-11-special-move/up-krossbow-blast",
+    "tokens": [
+     "left",
+     "right",
+     "button_1",
+     "up",
+     "button_interact",
+     "up",
+     "plus",
+     "button_interact",
+     "down",
+     "plus",
+     "button_interact"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "(Air) Breakaway",
+    "href": "move/mortal-kombat-11-basic-attacks/air-breakaway",
+    "tokens": [
+     "down",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Backward Getup Roll",
+    "href": "move/mortal-kombat-11-basic-attacks/backward-getup-roll",
+    "tokens": [
+     "left",
+     "plus",
+     "button_stance"
+    ]
+   },
+   {
+    "name": "Bending Wind",
+    "href": "move/mortal-kombat-11-basic-attacks/bending-wind",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Bo Rai Toe",
+    "href": "move/mortal-kombat-11-basic-attacks/bo-rai-toe",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Close Bending Wind",
+    "href": "move/mortal-kombat-11-basic-attacks/close-bending-wind",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "left"
+    ]
+   },
+   {
+    "name": "Crosswind",
+    "href": "move/mortal-kombat-11-basic-attacks/crosswind",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Flick Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/flick-kick",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Flying Slash",
+    "href": "move/mortal-kombat-11-basic-attacks/flying-slash",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Forward Getup Roll",
+    "href": "move/mortal-kombat-11-basic-attacks/forward-getup-roll",
+    "tokens": [
+     "right",
+     "plus",
+     "button_stance"
+    ]
+   },
+   {
+    "name": "Gut Shot",
+    "href": "move/mortal-kombat-11-basic-attacks/gut-shot",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Heavy Gust (Get Up/Flawless Block)",
+    "href": "move/mortal-kombat-11-basic-attacks/heavy-gust-get-flawless-block",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Hilt Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/hilt-strike",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Kai Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/kai-kick",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Knee Buckler",
+    "href": "move/mortal-kombat-11-basic-attacks/knee-buckler",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Low Drift",
+    "href": "move/mortal-kombat-11-basic-attacks/low-drift",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Lui He Kick (Hop Attack)",
+    "href": "move/mortal-kombat-11-basic-attacks/lui-he-kick-hop-attack",
+    "tokens": [
+     "up",
+     "button_3",
+     "or",
+     "up",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Overhead Slash (Hop Attack)",
+    "href": "move/mortal-kombat-11-basic-attacks/overhead-slash-hop-attack",
+    "tokens": [
+     "up",
+     "button_1",
+     "or",
+     "up",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Quick Slice",
+    "href": "move/mortal-kombat-11-basic-attacks/quick-slice",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Rising Storm",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-storm",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Spinning Kusanagi (Get Up/Flawless Block)",
+    "href": "move/mortal-kombat-11-basic-attacks/spinning-kusanagi-get-flawless-b",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Storm Boot",
+    "href": "move/mortal-kombat-11-basic-attacks/storm-boot",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Straight Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/straight-punch",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Swirl Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/swirl-kick",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Takedown",
+    "href": "move/mortal-kombat-11-basic-attacks/takedown",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Toward Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/toward-throw",
+    "tokens": [
+     "right",
+     "plus",
+     "button_grab",
+     "or",
+     "right",
+     "plus",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "Aerokinesis",
+    "href": "move/mortal-kombat-11-kombo-attacks/aerokinesis",
+    "tokens": [
+     "button_1",
+     "button_2",
+     "button_4",
+     "button_3",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Blown Away",
+    "href": "move/mortal-kombat-11-kombo-attacks/blown-away",
+    "tokens": [
+     "button_4",
+     "button_2",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Calm Before The Storm",
+    "href": "move/mortal-kombat-11-kombo-attacks/calm-storm",
+    "tokens": [
+     "button_2",
+     "button_3",
+     "button_2",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Fatal Edge",
+    "href": "move/mortal-kombat-11-kombo-attacks/fatal-edge",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Funnel Cloud",
+    "href": "move/mortal-kombat-11-kombo-attacks/funnel-cloud",
+    "tokens": [
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Gusting Cyclone",
+    "href": "move/mortal-kombat-11-kombo-attacks/gusting-cyclone",
+    "tokens": [
+     "button_1",
+     "button_1",
+     "up",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Heavenly Hilt",
+    "href": "move/mortal-kombat-11-kombo-attacks/heavenly-hilt",
+    "tokens": [
+     "button_2",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Howling Winds",
+    "href": "move/mortal-kombat-11-kombo-attacks/howling-winds",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_1",
+     "button_2",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Kool Breeze",
+    "href": "move/mortal-kombat-11-kombo-attacks/kool-breeze",
+    "tokens": [
+     "button_1",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Krushing Zephyr",
+    "href": "move/mortal-kombat-11-kombo-attacks/krushing-zephyr",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Tailwind",
+    "href": "move/mortal-kombat-11-kombo-attacks/tailwind",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Tornado Twist",
+    "href": "move/mortal-kombat-11-kombo-attacks/tornado-twist",
+    "tokens": [
+     "button_2",
+     "button_3",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Typhoon Release",
+    "href": "move/mortal-kombat-11-kombo-attacks/typhoon-release",
+    "tokens": [
+     "button_4",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Whirlwind",
+    "href": "move/mortal-kombat-11-kombo-attacks/whirlwind",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Heavy Winds (Brutality)",
+    "href": "move/mortal-kombat-11-finishing-moves/heavy-winds-brutality",
+    "tokens": [
+     "button_grab"
+    ]
+   },
+   {
+    "name": "Let's Go Fly A Kite (Mid) (Friendship)",
+    "href": "move/mortal-kombat-11-finishing-moves/lets-go-fly-kite-mid-friendship",
+    "tokens": [
+     "left",
+     "down",
+     "left",
+     "down",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Stage Fatality (Close)",
+    "href": "move/mortal-kombat-11-finishing-moves/stage-fatality-close",
+    "tokens": [
+     "down",
+     "down",
+     "down",
+     "button_4"
+    ]
+   },
+   {
+    "name": "The Klassic (Brutality)",
+    "href": "move/mortal-kombat-11-finishing-moves/klassic-brutality",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Twisted Twister (Close) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/twisted-twister-close-fatality",
+    "tokens": [
+     "right",
+     "left",
+     "down",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Wind Blade (Far) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/wind-blade-far-fatality",
+    "tokens": [
+     "left",
+     "down",
+     "down",
+     "left",
+     "button_1"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,402 @@
+{
+ "slug": "jacqui",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "Bionic Dash",
+    "href": "move/mortal-kombat-11-special-move/bionic-dash",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Fatal Blow",
+    "href": "move/mortal-kombat-11-special-move/wall-justice-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Grease Kick",
+    "href": "move/mortal-kombat-11-special-move/grease-kick",
+    "tokens": [
+     "down",
+     "left",
+     "plus",
+     "button_4",
+     "button_hold_4",
+     "button_interact"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Cyber Heel (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/cyber-heel",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Cyber Hook",
+    "href": "move/mortal-kombat-11-basic-attacks/cyber-hook",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Gauntlet Slam",
+    "href": "move/mortal-kombat-11-basic-attacks/gauntlet-slam",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Gut Buster",
+    "href": "move/mortal-kombat-11-basic-attacks/gut-buster",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Heel Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/heel-strike",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hop Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/hop-kick",
+    "tokens": [
+     "up",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hop Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/hop-punch",
+    "tokens": [
+     "up",
+     "button_1",
+     "or",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump 1",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-1",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Jump 2",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-2",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-kick",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Leaping Bow",
+    "href": "move/mortal-kombat-11-basic-attacks/leaping-bow",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Mix Up",
+    "href": "move/mortal-kombat-11-basic-attacks/mix-up",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Quick Jab",
+    "href": "move/mortal-kombat-11-basic-attacks/quick-jab",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Quick Reflex (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/quick-reflex",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Roundhouse",
+    "href": "move/mortal-kombat-11-basic-attacks/roundhouse",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Side Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/side-kick",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Side Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/side-strike",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Sliding Heel",
+    "href": "move/mortal-kombat-11-basic-attacks/sliding-heel",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Spec Hop",
+    "href": "move/mortal-kombat-11-basic-attacks/spec-hop",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Step Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/step-kick",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Straight Jab",
+    "href": "move/mortal-kombat-11-basic-attacks/straight-jab",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Toe Jam",
+    "href": "move/mortal-kombat-11-basic-attacks/toe-jam",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "All For One",
+    "href": "move/mortal-kombat-11-kombo-attacks/all-one",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3",
+     "button_1",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Danger Zone",
+    "href": "move/mortal-kombat-11-kombo-attacks/danger-zone",
+    "tokens": [
+     "button_3",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Energy Overdrive (Rapidly)",
+    "href": "move/mortal-kombat-11-kombo-attacks/energy-overdrive",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Fallin' Soldier",
+    "href": "move/mortal-kombat-11-kombo-attacks/fallin-soldier",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Going Ballistic",
+    "href": "move/mortal-kombat-11-kombo-attacks/going-ballistic",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Ground Recon",
+    "href": "move/mortal-kombat-11-kombo-attacks/ground-recon",
+    "tokens": [
+     "button_1",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Hawkeye",
+    "href": "move/mortal-kombat-11-kombo-attacks/hawkeye",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_2"
+    ]
+   },
+   {
+    "name": "In The Trenches",
+    "href": "move/mortal-kombat-11-kombo-attacks/trenches",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_2",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Jab Kombo",
+    "href": "move/mortal-kombat-11-kombo-attacks/jab-kombo",
+    "tokens": [
+     "button_1",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Justice For All",
+    "href": "move/mortal-kombat-11-kombo-attacks/justice-all",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3",
+     "button_1",
+     "button_4",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Lost Dog Tags",
+    "href": "move/mortal-kombat-11-kombo-attacks/lost-dog-tags",
+    "tokens": [
+     "button_4",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Snake Eater",
+    "href": "move/mortal-kombat-11-kombo-attacks/snake-eater",
+    "tokens": [
+     "button_2",
+     "button_2",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Total Overload",
+    "href": "move/mortal-kombat-11-kombo-attacks/total-overload",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Trained To Kill",
+    "href": "move/mortal-kombat-11-kombo-attacks/trained-kill",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "True Hero",
+    "href": "move/mortal-kombat-11-kombo-attacks/true-hero",
+    "tokens": [
+     "button_2",
+     "button_2"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Nothin' But Neck (Mid) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/nothin-neck-mid-fatality",
+    "tokens": [
+     "left",
+     "right",
+     "left",
+     "button_4"
+    ]
+   }
+  ]
+ }
+}

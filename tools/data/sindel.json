@@ -1,0 +1,491 @@
+{
+ "slug": "sindel",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "(Air) Regal Presence",
+    "href": "move/mortal-kombat-11-special-move/air-regal-presence",
+    "tokens": [
+     "down",
+     "left",
+     "button_3",
+     "left",
+     "left",
+     "or",
+     "right",
+     "right",
+     "down"
+    ]
+   },
+   {
+    "name": "(Air) Whip & Flip",
+    "href": "move/mortal-kombat-11-special-move/air-whip-flip",
+    "tokens": [
+     "jump",
+     "down",
+     "left",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Close Whip & Flip",
+    "href": "move/mortal-kombat-11-special-move/close-whip-flip",
+    "tokens": [
+     "down",
+     "left",
+     "button_4",
+     "left"
+    ]
+   },
+   {
+    "name": "Far Whip & Flip",
+    "href": "move/mortal-kombat-11-special-move/far-whip-flip",
+    "tokens": [
+     "down",
+     "left",
+     "button_4",
+     "right"
+    ]
+   },
+   {
+    "name": "Hair Kut",
+    "href": "move/mortal-kombat-11-special-move/hair-kut",
+    "tokens": [
+     "down",
+     "left",
+     "button_1",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Mane Squeeze",
+    "href": "move/mortal-kombat-11-special-move/mane-squeeze",
+    "tokens": [
+     "left",
+     "right",
+     "button_1",
+     "button_interact",
+     "button_interact",
+     "hold_left"
+    ]
+   },
+   {
+    "name": "Regal Presence",
+    "href": "move/mortal-kombat-11-special-move/regal-presence",
+    "tokens": [
+     "down",
+     "left",
+     "button_3",
+     "left",
+     "left",
+     "or",
+     "right",
+     "right",
+     "down"
+    ]
+   },
+   {
+    "name": "Scream",
+    "href": "move/mortal-kombat-11-special-move/scream",
+    "tokens": [
+     "left",
+     "right",
+     "button_2",
+     "button_hold_2",
+     "button_interact",
+     "left",
+     "plus",
+     "button_block"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "Achilles Slicer",
+    "href": "move/mortal-kombat-11-basic-attacks/achilles-slicer",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Aerial Burst",
+    "href": "move/mortal-kombat-11-basic-attacks/aerial-burst",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "(Air) Breakaway",
+    "href": "move/mortal-kombat-11-basic-attacks/air-breakaway",
+    "tokens": [
+     "down",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Arcane Overload",
+    "href": "move/mortal-kombat-11-basic-attacks/arcane-overload",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Crashing Edict (Hop Attack)",
+    "href": "move/mortal-kombat-11-basic-attacks/crashing-edict-hop-attack",
+    "tokens": [
+     "up",
+     "plus",
+     "button_1",
+     "or",
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Edenian Burst",
+    "href": "move/mortal-kombat-11-basic-attacks/edenian-burst",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Getup Backward Roll",
+    "href": "move/mortal-kombat-11-basic-attacks/getup-backward-roll",
+    "tokens": [
+     "left",
+     "plus",
+     "button_stance"
+    ]
+   },
+   {
+    "name": "Getup Forward Roll",
+    "href": "move/mortal-kombat-11-basic-attacks/getup-forward-roll",
+    "tokens": [
+     "right",
+     "plus",
+     "button_stance"
+    ]
+   },
+   {
+    "name": "Hair Snap (Get Up/Flawless Block)",
+    "href": "move/mortal-kombat-11-basic-attacks/hair-snap-get-flawless-block",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Heel Drop",
+    "href": "move/mortal-kombat-11-basic-attacks/heel-drop",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Kewl Whip",
+    "href": "move/mortal-kombat-11-basic-attacks/kewl-whip",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Leaping Heel",
+    "href": "move/mortal-kombat-11-basic-attacks/leaping-heel",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Patella Smash",
+    "href": "move/mortal-kombat-11-basic-attacks/patella-smash",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Rising Purpose",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-purpose",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Royal Descent",
+    "href": "move/mortal-kombat-11-basic-attacks/royal-descent",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Royal Procession",
+    "href": "move/mortal-kombat-11-basic-attacks/royal-procession",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Royal Whip",
+    "href": "move/mortal-kombat-11-basic-attacks/royal-whip",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Screech (Get Up/Flawless Block)",
+    "href": "move/mortal-kombat-11-basic-attacks/screech-get-flawless-block",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Shrill Screech",
+    "href": "move/mortal-kombat-11-basic-attacks/shrill-screech",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Spiral Weave (Hop Attack)",
+    "href": "move/mortal-kombat-11-basic-attacks/spiral-weave-hop-attack",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3",
+     "or",
+     "up",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Throat Cutter",
+    "href": "move/mortal-kombat-11-basic-attacks/throat-cutter",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Tousle Twist",
+    "href": "move/mortal-kombat-11-basic-attacks/tousle-twist",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Toward Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/toward-throw",
+    "tokens": [
+     "right",
+     "plus",
+     "button_grab",
+     "or",
+     "right",
+     "plus",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "Back It Up",
+    "href": "move/mortal-kombat-11-kombo-attacks/back-it",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_4",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Banshee's Cry",
+    "href": "move/mortal-kombat-11-kombo-attacks/banshees-cry",
+    "tokens": [
+     "button_2",
+     "button_3",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Bride Of Kahn",
+    "href": "move/mortal-kombat-11-kombo-attacks/bride-kahn",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_4",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Come Forward",
+    "href": "move/mortal-kombat-11-kombo-attacks/come-forward",
+    "tokens": [
+     "button_1",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Dark Intentions",
+    "href": "move/mortal-kombat-11-kombo-attacks/dark-intentions",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4",
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Evil Queen",
+    "href": "move/mortal-kombat-11-kombo-attacks/evil-queen",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1",
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jerrod's Betrayer",
+    "href": "move/mortal-kombat-11-kombo-attacks/jerrods-betrayer",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Malevolent Queen",
+    "href": "move/mortal-kombat-11-kombo-attacks/malevolent-queen",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1",
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Pathetic And Weak",
+    "href": "move/mortal-kombat-11-kombo-attacks/pathetic-and-weak",
+    "tokens": [
+     "button_2",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Queen's Wrath",
+    "href": "move/mortal-kombat-11-kombo-attacks/queens-wrath",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Edenian Guillotine (Brutality)",
+    "href": "move/mortal-kombat-11-finishing-moves/edenian-guillotine-brutality",
+    "tokens": [
+     "right",
+     "plus",
+     "button_grab",
+     "or",
+     "right",
+     "plus",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Edenian Royal Decree (Fatal Blow)",
+    "href": "move/mortal-kombat-11-finishing-moves/edenian-royal-decree-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Hair Today Gone Tomorrow (Mid) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/hair-today-gone-tomorrow-mid-fat",
+    "tokens": [
+     "left",
+     "right",
+     "left",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Scream Queen (Klose) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/scream-queen-close",
+    "tokens": [
+     "down",
+     "down",
+     "right",
+     "button_4"
+    ]
+   },
+   {
+    "name": "The Klassic (Brutality)",
+    "href": "move/mortal-kombat-11-finishing-moves/klassic-brutality",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   }
+  ]
+ }
+}

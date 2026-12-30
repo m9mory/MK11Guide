@@ -1,0 +1,512 @@
+{
+ "slug": "raiden",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "Far Lightning Strike",
+    "href": "move/mortal-kombat-11-special-move/far-lightning-strike",
+    "tokens": [
+     "down",
+     "right",
+     "plus",
+     "button_2",
+     "right",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Air Electric Fly",
+    "href": "move/mortal-kombat-11-special-move/air-electric-fly",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_3",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Electric Fly",
+    "href": "move/mortal-kombat-11-special-move/electric-fly",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_3",
+     "button_hold_3",
+     "down",
+     "down",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Far Sparkport",
+    "href": "move/mortal-kombat-11-special-move/far-sparkport",
+    "tokens": [
+     "down",
+     "up",
+     "right"
+    ]
+   },
+   {
+    "name": "Fatal Blow",
+    "href": "move/mortal-kombat-11-special-move/thunder-take-you-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "In Front Sparkport",
+    "href": "move/mortal-kombat-11-special-move/front-sparkport",
+    "tokens": [
+     "down",
+     "up",
+     "left"
+    ]
+   },
+   {
+    "name": "In Place Sparkport",
+    "href": "move/mortal-kombat-11-special-move/place-sparkport",
+    "tokens": [
+     "down",
+     "up",
+     "down"
+    ]
+   },
+   {
+    "name": "Klose Lightning Strike",
+    "href": "move/mortal-kombat-11-special-move/klose-lightning-strike",
+    "tokens": [
+     "down",
+     "right",
+     "plus",
+     "button_2",
+     "left",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Lightning Bolt",
+    "href": "move/mortal-kombat-11-special-move/lightning-bolt",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_1",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Lightning Strike",
+    "href": "move/mortal-kombat-11-special-move/lightning-strike",
+    "tokens": [
+     "down",
+     "right",
+     "plus",
+     "button_2",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Sparkport",
+    "href": "move/mortal-kombat-11-special-move/sparkport",
+    "tokens": [
+     "down",
+     "up",
+     "button_interact"
+    ]
+   }
+  ],
+  "Variation B Moves": [
+   {
+    "name": "Jo Push",
+    "href": "move/mortal-kombat-11-variation-b-mov/jo-push",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_1"
+    ]
+   }
+  ],
+  "Variation C Moves": [
+   {
+    "name": "Lightning Storm",
+    "href": "move/mortal-kombat-11-variation-c-mov/lightning-storm",
+    "tokens": [
+     "down",
+     "up"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Chop Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/chop-kick",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Crawling Storm",
+    "href": "move/mortal-kombat-11-basic-attacks/crawling-storm",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Electric Current (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/electric-current-get-attack",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Flick Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/flick-kick",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "God Fist",
+    "href": "move/mortal-kombat-11-basic-attacks/god-fist",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Hammer Fists",
+    "href": "move/mortal-kombat-11-basic-attacks/hammer-fists",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Heavy Palm",
+    "href": "move/mortal-kombat-11-basic-attacks/heavy-palm",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Heavy Storm",
+    "href": "move/mortal-kombat-11-basic-attacks/heavy-storm",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "High Poke",
+    "href": "move/mortal-kombat-11-basic-attacks/high-poke",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "High Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/high-strike",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hop Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/heavy-thunder-quick-jumping-atta",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hop Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/lightning-hammer-quick-jumping-a",
+    "tokens": [
+     "up",
+     "plus",
+     "button_1",
+     "or",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump 1",
+    "href": "move/mortal-kombat-11-basic-attacks/god-strike",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Jump 2",
+    "href": "move/mortal-kombat-11-basic-attacks/light-shock",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/lightning-kick",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Low Boot",
+    "href": "move/mortal-kombat-11-basic-attacks/low-boot",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Rising Lightning",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-lightning",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Shocker (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/shocker-get-attack",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Side Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/side-strike",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Spinning Heel",
+    "href": "move/mortal-kombat-11-basic-attacks/spinning-heel",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Straight Shock",
+    "href": "move/mortal-kombat-11-basic-attacks/straight-shock",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Sweeping Storm",
+    "href": "move/mortal-kombat-11-basic-attacks/sweeping-storm",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Thunder Knee",
+    "href": "move/mortal-kombat-11-basic-attacks/thunder-knee",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "Deadly Storm",
+    "href": "move/mortal-kombat-11-kombo-attacks/deadly-storm",
+    "tokens": [
+     "button_3",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Distant Thunder",
+    "href": "move/mortal-kombat-11-kombo-attacks/distant-thunder",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Divine Power",
+    "href": "move/mortal-kombat-11-kombo-attacks/divine-power",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Downpour",
+    "href": "move/mortal-kombat-11-kombo-attacks/downpour",
+    "tokens": [
+     "button_1",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Elder Fury",
+    "href": "move/mortal-kombat-11-kombo-attacks/elder-fury",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Flash Storm",
+    "href": "move/mortal-kombat-11-kombo-attacks/flash-storm",
+    "tokens": [
+     "button_2",
+     "button_4"
+    ]
+   },
+   {
+    "name": "God's Might",
+    "href": "move/mortal-kombat-11-kombo-attacks/gods-might",
+    "tokens": [
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Immortal Strikes",
+    "href": "move/mortal-kombat-11-kombo-attacks/immortal-strikes",
+    "tokens": [
+     "button_2",
+     "button_4",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Massive Destruction",
+    "href": "move/mortal-kombat-11-kombo-attacks/massive-destruction",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Might of Mordulus",
+    "href": "move/mortal-kombat-11-kombo-attacks/might-mordulus",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_1",
+     "button_2",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Overload",
+    "href": "move/mortal-kombat-11-kombo-attacks/overload",
+    "tokens": [
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Power Discharge",
+    "href": "move/mortal-kombat-11-kombo-attacks/power-discharge",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_2",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Sudden Energy",
+    "href": "move/mortal-kombat-11-kombo-attacks/sudden-energy",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "The Calm",
+    "href": "move/mortal-kombat-11-kombo-attacks/calm",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_1"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Alternating Kurrent (Mid) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/alternating-kurrent-mid",
+    "tokens": [
+     "left",
+     "down",
+     "left",
+     "button_1"
+    ]
+   }
+  ]
+ }
+}

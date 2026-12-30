@@ -1,0 +1,187 @@
+[
+    {
+        "slug":  "baraka",
+        "name":  "Baraka",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/baraka.png"
+    },
+    {
+        "slug":  "cassie-cage",
+        "name":  "Cassie Cage",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/cassie-cage.png"
+    },
+    {
+        "slug":  "cetrion",
+        "name":  "Cetrion",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/cetrion.png"
+    },
+    {
+        "slug":  "dvorah",
+        "name":  "D\u0026#39;Vorah",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/dvorah.png"
+    },
+    {
+        "slug":  "erron-black",
+        "name":  "Erron Black",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/erron-black.png"
+    },
+    {
+        "slug":  "frost",
+        "name":  "Frost",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/frost.png"
+    },
+    {
+        "slug":  "fujin",
+        "name":  "Fujin",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/fujin.png"
+    },
+    {
+        "slug":  "geras",
+        "name":  "Geras",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/geras.png"
+    },
+    {
+        "slug":  "jacqui",
+        "name":  "Jacqui",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/jacqui.png"
+    },
+    {
+        "slug":  "jade",
+        "name":  "Jade",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/jade.png"
+    },
+    {
+        "slug":  "jax",
+        "name":  "Jax",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/jax.png"
+    },
+    {
+        "slug":  "johnny-cage",
+        "name":  "Johnny Cage",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/johnny-cage.png"
+    },
+    {
+        "slug":  "joker",
+        "name":  "Joker",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/joker.png"
+    },
+    {
+        "slug":  "kabal",
+        "name":  "Kabal",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/kabal.png"
+    },
+    {
+        "slug":  "kano",
+        "name":  "Kano",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/kano.png"
+    },
+    {
+        "slug":  "kitana",
+        "name":  "Kitana",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/kitana.png"
+    },
+    {
+        "slug":  "kollector",
+        "name":  "Kollector",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/kollector.png"
+    },
+    {
+        "slug":  "kotal-kahn",
+        "name":  "Kotal Kahn",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/kotal-kahn.png"
+    },
+    {
+        "slug":  "kung-lao",
+        "name":  "Kung Lao",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/kung-lao.png"
+    },
+    {
+        "slug":  "liu-kang",
+        "name":  "Liu Kang",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/liu-kang.png"
+    },
+    {
+        "slug":  "mileena",
+        "name":  "Mileena",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/mileena.png"
+    },
+    {
+        "slug":  "nightwolf",
+        "name":  "Nightwolf",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/nightwolf.png"
+    },
+    {
+        "slug":  "noob-saibot",
+        "name":  "Noob Saibot",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/noob-saibot.png"
+    },
+    {
+        "slug":  "raiden",
+        "name":  "Raiden",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/raiden.png"
+    },
+    {
+        "slug":  "rain",
+        "name":  "Rain",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/rain.png"
+    },
+    {
+        "slug":  "rambo",
+        "name":  "Rambo",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/rambo.png"
+    },
+    {
+        "slug":  "robocop",
+        "name":  "RoboCop",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/robocop.png"
+    },
+    {
+        "slug":  "scorpion",
+        "name":  "Scorpion",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/scorpion.png"
+    },
+    {
+        "slug":  "shang-tsung",
+        "name":  "Shang Tsung",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/shang-tsung.png"
+    },
+    {
+        "slug":  "shao-kahn",
+        "name":  "Shao Kahn",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/shao-kahn.png"
+    },
+    {
+        "slug":  "sheeva",
+        "name":  "Sheeva",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/sheeva.png"
+    },
+    {
+        "slug":  "sindel",
+        "name":  "Sindel",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/sindel.png"
+    },
+    {
+        "slug":  "skarlet",
+        "name":  "Skarlet",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/skarlet.png"
+    },
+    {
+        "slug":  "sonya",
+        "name":  "Sonya",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/sonya.png"
+    },
+    {
+        "slug":  "spawn",
+        "name":  "Spawn",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/spawn.png"
+    },
+    {
+        "slug":  "sub-zero",
+        "name":  "Sub-Zero",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/sub-zero.png"
+    },
+    {
+        "slug":  "terminator",
+        "name":  "Terminator",
+        "img":  "https://media.eventhubs.com/images/characters/mk11/terminator.png"
+    }
+]

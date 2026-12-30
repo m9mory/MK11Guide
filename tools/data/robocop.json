@@ -1,0 +1,548 @@
+{
+ "slug": "robocop",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "(Air) OCP Charge",
+    "href": "move/mortal-kombat-11-special-move/air-ocp-charge",
+    "tokens": [
+     "left",
+     "right",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Close Shoulder Crowd Control Cannon",
+    "href": "move/mortal-kombat-11-special-move/close-shoulder-crowd-control-can",
+    "tokens": [
+     "down",
+     "left",
+     "button_4",
+     "left",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Cobra Assault Cannon",
+    "href": "move/mortal-kombat-11-special-move/cobra-assault-cannon",
+    "tokens": [
+     "left",
+     "right",
+     "button_2",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Electric Shield",
+    "href": "move/mortal-kombat-11-special-move/electric-shield",
+    "tokens": [
+     "right",
+     "down",
+     "left",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Far Shoulder Crowd Control Cannon",
+    "href": "move/mortal-kombat-11-special-move/far-shoulder-crowd-control-canno",
+    "tokens": [
+     "down",
+     "left",
+     "button_4",
+     "right",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Flamethrower",
+    "href": "move/mortal-kombat-11-special-move/flamethrower",
+    "tokens": [
+     "left",
+     "right",
+     "button_3",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "High Auto-9",
+    "href": "move/mortal-kombat-11-special-move/high-auto-9",
+    "tokens": [
+     "down",
+     "left",
+     "button_1",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Riot Shield",
+    "href": "move/mortal-kombat-11-special-move/riot-shield",
+    "tokens": [
+     "down",
+     "left",
+     "button_2",
+     "button_hold_2",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Shoulder Crowd Control Cannon",
+    "href": "move/mortal-kombat-11-special-move/shoulder-crowd-control-cannon",
+    "tokens": [
+     "down",
+     "left",
+     "button_4",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Straight Auto-9",
+    "href": "move/mortal-kombat-11-special-move/straight-auto-9",
+    "tokens": [
+     "left",
+     "right",
+     "button_1",
+     "button_interact"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "(Air) Breakaway",
+    "href": "move/mortal-kombat-11-basic-attacks/air-breakaway",
+    "tokens": [
+     "down",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Ankle Breaker",
+    "href": "move/mortal-kombat-11-basic-attacks/ankle-breaker",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Backward Getup Roll",
+    "href": "move/mortal-kombat-11-basic-attacks/backward-getup-roll",
+    "tokens": [
+     "left",
+     "plus",
+     "button_stance"
+    ]
+   },
+   {
+    "name": "Bending Steel",
+    "href": "move/mortal-kombat-11-basic-attacks/bending-steel",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Cyber Knee (Hop Attack)",
+    "href": "move/mortal-kombat-11-basic-attacks/cyber-knee-hop-attack",
+    "tokens": [
+     "up",
+     "button_3",
+     "or",
+     "up",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Cyborg Chop (Hop Attack)",
+    "href": "move/mortal-kombat-11-basic-attacks/cyborg-chop-hop-attack",
+    "tokens": [
+     "up",
+     "button_1",
+     "or",
+     "up",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Forward Getup Roll",
+    "href": "move/mortal-kombat-11-basic-attacks/forward-getup-roll",
+    "tokens": [
+     "right",
+     "plus",
+     "button_stance"
+    ]
+   },
+   {
+    "name": "Gut Buster",
+    "href": "move/mortal-kombat-11-basic-attacks/gut-buster",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Heavy Hand",
+    "href": "move/mortal-kombat-11-basic-attacks/heavy-hand",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Heavy Heel",
+    "href": "move/mortal-kombat-11-basic-attacks/heavy-heel",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Heavy Swipe",
+    "href": "move/mortal-kombat-11-basic-attacks/heavy-swipe",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Knee Kapper",
+    "href": "move/mortal-kombat-11-basic-attacks/knee-kapper",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Koncealed Weapon",
+    "href": "move/mortal-kombat-11-basic-attacks/koncealed-weapon",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Kriminal Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/kriminal-kick",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Lethal Stab (Get Up/Flawless Block)",
+    "href": "move/mortal-kombat-11-basic-attacks/lethal-stab",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Low Stab",
+    "href": "move/mortal-kombat-11-basic-attacks/low-stab",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Omni Strike (Get Up/Flawless Block)",
+    "href": "move/mortal-kombat-11-basic-attacks/omni-strike-get-flawless-block",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Quick Spray",
+    "href": "move/mortal-kombat-11-basic-attacks/quick-spray",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Rising Spike",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-spike",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Riveting Blow",
+    "href": "move/mortal-kombat-11-basic-attacks/riveting-blow",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Spike Drop",
+    "href": "move/mortal-kombat-11-basic-attacks/spike-drop",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Spike Swipe",
+    "href": "move/mortal-kombat-11-basic-attacks/spike-swipe",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Spray And Pray",
+    "href": "move/mortal-kombat-11-basic-attacks/spray-and-pray",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Straight Steel",
+    "href": "move/mortal-kombat-11-basic-attacks/straight-steel",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Strong Armed",
+    "href": "move/mortal-kombat-11-basic-attacks/strong-armed",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "Close Heavy Hand Of The Law",
+    "href": "move/mortal-kombat-11-kombo-attacks/close-heavy-hand-law",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_2",
+     "left"
+    ]
+   },
+   {
+    "name": "Crime Prevention Unit 001",
+    "href": "move/mortal-kombat-11-kombo-attacks/crime-prevention-unit-001",
+    "tokens": [
+     "button_1",
+     "button_2",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Directive Klassified",
+    "href": "move/mortal-kombat-11-kombo-attacks/directive-klassified",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Don't Move Creep",
+    "href": "move/mortal-kombat-11-kombo-attacks/dont-move-creep",
+    "tokens": [
+     "button_1",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Far Heavy Hand Of The Law",
+    "href": "move/mortal-kombat-11-kombo-attacks/far-heavy-hand-law",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_2",
+     "right"
+    ]
+   },
+   {
+    "name": "Heavy Hand Of The Law",
+    "href": "move/mortal-kombat-11-kombo-attacks/heavy-hand-law",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "I'd Buy That For A Dollar!",
+    "href": "move/mortal-kombat-11-kombo-attacks/id-buy-dollar",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "I'll Call You An Ambulance",
+    "href": "move/mortal-kombat-11-kombo-attacks/ill-call-you-ambulance",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Locked Down",
+    "href": "move/mortal-kombat-11-kombo-attacks/locked-down",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Officer Murphy's Law",
+    "href": "move/mortal-kombat-11-kombo-attacks/officer-murphys-law",
+    "tokens": [
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Protect The Innocent",
+    "href": "move/mortal-kombat-11-kombo-attacks/protect-innocent",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3",
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Serve The Public Trust",
+    "href": "move/mortal-kombat-11-kombo-attacks/serve-public-trust",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Stay Out Of Trouble",
+    "href": "move/mortal-kombat-11-kombo-attacks/stay-out-trouble",
+    "tokens": [
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Uphold The Law",
+    "href": "move/mortal-kombat-11-kombo-attacks/uphold-law",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3",
+     "button_2",
+     "button_2",
+     "button_1",
+     "button_1",
+     "button_1"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Breakin' It Down (Mid) (Friendship)",
+    "href": "move/mortal-kombat-11-finishing-moves/breakin-it-down-mid-friendship",
+    "tokens": [
+     "left",
+     "down",
+     "right",
+     "down",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Dead Or Alive (Close) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/dead-or-alive-close-fatality",
+    "tokens": [
+     "left",
+     "right",
+     "down",
+     "down",
+     "button_2"
+    ]
+   },
+   {
+    "name": "ED-209 (Fatal Blow)",
+    "href": "move/mortal-kombat-11-finishing-moves/ed-209-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Kase Klosed (Brutality)",
+    "href": "move/mortal-kombat-11-finishing-moves/kase-klosed-brutality",
+    "tokens": [
+     "right",
+     "plus",
+     "button_grab"
+    ]
+   },
+   {
+    "name": "Stage Fatality (Close)",
+    "href": "move/mortal-kombat-11-finishing-moves/stage-fatality-close",
+    "tokens": [
+     "left",
+     "down",
+     "down",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Thank You For Your Cooperation (Mid) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/thank-you-your-cooperation-mid-f",
+    "tokens": [
+     "right",
+     "down",
+     "right",
+     "button_1"
+    ]
+   }
+  ]
+ }
+}

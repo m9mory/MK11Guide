@@ -1,0 +1,386 @@
+{
+ "slug": "jade",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "Blazing Nitro Kick",
+    "href": "move/mortal-kombat-11-special-move/blazing-nitro-kick",
+    "tokens": [
+     "down",
+     "right",
+     "plus",
+     "button_4",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Deadly Butterfly",
+    "href": "move/mortal-kombat-11-special-move/deadly-butterfly",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Dodging Shadows",
+    "href": "move/mortal-kombat-11-special-move/dodging-shadows",
+    "tokens": [
+     "down",
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Fatal Blow",
+    "href": "move/mortal-kombat-11-special-move/edenian-knight-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Razor-Rang",
+    "href": "move/mortal-kombat-11-special-move/razer-rang",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_1",
+     "button_interact"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Edenian Dance",
+    "href": "move/mortal-kombat-11-basic-attacks/edenian-dance",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Glaiver Saver (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/glaiver-saver",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Heavens Heel (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/heavens-heel",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Hop Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/edenian-drill",
+    "tokens": [
+     "up",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hop Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/staff-slam",
+    "tokens": [
+     "up",
+     "button_1",
+     "or",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump 1",
+    "href": "move/mortal-kombat-11-basic-attacks/edenian-palm",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Jump 2",
+    "href": "move/mortal-kombat-11-basic-attacks/pole-bash",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/warriors-heel",
+    "tokens": [
+     "jump",
+     "button_3",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Knee Breaker",
+    "href": "move/mortal-kombat-11-basic-attacks/knee-breaker",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Palm Bash",
+    "href": "move/mortal-kombat-11-basic-attacks/palm-bash",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Pierced",
+    "href": "move/mortal-kombat-11-basic-attacks/pierced",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Pole Slam",
+    "href": "move/mortal-kombat-11-basic-attacks/pole-slam",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Pole Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/pole-strike",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Quick Slap",
+    "href": "move/mortal-kombat-11-basic-attacks/quick-slap",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Rising Staff",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-staff",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Side Heel",
+    "href": "move/mortal-kombat-11-basic-attacks/side-heel",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Side Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/side-kick",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Stiletto Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/stiletto-strike",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Straight Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/straight-kick",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Straight Palm",
+    "href": "move/mortal-kombat-11-basic-attacks/straight-palm",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Takedown",
+    "href": "move/mortal-kombat-11-basic-attacks/takedown",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Toward Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/toward-throw",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "Baited",
+    "href": "move/mortal-kombat-11-kombo-attacks/baited",
+    "tokens": [
+     "button_1",
+     "button_2",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Edenian Rush",
+    "href": "move/mortal-kombat-11-kombo-attacks/edenian-rush",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3",
+     "button_4",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Edenian Warrior",
+    "href": "move/mortal-kombat-11-kombo-attacks/edenian-warrior",
+    "tokens": [
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Enchanted",
+    "href": "move/mortal-kombat-11-kombo-attacks/enchanted",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_4",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Fatal Attraction",
+    "href": "move/mortal-kombat-11-kombo-attacks/fatal-attraction",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_4",
+     "button_3",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Killer Charisma",
+    "href": "move/mortal-kombat-11-kombo-attacks/killer-charimsa",
+    "tokens": [
+     "button_4",
+     "button_3"
+    ]
+   },
+   {
+    "name": "My Pleasure",
+    "href": "move/mortal-kombat-11-kombo-attacks/my-pleasure",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Poll Dancer",
+    "href": "move/mortal-kombat-11-kombo-attacks/poll-dance",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Royal Guard",
+    "href": "move/mortal-kombat-11-kombo-attacks/royal-guard",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Simple Seduction",
+    "href": "move/mortal-kombat-11-kombo-attacks/simple-seduction",
+    "tokens": [
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Teaser",
+    "href": "move/mortal-kombat-11-kombo-attacks/teaser",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_2"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Bow Before Me (Anywhere) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/bow-before-me",
+    "tokens": [
+     "down",
+     "down",
+     "right",
+     "down",
+     "button_4"
+    ]
+   }
+  ]
+ }
+}

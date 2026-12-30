@@ -1,0 +1,367 @@
+{
+ "slug": "sub-zero",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "Slide",
+    "href": "move/mortal-kombat-11-special-move/slide",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_3",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Ice Ball",
+    "href": "move/mortal-kombat-11-special-move/ice-ball",
+    "tokens": [
+     "down",
+     "right",
+     "plus",
+     "button_1",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Fatal Blow",
+    "href": "move/mortal-kombat-11-special-move/chill-out-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   }
+  ],
+  "Variation B Moves": [
+   {
+    "name": "Kold Shoulder",
+    "href": "move/mortal-kombat-11-variation-b-mov/kold-shoulder",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_3"
+    ]
+   }
+  ],
+  "Variation C Moves": [
+   {
+    "name": "Death-Cicle Barrage",
+    "href": "move/mortal-kombat-11-variation-c-mov/death-cicle-barrage",
+    "tokens": [
+     "down",
+     "left",
+     "plus",
+     "button_2"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "Axe Bash",
+    "href": "move/mortal-kombat-11-basic-attacks/axe-bash",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Double Axe Slam",
+    "href": "move/mortal-kombat-11-basic-attacks/double-axe-slam",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Brutal Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/brutal-kick",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Axe Swipe (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/axe-swipe-get-attack",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Chilled Heel (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/chilled-heel-get-attack",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Chilled Sweep",
+    "href": "move/mortal-kombat-11-basic-attacks/chilled-sweep",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hop Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/kold-front-quick-jumping-attack",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hop Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/frigid-strike-quick-jumping-atta",
+    "tokens": [
+     "up",
+     "plus",
+     "button_1",
+     "or",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump 1",
+    "href": "move/mortal-kombat-11-basic-attacks/heavy-fist",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Jump 2",
+    "href": "move/mortal-kombat-11-basic-attacks/straight-punch",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/kold-boot",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Lin Kuei Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/lin-kuei-kick",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Low Back Hand",
+    "href": "move/mortal-kombat-11-basic-attacks/low-back-hand",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Palm Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/palm-strike",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Quick Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/quick-kick",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Rising Axe",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-axe",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Rising Doom",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-doom",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Roundhouse",
+    "href": "move/mortal-kombat-11-basic-attacks/roundhouse",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Shin Shatter",
+    "href": "move/mortal-kombat-11-basic-attacks/shin-shatter",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Straight Chop",
+    "href": "move/mortal-kombat-11-basic-attacks/straight-chop",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Swing Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/swing-kick",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "Frosty",
+    "href": "move/mortal-kombat-11-kombo-attacks/frosty",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Icy Grave",
+    "href": "move/mortal-kombat-11-kombo-attacks/icy-grave",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Permafrost",
+    "href": "move/mortal-kombat-11-kombo-attacks/permafrost",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Kold Encounter",
+    "href": "move/mortal-kombat-11-kombo-attacks/kold-encounter",
+    "tokens": [
+     "button_1",
+     "button_2",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Below Freezing",
+    "href": "move/mortal-kombat-11-kombo-attacks/below-freezing",
+    "tokens": [
+     "button_3",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Chinese Ninja Warrior",
+    "href": "move/mortal-kombat-11-kombo-attacks/chinese-ninja-warrior",
+    "tokens": [
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Final Draw",
+    "href": "move/mortal-kombat-11-kombo-attacks/final-draw",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Frozen Over",
+    "href": "move/mortal-kombat-11-kombo-attacks/frozen-over",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_4",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Frozen Tundra",
+    "href": "move/mortal-kombat-11-kombo-attacks/frozen-tundra",
+    "tokens": [
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "New Threat",
+    "href": "move/mortal-kombat-11-kombo-attacks/new-threat",
+    "tokens": [
+     "button_2",
+     "button_1",
+     "button_2"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Frozen In Time (Mid) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/frozen-time-mid",
+    "tokens": [
+     "right",
+     "down",
+     "right",
+     "button_4"
+    ]
+   }
+  ]
+ }
+}

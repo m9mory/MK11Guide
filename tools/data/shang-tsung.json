@@ -1,0 +1,550 @@
+{
+ "slug": "shang-tsung",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "Close Corpse Drop",
+    "href": "move/mortal-kombat-11-special-move/close-corpse-drop",
+    "tokens": [
+     "down",
+     "right",
+     "plus",
+     "button_3",
+     "right",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Corpse Drop",
+    "href": "move/mortal-kombat-11-special-move/corpse-drop",
+    "tokens": [
+     "down",
+     "right",
+     "plus",
+     "button_3",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Far Corpse Drop",
+    "href": "move/mortal-kombat-11-special-move/far-corpse-drop",
+    "tokens": [
+     "down",
+     "right",
+     "plus",
+     "button_3",
+     "right",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Far Ground Eruption",
+    "href": "move/mortal-kombat-11-special-move/far-ground-eruption",
+    "tokens": [
+     "down",
+     "left",
+     "plus",
+     "button_1",
+     "right",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Fire Skull",
+    "href": "move/mortal-kombat-11-special-move/fire-skull",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_1",
+     "button_interact",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Ground Eruption",
+    "href": "move/mortal-kombat-11-special-move/ground-eruption",
+    "tokens": [
+     "down",
+     "left",
+     "plus",
+     "button_1",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Sorcery Rush",
+    "href": "move/mortal-kombat-11-special-move/sorcery-rush",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Soul Steal",
+    "href": "move/mortal-kombat-11-special-move/soul-steal",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_2",
+     "button_interact"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "(Air) Breakaway",
+    "href": "move/mortal-kombat-11-basic-attacks/air-breakaway",
+    "tokens": [
+     "down",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Ankle Snap",
+    "href": "move/mortal-kombat-11-basic-attacks/ankle-snap",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Ash Flare (Get Up/Flawless Block)",
+    "href": "move/mortal-kombat-11-basic-attacks/ash-flare-get-flawless-block",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Away Roll Escape",
+    "href": "move/mortal-kombat-11-basic-attacks/away-roll-escape",
+    "tokens": [
+     "left",
+     "plus",
+     "button_stance"
+    ]
+   },
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Cinder Swipe (Get Up/Flawless Block)",
+    "href": "move/mortal-kombat-11-basic-attacks/cinder-swipe",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Crushing Palm",
+    "href": "move/mortal-kombat-11-basic-attacks/crushing-palm",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Deception Sweep",
+    "href": "move/mortal-kombat-11-basic-attacks/deception-sweep",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Dragon's Claw Gouge",
+    "href": "move/mortal-kombat-11-basic-attacks/dragons-claw-gouge",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Forward Roll Escape",
+    "href": "move/mortal-kombat-11-basic-attacks/forward-roll-escape",
+    "tokens": [
+     "right",
+     "plus",
+     "button_stance"
+    ]
+   },
+   {
+    "name": "Hawk Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/hawk-kick",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hawk Spike (Hop Attack)",
+    "href": "move/mortal-kombat-11-basic-attacks/hawk-spike-hop-attack",
+    "tokens": [
+     "up",
+     "button_3",
+     "or",
+     "up",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Raining Spear",
+    "href": "move/mortal-kombat-11-basic-attacks/raining-spear",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Rising Chest Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-chest-kick",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Rushing Spike",
+    "href": "move/mortal-kombat-11-basic-attacks/rushing-spike",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Serpent Stab",
+    "href": "move/mortal-kombat-11-basic-attacks/serpent-stab",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Skull Collapse",
+    "href": "move/mortal-kombat-11-basic-attacks/skull-collapse",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Soaring Fist",
+    "href": "move/mortal-kombat-11-basic-attacks/soaring-fist",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Soul Barrier (Hop Attack)",
+    "href": "move/mortal-kombat-11-basic-attacks/soul-barrier-hop-attack",
+    "tokens": [
+     "up",
+     "button_1",
+     "or",
+     "up",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Spear Jab",
+    "href": "move/mortal-kombat-11-basic-attacks/spear-jab",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Spiritual Eruption",
+    "href": "move/mortal-kombat-11-basic-attacks/spiritual-eruption",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Stance Breaker",
+    "href": "move/mortal-kombat-11-basic-attacks/stance-breaker",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Sternum Breaker",
+    "href": "move/mortal-kombat-11-basic-attacks/sternum-breaker",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Thigh Tear",
+    "href": "move/mortal-kombat-11-basic-attacks/thigh-tear",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Throat Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/throat-kick",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Tiger Fist Crush",
+    "href": "move/mortal-kombat-11-basic-attacks/tiger-fist-crush",
+    "tokens": [
+     "button_2"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "Bad Omen",
+    "href": "move/mortal-kombat-11-kombo-attacks/bad-omen",
+    "tokens": [
+     "button_1",
+     "button_1",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Burning Evil",
+    "href": "move/mortal-kombat-11-kombo-attacks/burning-evil",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_4",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Burning Vigor",
+    "href": "move/mortal-kombat-11-kombo-attacks/burning-vigor",
+    "tokens": [
+     "button_2",
+     "button_1",
+     "up",
+     "plus",
+     "button_2",
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Damned Souls",
+    "href": "move/mortal-kombat-11-kombo-attacks/damned-souls",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_1",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Dark Arts",
+    "href": "move/mortal-kombat-11-kombo-attacks/dark-arts",
+    "tokens": [
+     "button_1",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Deadly Truth",
+    "href": "move/mortal-kombat-11-kombo-attacks/deadly-truth",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "up",
+     "plus",
+     "button_4",
+     "button_3",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Death Trap",
+    "href": "move/mortal-kombat-11-kombo-attacks/death-trap",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_1",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Death Walker",
+    "href": "move/mortal-kombat-11-kombo-attacks/death-walker",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Playtime",
+    "href": "move/mortal-kombat-11-kombo-attacks/playtime",
+    "tokens": [
+     "button_2",
+     "button_1",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Raising Hell",
+    "href": "move/mortal-kombat-11-kombo-attacks/raising-hell",
+    "tokens": [
+     "button_3",
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Reserved Pain",
+    "href": "move/mortal-kombat-11-kombo-attacks/reserved-pain",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Restored Youth",
+    "href": "move/mortal-kombat-11-kombo-attacks/restored-youth",
+    "tokens": [
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Ruthless",
+    "href": "move/mortal-kombat-11-kombo-attacks/ruthless",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "up",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Shapeshifter",
+    "href": "move/mortal-kombat-11-kombo-attacks/shapeshifter",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Sorcerer Sweep",
+    "href": "move/mortal-kombat-11-kombo-attacks/sorcerer-sweep",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Soul Stain",
+    "href": "move/mortal-kombat-11-kombo-attacks/soul-stain",
+    "tokens": [
+     "button_1",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Soul Stealer",
+    "href": "move/mortal-kombat-11-kombo-attacks/soul-stealer",
+    "tokens": [
+     "button_3",
+     "up",
+     "plus",
+     "button_2",
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Soul Torment",
+    "href": "move/mortal-kombat-11-kombo-attacks/soul-torment",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_1",
+     "button_2"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Kondemned To The Damned (Mid) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/kondemned-damned",
+    "tokens": [
+     "left",
+     "right",
+     "down",
+     "down",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Shapeshifter's Barrage (Fatal Blow)",
+    "href": "move/mortal-kombat-11-finishing-moves/shapeshifters-barrage-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   }
+  ]
+ }
+}

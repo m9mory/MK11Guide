@@ -1,0 +1,348 @@
+{
+ "slug": "kabal",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "Air Buzzing Buzzsaw",
+    "href": "move/mortal-kombat-11-special-move/air-buzzing-buzzsaw",
+    "tokens": [
+     "jump",
+     "down",
+     "left",
+     "plus",
+     "button_1",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Buzzsaw",
+    "href": "move/mortal-kombat-11-special-move/buzzsaw",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_1",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Fatal Blow",
+    "href": "move/mortal-kombat-11-special-move/fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Hook Slam",
+    "href": "move/mortal-kombat-11-special-move/hook-slam-special",
+    "tokens": [
+     "down",
+     "left",
+     "plus",
+     "button_4",
+     "button_interact"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Deadly Knee",
+    "href": "move/mortal-kombat-11-basic-attacks/deadly-knee",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hard Cross",
+    "href": "move/mortal-kombat-11-basic-attacks/hard-cross",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Heel Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/heel-strike",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Hook Punch (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/hook-punch-getup",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Hook Slam",
+    "href": "move/mortal-kombat-11-basic-attacks/hook-slam",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Hook Spin (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/hook-spin-getup",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Hook Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/hook-strike",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Hook Swipe",
+    "href": "move/mortal-kombat-11-basic-attacks/hook-swipe",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hop Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/quick-jump-kick",
+    "tokens": [
+     "up",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hop Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/quick-jump-punch",
+    "tokens": [
+     "up",
+     "button_1",
+     "or",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump 1",
+    "href": "move/mortal-kombat-11-basic-attacks/black-dragon-bash",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Jump 2",
+    "href": "move/mortal-kombat-11-basic-attacks/blade-jab",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/flick-kick",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Knee Buckle",
+    "href": "move/mortal-kombat-11-basic-attacks/knee-buckle",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Rising Fist",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-fist",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Side Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/side-kick",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Spin Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/spin-kick",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Straight Boot",
+    "href": "move/mortal-kombat-11-basic-attacks/straight-boot",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Straight Jab",
+    "href": "move/mortal-kombat-11-basic-attacks/straight-jab",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Sweeping Hooks",
+    "href": "move/mortal-kombat-11-basic-attacks/sweeping-hooks",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Swinging Hooks",
+    "href": "move/mortal-kombat-11-basic-attacks/swing-hooks",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "Eviscerated",
+    "href": "move/mortal-kombat-11-kombo-attacks/eviscerated",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Extermination Squad",
+    "href": "move/mortal-kombat-11-kombo-attacks/extermination-squad",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_2",
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Hooks and Blood Splatters",
+    "href": "move/mortal-kombat-11-kombo-attacks/hooks-blood-splatters",
+    "tokens": [
+     "button_1",
+     "button_1",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Kabal's Deep",
+    "href": "move/mortal-kombat-11-kombo-attacks/kabals-deep",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Last Breath",
+    "href": "move/mortal-kombat-11-kombo-attacks/last-breath",
+    "tokens": [
+     "button_1",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Left For Dead",
+    "href": "move/mortal-kombat-11-kombo-attacks/left-dead",
+    "tokens": [
+     "right",
+     "plus",
+     "button_4",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Maimed and Mangled",
+    "href": "move/mortal-kombat-11-kombo-attacks/maimed-mangled",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_2",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Sandman",
+    "href": "move/mortal-kombat-11-kombo-attacks/sandman",
+    "tokens": [
+     "button_2",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Scary Face",
+    "href": "move/mortal-kombat-11-kombo-attacks/scary-face",
+    "tokens": [
+     "button_2",
+     "button_2"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Hooked (Klose) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/hooked-fatality",
+    "tokens": [
+     "down",
+     "down",
+     "down",
+     "button_4"
+    ]
+   }
+  ]
+ }
+}

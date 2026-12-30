@@ -1,0 +1,327 @@
+{
+ "slug": "kano",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "Black Dragon Ball",
+    "href": "move/mortal-kombat-11-special-move/black-dragon-ball",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_3",
+     "button_interact",
+     "jump",
+     "left",
+     "right",
+     "plus",
+     "button_3",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Blade Toss",
+    "href": "move/mortal-kombat-11-special-move/blade-toss",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_1",
+     "button_interact"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Black Dragon Bash",
+    "href": "move/mortal-kombat-11-basic-attacks/black-dragon-bash",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Blade Evade",
+    "href": "move/mortal-kombat-11-basic-attacks/blade-evade",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Bloody Knuckles",
+    "href": "move/mortal-kombat-11-basic-attacks/bloody-knuckles",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Cheeky Swipes (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/cheeky-swipes",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Deadly Graze",
+    "href": "move/mortal-kombat-11-basic-attacks/deadly-graze",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Devo Strike",
+    "href": "move/mortal-kombat-11-basic-attacks/devo-strike",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Dirty Hit",
+    "href": "move/mortal-kombat-11-basic-attacks/dirty-hit",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Donkey Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/donkey-kick",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Enzuigiri",
+    "href": "move/mortal-kombat-11-basic-attacks/enzuigiri",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Face Breaker",
+    "href": "move/mortal-kombat-11-basic-attacks/face-breaker",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "High Boot",
+    "href": "move/mortal-kombat-11-basic-attacks/high-boot",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Hop Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/hop-kick",
+    "tokens": [
+     "up",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hop Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/hop-punch",
+    "tokens": [
+     "up",
+     "button_1",
+     "or",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump 1",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-1",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Jump 2",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-2",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-kick",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Knee Cutter",
+    "href": "move/mortal-kombat-11-basic-attacks/knee-cutter",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Low Hinge",
+    "href": "move/mortal-kombat-11-basic-attacks/low-hinge",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Lunging Brute",
+    "href": "move/mortal-kombat-11-basic-attacks/lunging-brute",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Quick Burn (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/quick-burn",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Scarred",
+    "href": "move/mortal-kombat-11-basic-attacks/scarred",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Toward Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/toward-throw",
+    "tokens": [
+     "button_grab",
+     "plus",
+     "right",
+     "or",
+     "right",
+     "plus",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Under Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/under-kick",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "Blood Worth Bottling",
+    "href": "move/mortal-kombat-11-kombo-attacks/blood-worth-bottling",
+    "tokens": [
+     "button_1",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Blown Away",
+    "href": "move/mortal-kombat-11-kombo-attacks/blown-away",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "up",
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Come A Gutter",
+    "href": "move/mortal-kombat-11-kombo-attacks/gutter",
+    "tokens": [
+     "button_1",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Cut Snake",
+    "href": "move/mortal-kombat-11-kombo-attacks/cut-snake",
+    "tokens": [
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Deadly Digger",
+    "href": "move/mortal-kombat-11-kombo-attacks/deadly-digger",
+    "tokens": [
+     "button_2",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Fair Suck of the Sav",
+    "href": "move/mortal-kombat-11-kombo-attacks/fair-suck-sav",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1",
+     "button_2",
+     "left",
+     "plus",
+     "button_2"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Face Like a Dropped Pie (Klose) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/face-dropped-pie-klose-fatality",
+    "tokens": [
+     "left",
+     "down",
+     "right",
+     "button_2"
+    ]
+   }
+  ]
+ }
+}

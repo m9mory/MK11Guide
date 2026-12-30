@@ -1,0 +1,426 @@
+{
+ "slug": "kitana",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "Air Square Wave",
+    "href": "move/mortal-kombat-11-special-move/air-square-wave",
+    "tokens": [
+     "jump",
+     "left",
+     "right",
+     "plus",
+     "button_3",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Fan Lift",
+    "href": "move/mortal-kombat-11-special-move/fan-lift",
+    "tokens": [
+     "down",
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Fan Toss",
+    "href": "move/mortal-kombat-11-special-move/fan-toss",
+    "tokens": [
+     "down",
+     "right",
+     "plus",
+     "button_1",
+     "button_interact",
+     "jump",
+     "down",
+     "right",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Fatal Blow",
+    "href": "move/mortal-kombat-11-special-move/deadly-game-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "Back Swipe",
+    "href": "move/mortal-kombat-11-basic-attacks/back-swipe",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Blade Jab",
+    "href": "move/mortal-kombat-11-basic-attacks/blade-jab",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Fanning Out (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/fanning-out",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Fan Out",
+    "href": "move/mortal-kombat-11-basic-attacks/fan-out",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Fan Stab",
+    "href": "move/mortal-kombat-11-basic-attacks/fan-stab",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Heel Poke",
+    "href": "move/mortal-kombat-11-basic-attacks/heel-poke",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Hop Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/hop-kick",
+    "tokens": [
+     "up",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Hop Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/hop-punch",
+    "tokens": [
+     "up",
+     "button_1",
+     "or",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump 1",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-1",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Jump 2",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-2",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Jump Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/jump-kick",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Low Poke",
+    "href": "move/mortal-kombat-11-basic-attacks/low-poke",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Low Slice",
+    "href": "move/mortal-kombat-11-basic-attacks/low-slice",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Neck Slice",
+    "href": "move/mortal-kombat-11-basic-attacks/neck-slice",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Pretty Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/pretty-kick",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Quick Flick",
+    "href": "move/mortal-kombat-11-basic-attacks/quick-flick",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Rising Power",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-power",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Royal Hand",
+    "href": "move/mortal-kombat-11-basic-attacks/royal-hand",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Spinning Heel",
+    "href": "move/mortal-kombat-11-basic-attacks/spinning-heel",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Step Back (Getup / Flawless)",
+    "href": "move/mortal-kombat-11-basic-attacks/step-back",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "A Royal Welcome",
+    "href": "move/mortal-kombat-11-kombo-attacks/royal-welcome",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_3",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Blood Sacrifice",
+    "href": "move/mortal-kombat-11-kombo-attacks/blood-sacrifice",
+    "tokens": [
+     "button_3",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Dark Deception",
+    "href": "move/mortal-kombat-11-kombo-attacks/dark-deception",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_4",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Dark Empress",
+    "href": "move/mortal-kombat-11-kombo-attacks/dark-empress",
+    "tokens": [
+     "button_1",
+     "button_2",
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Dark Empress Variant",
+    "href": "move/mortal-kombat-11-kombo-attacks/dark-empress2",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_3",
+     "button_1",
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Edenian Dance",
+    "href": "move/mortal-kombat-11-kombo-attacks/edenian-dance",
+    "tokens": [
+     "button_2",
+     "button_1",
+     "button_2",
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Eternal Damnation",
+    "href": "move/mortal-kombat-11-kombo-attacks/eternal-damnation",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Fan-Tastic",
+    "href": "move/mortal-kombat-11-kombo-attacks/fan-tastic",
+    "tokens": [
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Follow Me",
+    "href": "move/mortal-kombat-11-kombo-attacks/follow-me",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2",
+     "button_3",
+     "button_1",
+     "button_3",
+     "button_4",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Follow the Leader",
+    "href": "move/mortal-kombat-11-kombo-attacks/follow-the-leader",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_3",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Learn Respect",
+    "href": "move/mortal-kombat-11-kombo-attacks/learn-respect",
+    "tokens": [
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Leave Now",
+    "href": "move/mortal-kombat-11-kombo-attacks/leave-now",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_2",
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "New Power",
+    "href": "move/mortal-kombat-11-kombo-attacks/new-power",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Noble Assault",
+    "href": "move/mortal-kombat-11-kombo-attacks/noble-assault",
+    "tokens": [
+     "button_2",
+     "button_1",
+     "button_4",
+     "button_3",
+     "button_4"
+    ]
+   },
+   {
+    "name": "No Mercy",
+    "href": "move/mortal-kombat-11-kombo-attacks/no-mercy",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_3",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Punishment",
+    "href": "move/mortal-kombat-11-kombo-attacks/punishment",
+    "tokens": [
+     "button_3",
+     "button_2",
+     "button_1",
+     "button_2"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Gore-Nado (Mid) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/gore-nado",
+    "tokens": [
+     "down",
+     "down",
+     "down",
+     "down",
+     "button_2"
+    ]
+   }
+  ]
+ }
+}

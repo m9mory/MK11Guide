@@ -1,0 +1,478 @@
+{
+ "slug": "nightwolf",
+ "categories": {
+  "Special Moves": [
+   {
+    "name": "Reflector",
+    "href": "move/mortal-kombat-11-special-move/reflector",
+    "tokens": [
+     "down",
+     "left",
+     "plus",
+     "button_1",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Rhino Charge",
+    "href": "move/mortal-kombat-11-special-move/rhino-charge",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_4",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Rising Tomahawk",
+    "href": "move/mortal-kombat-11-special-move/rising-tomahawk",
+    "tokens": [
+     "down",
+     "right",
+     "plus",
+     "button_2",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Spirit Arrow",
+    "href": "move/mortal-kombat-11-special-move/spirit-arrow",
+    "tokens": [
+     "left",
+     "right",
+     "plus",
+     "button_1",
+     "button_1",
+     "down",
+     "down",
+     "button_interact"
+    ]
+   },
+   {
+    "name": "Spirit Of Kiba",
+    "href": "move/mortal-kombat-11-special-move/spirit-kiba",
+    "tokens": [
+     "down",
+     "left",
+     "plus",
+     "button_3",
+     "button_interact"
+    ]
+   }
+  ],
+  "Basic Attacks": [
+   {
+    "name": "(Air) Breakaway",
+    "href": "move/mortal-kombat-11-basic-attacks/air-breakaway",
+    "tokens": [
+     "down",
+     "plus",
+     "button_block"
+    ]
+   },
+   {
+    "name": "Back Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/back-throw",
+    "tokens": [
+     "button_grab",
+     "or",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Churning Earth",
+    "href": "move/mortal-kombat-11-basic-attacks/churning-earth",
+    "tokens": [
+     "left",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Dropkick",
+    "href": "move/mortal-kombat-11-basic-attacks/dropkick",
+    "tokens": [
+     "jump",
+     "button_3",
+     "or",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Eagle Rake",
+    "href": "move/mortal-kombat-11-basic-attacks/eagle-rake",
+    "tokens": [
+     "jump",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Enemy Harvest",
+    "href": "move/mortal-kombat-11-basic-attacks/enemy-harvest",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Eviction Kick (Get Up/Flawless Block)",
+    "href": "move/mortal-kombat-11-basic-attacks/eviction-kick-get-flawless-block",
+    "tokens": [
+     "up",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Getup Backward Roll",
+    "href": "move/mortal-kombat-11-basic-attacks/getup-backward-roll",
+    "tokens": [
+     "left",
+     "plus",
+     "button_stance"
+    ]
+   },
+   {
+    "name": "Getup Forward Roll",
+    "href": "move/mortal-kombat-11-basic-attacks/getup-forward-roll",
+    "tokens": [
+     "right",
+     "plus",
+     "button_stance"
+    ]
+   },
+   {
+    "name": "Hawk Talon (Hop Attack)",
+    "href": "move/mortal-kombat-11-basic-attacks/hawk-talon-hop-attack",
+    "tokens": [
+     "up",
+     "button_3",
+     "or",
+     "up",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Heartbreaker",
+    "href": "move/mortal-kombat-11-basic-attacks/heartbreaker",
+    "tokens": [
+     "button_3"
+    ]
+   },
+   {
+    "name": "Hobbling Kick",
+    "href": "move/mortal-kombat-11-basic-attacks/hobbling-kick",
+    "tokens": [
+     "down",
+     "plus",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Howling Blade (Hop Attack)",
+    "href": "move/mortal-kombat-11-basic-attacks/howling-blade-hop-attack",
+    "tokens": [
+     "up",
+     "button_1",
+     "or",
+     "up",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Low Stab",
+    "href": "move/mortal-kombat-11-basic-attacks/low-stab",
+    "tokens": [
+     "down",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Lunar Roundhouse",
+    "href": "move/mortal-kombat-11-basic-attacks/lunar-roundhouse",
+    "tokens": [
+     "button_4"
+    ]
+   },
+   {
+    "name": "Moon Rise (Get Up/Flawless Block)",
+    "href": "move/mortal-kombat-11-basic-attacks/moon-rise-get-flawless-block",
+    "tokens": [
+     "up",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "New Moon",
+    "href": "move/mortal-kombat-11-basic-attacks/new-moon",
+    "tokens": [
+     "jump",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Rabbit Punch",
+    "href": "move/mortal-kombat-11-basic-attacks/rabbit-punch",
+    "tokens": [
+     "button_1"
+    ]
+   },
+   {
+    "name": "Return to Dust",
+    "href": "move/mortal-kombat-11-basic-attacks/return-dust",
+    "tokens": [
+     "left",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Rising Blades",
+    "href": "move/mortal-kombat-11-basic-attacks/rising-blades",
+    "tokens": [
+     "down",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Soaring Winds",
+    "href": "move/mortal-kombat-11-basic-attacks/soaring-winds",
+    "tokens": [
+     "left",
+     "plus",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Stone Crusher",
+    "href": "move/mortal-kombat-11-basic-attacks/stone-crusher",
+    "tokens": [
+     "button_2"
+    ]
+   },
+   {
+    "name": "Thresher",
+    "href": "move/mortal-kombat-11-basic-attacks/thresher",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Toward Throw",
+    "href": "move/mortal-kombat-11-basic-attacks/toward-throw",
+    "tokens": [
+     "right",
+     "plus",
+     "button_grab",
+     "or",
+     "right",
+     "plus",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Uncertain Ground",
+    "href": "move/mortal-kombat-11-basic-attacks/uncertain-ground",
+    "tokens": [
+     "down",
+     "plus",
+     "button_3"
+    ]
+   }
+  ],
+  "Kombo Attacks": [
+   {
+    "name": "Ambush Punch",
+    "href": "move/mortal-kombat-11-kombo-attacks/ambush-punch",
+    "tokens": [
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Ancestral Rites",
+    "href": "move/mortal-kombat-11-kombo-attacks/ancestral-rites",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_3",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Axe Blast",
+    "href": "move/mortal-kombat-11-kombo-attacks/axe-blast",
+    "tokens": [
+     "button_1",
+     "button_1",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Blade And Edge",
+    "href": "move/mortal-kombat-11-kombo-attacks/blade-and-edge",
+    "tokens": [
+     "button_1",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Boar's Tusks",
+    "href": "move/mortal-kombat-11-kombo-attacks/boars-tusks",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Bull And Bear",
+    "href": "move/mortal-kombat-11-kombo-attacks/bull-and-bear",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Deadly Dance",
+    "href": "move/mortal-kombat-11-kombo-attacks/deadly-dance",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1",
+     "button_2",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Deadly Talon",
+    "href": "move/mortal-kombat-11-kombo-attacks/deadly-talon",
+    "tokens": [
+     "button_3",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Falcon Swap",
+    "href": "move/mortal-kombat-11-kombo-attacks/falcon-swap",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Howling Wolf",
+    "href": "move/mortal-kombat-11-kombo-attacks/howling-wolf",
+    "tokens": [
+     "button_3",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Lie In Wait",
+    "href": "move/mortal-kombat-11-kombo-attacks/lie-wait",
+    "tokens": [
+     "button_2",
+     "button_2",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Natural Delay",
+    "href": "move/mortal-kombat-11-kombo-attacks/natural-delay",
+    "tokens": [
+     "left",
+     "plus",
+     "button_1",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Razor's Edge",
+    "href": "move/mortal-kombat-11-kombo-attacks/razors-edge",
+    "tokens": [
+     "right",
+     "plus",
+     "button_3",
+     "button_4",
+     "button_1",
+     "plus",
+     "button_3"
+    ]
+   },
+   {
+    "name": "Tomahawk Smash",
+    "href": "move/mortal-kombat-11-kombo-attacks/tomahawk-smash",
+    "tokens": [
+     "right",
+     "plus",
+     "button_1",
+     "button_2"
+    ]
+   },
+   {
+    "name": "Twin Hares",
+    "href": "move/mortal-kombat-11-kombo-attacks/twin-hares",
+    "tokens": [
+     "button_1",
+     "button_1"
+    ]
+   },
+   {
+    "name": "Violent Divide",
+    "href": "move/mortal-kombat-11-kombo-attacks/violent-divide",
+    "tokens": [
+     "right",
+     "plus",
+     "button_2",
+     "button_1",
+     "button_2",
+     "button_1"
+    ]
+   }
+  ],
+  "Finishing Moves": [
+   {
+    "name": "Komo-tose (Klose) (Fatality)",
+    "href": "move/mortal-kombat-11-finishing-moves/komo-tose-klose-fatality",
+    "tokens": [
+     "down",
+     "down",
+     "down",
+     "down",
+     "button_4"
+    ]
+   },
+   {
+    "name": "Spirit Hunter (Fatal Blow)",
+    "href": "move/mortal-kombat-11-finishing-moves/spirit-hunter-fatal-blow",
+    "tokens": [
+     "button_stance",
+     "plus",
+     "button_block"
+    ]
+   }
+  ]
+ }
+}
