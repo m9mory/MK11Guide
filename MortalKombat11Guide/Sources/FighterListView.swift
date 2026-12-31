@@ -288,6 +288,16 @@ struct ComboCard: View {
                 .font(.system(.body, design: .rounded).weight(.semibold))
                 .foregroundStyle(.white)
                 .padding(.vertical, 2)
+            if combo.sequence.contains("~") {
+                Text("↷ — отмена в следующий приём: вводи его сразу")
+                    .font(.caption2)
+                    .foregroundStyle(.secondary)
+            }
+            if combo.sequence.localizedCaseInsensitiveContains("AMP") {
+                Text("\(platform.amplifyButton) — усиление спецприёма")
+                    .font(.caption2)
+                    .foregroundStyle(.secondary)
+            }
 
             HStack {
                 Text("Вводов: \(combo.buttons)")

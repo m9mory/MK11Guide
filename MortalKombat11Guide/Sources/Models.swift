@@ -109,6 +109,13 @@ enum ControllerPlatform: String, CaseIterable, Identifiable {
         }
     }
 
+    var amplifyButton: String {
+        switch self {
+        case .xbox: return "RB"
+        case .playStation: return "R1"
+        }
+    }
+
     func buttonLabel(for notation: String) -> String {
         switch self {
         case .xbox:
@@ -135,7 +142,9 @@ enum InputNotation {
     static func display(_ sequence: String, for platform: ControllerPlatform) -> String {
         var result = sequence
         let fatalBlowPlaceholder = "__FATAL_BLOW__"
+        let amplifyPlaceholder = "__AMPLIFY__"
         result = result.replacingOccurrences(of: "\\bFB\\b", with: fatalBlowPlaceholder, options: [.regularExpression, .caseInsensitive])
+        result = result.replacingOccurrences(of: "\\bAMP\\b", with: amplifyPlaceholder, options: [.regularExpression, .caseInsensitive])
         for (notation, arrows) in [
             ("DBF", "↓←→"), ("DF", "↓→"), ("DB", "↓←"), ("BF", "←→"), ("BD", "←↓"),
             ("JF", "↗"), ("JB", "↖"), ("FF", "→→"), ("BB", "←←"), ("UU", "↑↑"), ("DD", "↓↓")
@@ -147,7 +156,7 @@ enum InputNotation {
         }
         for (direction, arrow) in [("F", "→"), ("B", "←"), ("U", "↑"), ("D", "↓")] {
             result = result.replacingOccurrences(
-                of: "\(direction)(?=[1-4])",
+                of: "(?<![A-Z])\(direction)(?=\\s*[1-4])",
                 with: arrow,
                 options: [.regularExpression, .caseInsensitive]
             )
@@ -157,6 +166,7 @@ enum InputNotation {
                 options: [.regularExpression, .caseInsensitive]
             )
         }
+        result = result.replacingOccurrences(of: "~", with: " ↷ ")
         for number in ["1", "2", "3", "4"] {
             result = result.replacingOccurrences(
                 of: number,
@@ -164,7 +174,8 @@ enum InputNotation {
                 options: []
             )
         }
-        result = result.replacingOccurrences(of: fatalBlowPlaceholder, with: "FB")
+        result = result.replacingOccurrences(of: fatalBlowPlaceholder, with: "Fatal Blow")
+        result = result.replacingOccurrences(of: amplifyPlaceholder, with: platform.amplifyButton)
         return result
     }
 }
