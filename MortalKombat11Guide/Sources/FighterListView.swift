@@ -275,6 +275,14 @@ struct ComboCard: View {
                     .padding(.vertical, 3)
                     .background(difficultyColor.opacity(0.28), in: Capsule())
                     .foregroundStyle(.white)
+                if combo.source != nil {
+                    Text("Комьюнити")
+                        .font(.caption2.bold())
+                        .padding(.horizontal, 8)
+                        .padding(.vertical, 3)
+                        .background(Color.cyan.opacity(0.2), in: Capsule())
+                        .foregroundStyle(.cyan)
+                }
             }
             Text(displayedSequence)
                 .font(.system(.body, design: .rounded).weight(.semibold))
@@ -282,10 +290,15 @@ struct ComboCard: View {
                 .padding(.vertical, 2)
 
             HStack {
-                Text("Кнопок: \(combo.buttons)")
+                Text("Вводов: \(combo.buttons)")
                     .font(.caption2)
                     .foregroundStyle(.secondary)
                 Spacer()
+                if let damage = combo.damage {
+                    Text("\(damage) урона")
+                        .font(.caption2)
+                        .foregroundStyle(.secondary)
+                }
                 Button {
                     UIPasteboard.general.string = displayedSequence
                     copied = true
@@ -298,6 +311,16 @@ struct ComboCard: View {
                         .background(Color.white.opacity(0.1), in: Circle())
                 }
                 .buttonStyle(.plain)
+            }
+            if let meter = combo.meter, let position = combo.position {
+                Text("\(meter) · \(position)")
+                    .font(.caption2)
+                    .foregroundStyle(.secondary)
+            }
+            if let source = combo.source, let url = URL(string: source) {
+                Link("Источник комбо", destination: url)
+                    .font(.caption2)
+                    .tint(.cyan)
             }
         }
         .padding(14)

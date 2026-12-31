@@ -19,6 +19,12 @@
           "difficulty": "easy"
         },
         {
+          "name": "Doom Kicks",
+          "sequence": "Right+ 4 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Mangled",
           "sequence": "1 1 2",
           "buttons": 3,
@@ -31,34 +37,38 @@
           "difficulty": "easy"
         },
         {
-          "name": "Doom Kicks",
-          "sequence": "Right+ 4 4",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
           "name": "Painful Swipes",
           "sequence": "Right+ 2 1",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Splintered",
           "sequence": "2 1+ 3",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Bloody Mess",
           "sequence": "Right+ 2 1 2",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Kutting Loose",
           "sequence": "Left+ 3 1 2",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
+        },
+        {
+          "name": "1 бар · 581 урона · средняя",
+          "sequence": "D2 FF 112 ~ BF4 AMP F4 ~ FB",
+          "buttons": 11,
+          "difficulty": "hard",
+          "damage": 581,
+          "meter": "1 бар",
+          "position": "средняя",
+          "source": "https://mortalkombo.com/mk11/baraka/"
         }
       ],
       "fatalities": [
@@ -124,64 +134,74 @@
           "difficulty": "easy"
         },
         {
+          "name": "Hot Take",
+          "sequence": "Left+ 1 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Military Dance",
+          "sequence": "Right+ 3 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "No Breaks",
+          "sequence": "Left+ 2 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Poppin' Bubbles",
+          "sequence": "Right+ 4 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Assaulted",
           "sequence": "2 1 1 2",
           "buttons": 4,
           "difficulty": "easy"
         },
         {
-          "name": "Hot Take",
-          "sequence": "Left+ 1 3",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Military Dance",
-          "sequence": "Right+ 3 4",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "No Breaks",
-          "sequence": "Left+ 2 4",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Poppin' Bubbles",
-          "sequence": "Right+ 4 1",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
           "name": "Heavy Hitter",
           "sequence": "Right+ 3 4 3",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Keepin' it Classy",
           "sequence": "Left+ 2 4 3",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "One in the Chamber",
           "sequence": "Right+ 4 1 2",
-          "buttons": 5,
-          "difficulty": "easy"
-        },
-        {
-          "name": "The Rushdown",
-          "sequence": "2 1 Down+ 2",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Shocker",
           "sequence": "Right+ 2 1+ 3",
-          "buttons": 6,
+          "buttons": 4,
           "difficulty": "easy"
+        },
+        {
+          "name": "The Rushdown",
+          "sequence": "2 1 Down+ 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Угол · 2 бара · 467 урона",
+          "sequence": "D2 4 1 34 ~ DB1 AMP F41 ~ BF4 AMP",
+          "buttons": 13,
+          "difficulty": "hard",
+          "damage": 467,
+          "meter": "2 бара",
+          "position": "угол",
+          "source": "https://mortalkombo.com/mk11/cassie-cage/"
         }
       ],
       "fatalities": [
@@ -250,32 +270,42 @@
         {
           "name": "Lifecycle",
           "sequence": "Left+ 3 2",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Natural Ending",
           "sequence": "Right+ 2 3",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Natures Wrath",
           "sequence": "Right+ 1 3",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Seismic Energy",
           "sequence": "Right+ 1 3 2",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Unlimited Potential",
           "sequence": "Right+ 2 3 4",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
+        },
+        {
+          "name": "Средняя · 2 бара · 416 урона",
+          "sequence": "213 JF2 3 ~ BF4 AMP FF JF3 ~ DB4 AMP FF 4 ~ DB1",
+          "buttons": 21,
+          "difficulty": "hard",
+          "damage": 416,
+          "meter": "2 бара",
+          "position": "средняя",
+          "source": "https://mortalkombo.com/mk11/cetrion/"
         }
       ],
       "fatalities": [
@@ -332,25 +362,25 @@
         {
           "name": "Bot Fly",
           "sequence": "Right+ 1 3",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Killer Bee",
           "sequence": "Left+ 3 4",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Siafu",
           "sequence": "Right+ 2 2",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Bugging Out",
           "sequence": "Right+ 2 2 4",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
@@ -358,6 +388,16 @@
           "sequence": "2 1 2 2 2",
           "buttons": 5,
           "difficulty": "easy"
+        },
+        {
+          "name": "Угол · 2 бара · 560 урона",
+          "sequence": "DF2 FF 4 ~ DB1B AMP 4 ~ DB3 AMP DB1 JF3 F13 ~ DF2",
+          "buttons": 21,
+          "difficulty": "hard",
+          "damage": 560,
+          "meter": "2 бара",
+          "position": "угол",
+          "source": "https://mortalkombo.com/mk11/dvorah/"
         }
       ],
       "fatalities": [
@@ -413,13 +453,19 @@
         {
           "name": "Keep 'em Honest",
           "sequence": "Right+ 3 2",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "At the Dooooor",
           "sequence": "Left+ 2 2 2",
-          "buttons": 5,
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Dead Man's Hand",
+          "sequence": "Left+ 2 Up+ 4",
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
@@ -429,10 +475,14 @@
           "difficulty": "easy"
         },
         {
-          "name": "Dead Man's Hand",
-          "sequence": "Left+ 2 Up+ 4",
-          "buttons": 6,
-          "difficulty": "easy"
+          "name": "Средняя · без бара · 464 урона",
+          "sequence": "21212 ~ BF4 D3 U 4 ~ FB",
+          "buttons": 11,
+          "difficulty": "hard",
+          "damage": 464,
+          "meter": "без бара",
+          "position": "средняя",
+          "source": "https://mortalkombo.com/mk11/erron-black/"
         }
       ],
       "fatalities": [
@@ -486,8 +536,20 @@
           "difficulty": "easy"
         },
         {
+          "name": "Avalanche",
+          "sequence": "Left+ 3 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Blood Sweat and Circuits",
           "sequence": "1 3 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Freezer Burn",
+          "sequence": "Left+ 1 2",
           "buttons": 3,
           "difficulty": "easy"
         },
@@ -516,14 +578,8 @@
           "difficulty": "easy"
         },
         {
-          "name": "Avalanche",
-          "sequence": "Left+ 3 2",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Freezer Burn",
-          "sequence": "Left+ 1 2",
+          "name": "Blizzard",
+          "sequence": "Left+ 1 2 1",
           "buttons": 4,
           "difficulty": "easy"
         },
@@ -534,22 +590,26 @@
           "difficulty": "easy"
         },
         {
-          "name": "Blizzard",
-          "sequence": "Left+ 1 2 1",
-          "buttons": 5,
-          "difficulty": "easy"
-        },
-        {
           "name": "Out Cold",
           "sequence": "Left+ 2 2 1 2",
-          "buttons": 6,
+          "buttons": 5,
           "difficulty": "easy"
         },
         {
           "name": "Reborn",
           "sequence": "Left+ 3 2 Down+ 1",
-          "buttons": 7,
-          "difficulty": "medium"
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Средняя · без бара · 558 урона",
+          "sequence": "D2 4 ~ DB3 13 ~ BF4 FF 13 ~ FB",
+          "buttons": 13,
+          "difficulty": "hard",
+          "damage": 558,
+          "meter": "без бара",
+          "position": "средняя",
+          "source": "https://mortalkombo.com/mk11/frost/"
         }
       ],
       "fatalities": [
@@ -618,12 +678,30 @@
         {
           "name": "Fatal Edge",
           "sequence": "Left+ 1 1",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Krushing Zephyr",
           "sequence": "Right+ 4 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Calm Before The Storm",
+          "sequence": "2 3 2+ 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Gusting Cyclone",
+          "sequence": "1 1 Up+ 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Tailwind",
+          "sequence": "Right+ 2 1+ 3",
           "buttons": 4,
           "difficulty": "easy"
         },
@@ -634,40 +712,32 @@
           "difficulty": "easy"
         },
         {
+          "name": "Whirlwind",
+          "sequence": "Left+ 2 1+ 3",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
           "name": "Aerokinesis",
           "sequence": "1 2 4 3 4",
           "buttons": 5,
           "difficulty": "easy"
         },
         {
-          "name": "Calm Before The Storm",
-          "sequence": "2 3 2+ 4",
-          "buttons": 5,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Gusting Cyclone",
-          "sequence": "1 1 Up+ 4",
-          "buttons": 5,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Tailwind",
-          "sequence": "Right+ 2 1+ 3",
-          "buttons": 6,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Whirlwind",
-          "sequence": "Left+ 2 1+ 3",
-          "buttons": 6,
-          "difficulty": "easy"
-        },
-        {
           "name": "Howling Winds",
           "sequence": "Left+ 1 1 2 1 2",
-          "buttons": 7,
-          "difficulty": "medium"
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Угол · 1 бар · 503 урона",
+          "sequence": "D2 42 ~ DB2B 12 ~ DB2B AMP F31",
+          "buttons": 14,
+          "difficulty": "hard",
+          "damage": 503,
+          "meter": "1 бар",
+          "position": "угол",
+          "source": "https://mortalkombo.com/mk11/fujin/"
         }
       ],
       "fatalities": [
@@ -728,8 +798,32 @@
           "difficulty": "easy"
         },
         {
+          "name": "Ripple In Time",
+          "sequence": "Right+ 3 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Sand Blaster",
+          "sequence": "Right+ 2 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "The Deathless Giant",
+          "sequence": "Right+ 2 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "The Undying",
           "sequence": "2 4 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Timeless",
+          "sequence": "Left+ 2 2",
           "buttons": 3,
           "difficulty": "easy"
         },
@@ -740,52 +834,38 @@
           "difficulty": "easy"
         },
         {
-          "name": "Ripple In Time",
-          "sequence": "Right+ 3 2",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Sand Blaster",
-          "sequence": "Right+ 2 2",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "The Deathless Giant",
-          "sequence": "Right+ 2 1",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Timeless",
-          "sequence": "Left+ 2 2",
+          "name": "Eternal Hate",
+          "sequence": "Right+ 1 1+ 3",
           "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Matter Of Time",
           "sequence": "Right+ 2 1 2",
-          "buttons": 5,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Eternal Hate",
-          "sequence": "Right+ 1 1+ 3",
-          "buttons": 6,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Out Of Time",
-          "sequence": "1 1 1 1+ 3",
-          "buttons": 6,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Dangerous Chronology",
           "sequence": "Right+ 2 2 1+ 3",
-          "buttons": 7,
-          "difficulty": "medium"
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Out Of Time",
+          "sequence": "1 1 1 1+ 3",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Средняя · 1 бар · 537 урона",
+          "sequence": "JF3 4 ~ BF2 AMP FF 4 ~ FB",
+          "buttons": 10,
+          "difficulty": "hard",
+          "damage": 537,
+          "meter": "1 бар",
+          "position": "средняя",
+          "source": "https://mortalkombo.com/mk11/geras/"
         }
       ],
       "fatalities": [
@@ -845,8 +925,32 @@
           "difficulty": "easy"
         },
         {
+          "name": "Energy Overdrive (Rapidly)",
+          "sequence": "Right+ 2 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Fallin' Soldier",
+          "sequence": "Right+ 4 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Going Ballistic",
+          "sequence": "Right+ 3 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Ground Recon",
           "sequence": "1 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Hawkeye",
+          "sequence": "Left+ 3 2",
           "buttons": 3,
           "difficulty": "easy"
         },
@@ -857,58 +961,44 @@
           "difficulty": "easy"
         },
         {
-          "name": "Energy Overdrive (Rapidly)",
-          "sequence": "Right+ 2 2",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Fallin' Soldier",
-          "sequence": "Right+ 4 4",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Going Ballistic",
-          "sequence": "Right+ 3 1",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Hawkeye",
-          "sequence": "Left+ 3 2",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
           "name": "Total Overload",
           "sequence": "Left+ 3 4",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Trained To Kill",
           "sequence": "Left+ 2 2",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "All For One",
           "sequence": "Right+ 3 1 4",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "In The Trenches",
           "sequence": "Left+ 3 2 4",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Justice For All",
           "sequence": "Right+ 3 1 4 1+ 3",
-          "buttons": 8,
-          "difficulty": "medium"
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Угол · без бара · 596 урона",
+          "sequence": "33 FF 44 ~ DF1 F12 ~ DF3 4 4 1 44 ~ DF3 4 4 3",
+          "buttons": 22,
+          "difficulty": "hard",
+          "damage": 596,
+          "meter": "без бара",
+          "position": "угол",
+          "source": "https://mortalkombo.com/mk11/jacqui-briggs/"
         }
       ],
       "fatalities": [
@@ -970,44 +1060,54 @@
         {
           "name": "My Pleasure",
           "sequence": "Right+ 4 1",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Poll Dancer",
           "sequence": "Right+ 2 1",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Royal Guard",
           "sequence": "Right+ 3 4",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Teaser",
           "sequence": "Left+ 1 2",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Edenian Rush",
           "sequence": "Right+ 3 4 3",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Enchanted",
           "sequence": "Left+ 3 4 3",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Fatal Attraction",
           "sequence": "Left+ 3 4 3 4",
-          "buttons": 6,
+          "buttons": 5,
           "difficulty": "easy"
+        },
+        {
+          "name": "Удлинённый вариант · 9 вводов",
+          "sequence": "U 2 FF 34 ~ FDB2",
+          "buttons": 9,
+          "difficulty": "hard",
+          "damage": 210,
+          "meter": "без бара",
+          "position": "средняя",
+          "source": "https://mortalkombo.com/mk11/jade/"
         }
       ],
       "fatalities": [
@@ -1065,50 +1165,60 @@
         {
           "name": "Boot Kamp",
           "sequence": "Left+ 3 2",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Breakdown",
           "sequence": "Right+ 2 1",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Get Outta Here",
           "sequence": "Right+ 4 2",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Last Chance",
           "sequence": "Left+ 3 3",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Quick Drill",
           "sequence": "Down+ 1 2",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "America Strong",
           "sequence": "Left+ 3 3 1",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Get In Line",
           "sequence": "2 2 Down+ 4",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Sleep",
           "sequence": "Left+ 3 2 1+ 3",
-          "buttons": 7,
-          "difficulty": "medium"
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Угол · без бара · 525 урона",
+          "sequence": "D2 4 ~ DB1 1 D12 ~ BF3 4",
+          "buttons": 10,
+          "difficulty": "hard",
+          "damage": 525,
+          "meter": "без бара",
+          "position": "угол",
+          "source": "https://mortalkombo.com/mk11/jax-briggs/"
         }
       ],
       "fatalities": [
@@ -1169,64 +1279,74 @@
           "difficulty": "easy"
         },
         {
+          "name": "No Autographs",
+          "sequence": "Left+ 3 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Post Credits",
           "sequence": "1 2 1",
           "buttons": 3,
           "difficulty": "easy"
         },
         {
-          "name": "No Autographs",
-          "sequence": "Left+ 3 4",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
           "name": "Silent But Deadly",
           "sequence": "Right+ 2 1",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Tear Jerker",
           "sequence": "Right+ 4 3",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Cage Match",
           "sequence": "3 4 Up+ 3",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Director's Cut",
           "sequence": "Right+ 3 4 4",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Sell Out",
           "sequence": "3 4 Down+ 3",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Bad Scripts",
           "sequence": "2 4 4 Up+ 4",
-          "buttons": 6,
+          "buttons": 5,
           "difficulty": "easy"
         },
         {
           "name": "Kind of a Big Deal",
           "sequence": "Right+ 3 4 4 Up+ 4",
-          "buttons": 8,
-          "difficulty": "medium"
+          "buttons": 6,
+          "difficulty": "easy"
         },
         {
           "name": "Making Headlines",
           "sequence": "Left+ 3 4 Up+ 3+ 4",
-          "buttons": 9,
-          "difficulty": "medium"
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Угол · 2 бара · 520 урона",
+          "sequence": "F344 ~ BD3 AMP U2 121 ~ BF2 AMP 2 2 121 ~ BF4",
+          "buttons": 20,
+          "difficulty": "hard",
+          "damage": 520,
+          "meter": "2 бара",
+          "position": "угол",
+          "source": "https://mortalkombo.com/mk11/johnny-cage/"
         }
       ],
       "fatalities": [
@@ -1275,6 +1395,24 @@
           "difficulty": "easy"
         },
         {
+          "name": "Calmed By Chaos",
+          "sequence": "Left+ 3 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Clown Prince",
+          "sequence": "Right+ 1 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Grand Entrance",
+          "sequence": "Right+ 3 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Harlequin Of Hate",
           "sequence": "2 1 4",
           "buttons": 3,
@@ -1293,52 +1431,44 @@
           "difficulty": "easy"
         },
         {
+          "name": "Power Of Laughter",
+          "sequence": "Right+ 2 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Super Sanity",
           "sequence": "1 2 2",
           "buttons": 3,
           "difficulty": "easy"
         },
         {
-          "name": "Calmed By Chaos",
-          "sequence": "Left+ 3 2",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Clown Prince",
-          "sequence": "Right+ 1 4",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Grand Entrance",
-          "sequence": "Right+ 3 2",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Power Of Laughter",
-          "sequence": "Right+ 2 1",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
           "name": "Have A Laugh",
           "sequence": "Right+ 1 4 2",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Joke's On You",
           "sequence": "Left+ 3 2 4",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Show's Over",
           "sequence": "Right+ 2 1 2",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
+        },
+        {
+          "name": "Угол · 1 бар · 565 урона",
+          "sequence": "F32 ~ BF2 AMP 4 121 F14 ~ FB",
+          "buttons": 12,
+          "difficulty": "hard",
+          "damage": 565,
+          "meter": "1 бар",
+          "position": "угол",
+          "source": "https://mortalkombo.com/mk11/the-joker/"
         }
       ],
       "fatalities": [
@@ -1392,40 +1522,50 @@
           "difficulty": "easy"
         },
         {
+          "name": "Eviscerated",
+          "sequence": "Left+ 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Hooks and Blood Splatters",
           "sequence": "1 1 1",
           "buttons": 3,
           "difficulty": "easy"
         },
         {
-          "name": "Eviscerated",
-          "sequence": "Left+ 1 2",
-          "buttons": 4,
+          "name": "Kabal's Deep",
+          "sequence": "Right+ 2 2",
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
-          "name": "Kabal's Deep",
-          "sequence": "Right+ 2 2",
+          "name": "Left For Dead",
+          "sequence": "Right+ 4 1+ 3",
           "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Maimed and Mangled",
           "sequence": "Right+ 2 2 4",
-          "buttons": 5,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Left For Dead",
-          "sequence": "Right+ 4 1+ 3",
-          "buttons": 6,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Extermination Squad",
           "sequence": "Left+ 1 2 Down+ 2",
-          "buttons": 7,
-          "difficulty": "medium"
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Угол · 2 бара · 542 урона",
+          "sequence": "DB4 AMP FF 22 22 23 ~ BF3 4 ~ DB2 AMP 4 ~ BF2",
+          "buttons": 20,
+          "difficulty": "hard",
+          "damage": 542,
+          "meter": "2 бара",
+          "position": "угол",
+          "source": "https://mortalkombo.com/mk11/kabal/"
         }
       ],
       "fatalities": [
@@ -1488,14 +1628,24 @@
         {
           "name": "Blown Away",
           "sequence": "Right+ 2 Up Down+ 4",
-          "buttons": 7,
-          "difficulty": "medium"
+          "buttons": 5,
+          "difficulty": "easy"
         },
         {
           "name": "Fair Suck of the Sav",
           "sequence": "Right+ 1 2 Left+ 2",
-          "buttons": 7,
-          "difficulty": "medium"
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Средняя · 1 бар · 462 урона",
+          "sequence": "D2 FF 11 F2 ~ DB3 AMP FF F2 ~ BF3",
+          "buttons": 14,
+          "difficulty": "hard",
+          "damage": 462,
+          "meter": "1 бар",
+          "position": "средняя",
+          "source": "https://mortalkombo.com/mk11/kano/"
         }
       ],
       "fatalities": [
@@ -1551,12 +1701,42 @@
         {
           "name": "Eternal Damnation",
           "sequence": "Left+ 3 4",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "New Power",
           "sequence": "Left+ 1 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "A Royal Welcome",
+          "sequence": "Left+ 2 3 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Dark Deception",
+          "sequence": "Left+ 1 4 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Dark Empress",
+          "sequence": "1 2 Down+ 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Follow the Leader",
+          "sequence": "Right+ 2 3 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "No Mercy",
+          "sequence": "Left+ 1 3 1",
           "buttons": 4,
           "difficulty": "easy"
         },
@@ -1567,32 +1747,14 @@
           "difficulty": "easy"
         },
         {
-          "name": "A Royal Welcome",
-          "sequence": "Left+ 2 3 1",
-          "buttons": 5,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Dark Deception",
-          "sequence": "Left+ 1 4 2",
-          "buttons": 5,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Dark Empress",
-          "sequence": "1 2 Down+ 2",
-          "buttons": 5,
-          "difficulty": "easy"
-        },
-        {
           "name": "Edenian Dance",
           "sequence": "2 1 2 2 2",
           "buttons": 5,
           "difficulty": "easy"
         },
         {
-          "name": "Follow the Leader",
-          "sequence": "Right+ 2 3 4",
+          "name": "Leave Now",
+          "sequence": "Right+ 2 2 2 2",
           "buttons": 5,
           "difficulty": "easy"
         },
@@ -1603,28 +1765,26 @@
           "difficulty": "easy"
         },
         {
-          "name": "No Mercy",
-          "sequence": "Left+ 1 3 1",
-          "buttons": 5,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Leave Now",
-          "sequence": "Right+ 2 2 2 2",
+          "name": "Dark Empress Variant",
+          "sequence": "Left+ 2 3 1 Down+ 2",
           "buttons": 6,
           "difficulty": "easy"
         },
         {
-          "name": "Dark Empress Variant",
-          "sequence": "Left+ 2 3 1 Down+ 2",
-          "buttons": 8,
+          "name": "Follow Me",
+          "sequence": "Left+ 2 3 1 3 4 3",
+          "buttons": 7,
           "difficulty": "medium"
         },
         {
-          "name": "Follow Me",
-          "sequence": "Left+ 2 3 1 3 4 3",
-          "buttons": 8,
-          "difficulty": "medium"
+          "name": "Угол · без бара · 575 урона",
+          "sequence": "D2 FF 32 ~ DB4 1 FF 3 ~ DB2 JF3 32 ~ DF2",
+          "buttons": 19,
+          "difficulty": "hard",
+          "damage": 575,
+          "meter": "без бара",
+          "position": "угол",
+          "source": "https://mortalkombo.com/mk11/kitana/"
         }
       ],
       "fatalities": [
@@ -1679,6 +1839,30 @@
           "difficulty": "easy"
         },
         {
+          "name": "Lie and Cheat",
+          "sequence": "Left+ 2 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Mine Mine Mine",
+          "sequence": "2 1+ 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Paid in Full",
+          "sequence": "Right+ 3 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Pillaged",
+          "sequence": "Right+ 2 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Price to Pay",
           "sequence": "1 3 1",
           "buttons": 3,
@@ -1691,70 +1875,56 @@
           "difficulty": "easy"
         },
         {
-          "name": "Lie and Cheat",
-          "sequence": "Left+ 2 3",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Mine Mine Mine",
-          "sequence": "2 1+ 3",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Paid in Full",
-          "sequence": "Right+ 3 1",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Pillaged",
-          "sequence": "Right+ 2 2",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
           "name": "The Enforcer",
           "sequence": "Left+ 1 2",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Greed",
           "sequence": "Left+ 2 3 3",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Play for Souls",
           "sequence": "2 1+ 3 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Debt is Paid",
+          "sequence": "Left+ 1 2 Down+ 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Slice and Dice",
+          "sequence": "Left+ 1 2 Down+ 1",
           "buttons": 5,
           "difficulty": "easy"
         },
         {
           "name": "Take and Deny",
           "sequence": "Right+ 3 1 2 3",
-          "buttons": 6,
+          "buttons": 5,
           "difficulty": "easy"
-        },
-        {
-          "name": "Debt is Paid",
-          "sequence": "Left+ 1 2 Down+ 2",
-          "buttons": 7,
-          "difficulty": "medium"
-        },
-        {
-          "name": "Slice and Dice",
-          "sequence": "Left+ 1 2 Down+ 1",
-          "buttons": 7,
-          "difficulty": "medium"
         },
         {
           "name": "Taxed",
           "sequence": "Right+ 2 2 1+ 3",
-          "buttons": 7,
-          "difficulty": "medium"
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Средняя · 2 бара · 499 урона",
+          "sequence": "DBF3 FF 3 ~ BF4 AMP JF2 443 JF1 13 ~ DB3 AMP",
+          "buttons": 21,
+          "difficulty": "hard",
+          "damage": 499,
+          "meter": "2 бара",
+          "position": "средняя",
+          "source": "https://mortalkombo.com/mk11/kollector/"
         }
       ],
       "fatalities": [
@@ -1809,58 +1979,68 @@
           "difficulty": "easy"
         },
         {
+          "name": "Melahuac",
+          "sequence": "Right+ 3 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Metzli",
+          "sequence": "Right+ 1 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Soleil",
           "sequence": "1 2 2",
           "buttons": 3,
           "difficulty": "easy"
         },
         {
-          "name": "Melahuac",
-          "sequence": "Right+ 3 4",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Metzli",
-          "sequence": "Right+ 1 4",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
           "name": "Tenchalli Bash",
           "sequence": "Right+ 1 2",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Tlaneltocaz",
           "sequence": "Right+ 2 4",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Tonaltzintli",
           "sequence": "Left+ 2 2",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Cuazquia",
           "sequence": "Right+ 1 2 2",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Mahuiztiquez",
           "sequence": "Right+ 2 4 3",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Mehtizquia",
           "sequence": "Left+ 2 2 3",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
+        },
+        {
+          "name": "Средняя · без бара · 455 урона",
+          "sequence": "F24 ~ DF2 FF D1 F12 ~ FB",
+          "buttons": 10,
+          "difficulty": "hard",
+          "damage": 455,
+          "meter": "без бара",
+          "position": "средняя",
+          "source": "https://mortalkombo.com/mk11/kotal-kahn/"
         }
       ],
       "fatalities": [
@@ -1909,8 +2089,26 @@
           "difficulty": "easy"
         },
         {
+          "name": "Monk Dunk",
+          "sequence": "Right+ 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Lost Soul",
+          "sequence": "Right+ 1 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Broken Faith",
           "sequence": "2 1 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Disrespect",
+          "sequence": "Right+ 2 1",
           "buttons": 3,
           "difficulty": "easy"
         },
@@ -1921,38 +2119,32 @@
           "difficulty": "easy"
         },
         {
+          "name": "Heavy Mountain",
+          "sequence": "Left+ 3 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Order of Light",
           "sequence": "1 2 1",
           "buttons": 3,
           "difficulty": "easy"
         },
         {
-          "name": "Monk Dunk",
-          "sequence": "Right+ 1 2",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Lost Soul",
-          "sequence": "Right+ 1 3",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Disrespect",
-          "sequence": "Right+ 2 1",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Heavy Mountain",
-          "sequence": "Left+ 3 2",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
           "name": "Flowing Water",
           "sequence": "Right+ 2 1 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Iron Broom",
+          "sequence": "Left+ 3 2 1",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Deadly Path",
+          "sequence": "Right+ 1 3 Up+ 2",
           "buttons": 5,
           "difficulty": "easy"
         },
@@ -1963,22 +2155,20 @@
           "difficulty": "easy"
         },
         {
-          "name": "Iron Broom",
-          "sequence": "Left+ 3 2 1",
-          "buttons": 5,
-          "difficulty": "easy"
-        },
-        {
           "name": "Kung Tang",
           "sequence": "2 1 2 1 2 4",
           "buttons": 6,
           "difficulty": "easy"
         },
         {
-          "name": "Deadly Path",
-          "sequence": "Right+ 1 3 Up+ 2",
-          "buttons": 7,
-          "difficulty": "medium"
+          "name": "Средняя · 2 бара · 478 урона",
+          "sequence": "D2 FF F4 ~ DF1 AMP FF 21 ~ DF1 JF3 ~ D4 AMP",
+          "buttons": 17,
+          "difficulty": "hard",
+          "damage": 478,
+          "meter": "2 бара",
+          "position": "средняя",
+          "source": "https://mortalkombo.com/mk11/kung-lao/"
         }
       ],
       "fatalities": [
@@ -2033,9 +2223,27 @@
           "difficulty": "easy"
         },
         {
+          "name": "Shaolin Warrior",
+          "sequence": "Right+ 4 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "The Time has Come",
           "sequence": "2 1 2",
           "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "This Will Hurt",
+          "sequence": "Left+ 3 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Dark Orders",
+          "sequence": "Left+ 1 2 4",
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
@@ -2045,40 +2253,32 @@
           "difficulty": "easy"
         },
         {
-          "name": "Shaolin Warrior",
-          "sequence": "Right+ 4 3",
+          "name": "Lost Soul",
+          "sequence": "Left+ 2 Down+ 2",
           "buttons": 4,
           "difficulty": "easy"
         },
         {
-          "name": "This Will Hurt",
-          "sequence": "Left+ 3 4",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Dark Orders",
-          "sequence": "Left+ 1 2 4",
+          "name": "Chinese Warrior",
+          "sequence": "Right+ 4 3 Up+ 3",
           "buttons": 5,
           "difficulty": "easy"
         },
         {
           "name": "Dragon's Breath",
           "sequence": "Right+ 3 3 3 3",
-          "buttons": 6,
+          "buttons": 5,
           "difficulty": "easy"
         },
         {
-          "name": "Lost Soul",
-          "sequence": "Left+ 2 Down+ 2",
-          "buttons": 6,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Chinese Warrior",
-          "sequence": "Right+ 4 3 Up+ 3",
-          "buttons": 7,
-          "difficulty": "medium"
+          "name": "Средняя · 1 бар · 620 урона",
+          "sequence": "DB3 AMP FF 34 F43 ~ BF4",
+          "buttons": 11,
+          "difficulty": "hard",
+          "damage": 620,
+          "meter": "1 бар",
+          "position": "средняя",
+          "source": "https://mortalkombo.com/mk11/liu-kang/"
         }
       ],
       "fatalities": [
@@ -2122,8 +2322,38 @@
           "difficulty": "easy"
         },
         {
+          "name": "A Little Unruly",
+          "sequence": "Right+ 2 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "All Or Nothing",
+          "sequence": "Right+ 4 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Bloodthirsty",
+          "sequence": "Left+ 1 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Bow Before Me",
           "sequence": "1 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Let Us Dance",
+          "sequence": "Left+ 3 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Sai-Distic Ways",
+          "sequence": "Right+ 1 2",
           "buttons": 3,
           "difficulty": "easy"
         },
@@ -2134,58 +2364,38 @@
           "difficulty": "easy"
         },
         {
-          "name": "A Little Unruly",
-          "sequence": "Right+ 2 3",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "All Or Nothing",
-          "sequence": "Right+ 4 3",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Bloodthirsty",
-          "sequence": "Left+ 1 1",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
           "name": "Flesh Pits",
           "sequence": "2 3 3 4",
           "buttons": 4,
           "difficulty": "easy"
         },
         {
-          "name": "Let Us Dance",
-          "sequence": "Left+ 3 4",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Sai-Distic Ways",
-          "sequence": "Right+ 1 2",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
           "name": "Man Eater",
           "sequence": "Left+ 1 1 2",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Miss Me?",
           "sequence": "Left+ 1 1 4",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Play Time",
           "sequence": "Right+ 1 2 4",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
+        },
+        {
+          "name": "Удлинённый вариант · 9 вводов",
+          "sequence": "U 2 FF 34 ~ FDB2",
+          "buttons": 9,
+          "difficulty": "hard",
+          "damage": 210,
+          "meter": "без бара",
+          "position": "средняя",
+          "source": "https://mortalkombo.com/mk11/mileena/"
         }
       ],
       "fatalities": [
@@ -2263,8 +2473,20 @@
           "difficulty": "easy"
         },
         {
+          "name": "Boar's Tusks",
+          "sequence": "Right+ 2 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Deadly Talon",
           "sequence": "3 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Falcon Swap",
+          "sequence": "Right+ 3 4",
           "buttons": 3,
           "difficulty": "easy"
         },
@@ -2275,58 +2497,56 @@
           "difficulty": "easy"
         },
         {
-          "name": "Boar's Tusks",
-          "sequence": "Right+ 2 1",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Falcon Swap",
-          "sequence": "Right+ 3 4",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
           "name": "Natural Delay",
           "sequence": "Left+ 1 3",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Tomahawk Smash",
           "sequence": "Right+ 1 2",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Ancestral Rites",
           "sequence": "Left+ 1 3 2",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Bull And Bear",
           "sequence": "Right+ 2 1 4",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Deadly Dance",
           "sequence": "Right+ 1 2 1 2",
-          "buttons": 6,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Violent Divide",
-          "sequence": "Right+ 2 1 2 1",
-          "buttons": 6,
+          "buttons": 5,
           "difficulty": "easy"
         },
         {
           "name": "Razor's Edge",
           "sequence": "Right+ 3 4 1+ 3",
-          "buttons": 7,
-          "difficulty": "medium"
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Violent Divide",
+          "sequence": "Right+ 2 1 2 1",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Средняя · 2 бара · 467 урона",
+          "sequence": "F12 ~ DF2 AMP FF 31 ~ DF2 AMP FF F12 ~ FB",
+          "buttons": 17,
+          "difficulty": "hard",
+          "damage": 467,
+          "meter": "2 бара",
+          "position": "средняя",
+          "source": "https://mortalkombo.com/mk11/nightwolf/"
         }
       ],
       "fatalities": [
@@ -2382,46 +2602,56 @@
           "difficulty": "easy"
         },
         {
+          "name": "Fade to Black",
+          "sequence": "Right+ 2 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Empty Grave",
           "sequence": "1 1 2",
           "buttons": 3,
           "difficulty": "easy"
         },
         {
-          "name": "Fade to Black",
-          "sequence": "Right+ 2 2",
+          "name": "As One",
+          "sequence": "Left+ 1 1+ 3",
           "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Evil Within",
           "sequence": "Right+ 2 2 1",
-          "buttons": 5,
-          "difficulty": "easy"
-        },
-        {
-          "name": "As One",
-          "sequence": "Left+ 1 1+ 3",
-          "buttons": 6,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Sinister Silhouette",
           "sequence": "Left+ 3 1+ 3",
-          "buttons": 6,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Waiting Wraith",
-          "sequence": "Right+ 2 2 1 2",
-          "buttons": 6,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "For the Brotherhood",
           "sequence": "Left+ 1 1+ 3 2",
-          "buttons": 7,
-          "difficulty": "medium"
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Waiting Wraith",
+          "sequence": "Right+ 2 2 1 2",
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Средняя · 2 бара · 543 урона",
+          "sequence": "B3(1+3) FF 113 B1(1+3) ~ DU AMP FF B1(1+3) ~ BF2 AMP",
+          "buttons": 19,
+          "difficulty": "hard",
+          "damage": 543,
+          "meter": "2 бара",
+          "position": "средняя",
+          "source": "https://mortalkombo.com/mk11/noob-saibot/"
         }
       ],
       "fatalities": [
@@ -2482,8 +2712,26 @@
           "difficulty": "easy"
         },
         {
+          "name": "Distant Thunder",
+          "sequence": "Left+ 1 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Divine Power",
+          "sequence": "Right+ 1 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Downpour",
           "sequence": "1 2 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Elder Fury",
+          "sequence": "Left+ 1 2",
           "buttons": 3,
           "difficulty": "easy"
         },
@@ -2494,52 +2742,44 @@
           "difficulty": "easy"
         },
         {
-          "name": "Distant Thunder",
-          "sequence": "Left+ 1 4",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Divine Power",
-          "sequence": "Right+ 1 1",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Elder Fury",
-          "sequence": "Left+ 1 2",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
           "name": "Massive Destruction",
           "sequence": "Right+ 3 2",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "The Calm",
           "sequence": "Left+ 3 1",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Sudden Energy",
           "sequence": "Right+ 1 1 2",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Might of Mordulus",
           "sequence": "Left+ 3 1 2+ 4",
-          "buttons": 7,
-          "difficulty": "medium"
+          "buttons": 5,
+          "difficulty": "easy"
         },
         {
           "name": "Power Discharge",
           "sequence": "Left+ 1 2 1+ 3",
-          "buttons": 7,
-          "difficulty": "medium"
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Средняя · 2 бара · 546 урона",
+          "sequence": "B2 F4 ~ DB2 AMP JF2 F4 ~ DB2 AMP JF3 ~ BF3",
+          "buttons": 15,
+          "difficulty": "hard",
+          "damage": 546,
+          "meter": "2 бара",
+          "position": "средняя",
+          "source": "https://mortalkombo.com/mk11/raiden/"
         }
       ],
       "fatalities": [
@@ -2593,64 +2833,74 @@
           "difficulty": "easy"
         },
         {
+          "name": "Rain And Suffering",
+          "sequence": "Left+ 3 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Rising Water",
+          "sequence": "Left+ 2 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Scandalous",
           "sequence": "1 3 4",
           "buttons": 3,
           "difficulty": "easy"
         },
         {
-          "name": "Rain And Suffering",
-          "sequence": "Left+ 3 4",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Rising Water",
-          "sequence": "Left+ 2 1",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
           "name": "No Rain, No Gain",
           "sequence": "2 4 Down+ 4",
-          "buttons": 5,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Soggy Bottoms",
-          "sequence": "Left+ 1 4+ ~Left",
-          "buttons": 5,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Thieves In Edenian Temple",
-          "sequence": "Left+ 2 1 2",
-          "buttons": 5,
-          "difficulty": "easy"
-        },
-        {
-          "name": "What The Hail",
-          "sequence": "Left+ 1 4 HOLD_4",
-          "buttons": 5,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Insatiable Prince",
-          "sequence": "2 4 2 1+ 3",
-          "buttons": 6,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Rain Or Shine",
           "sequence": "Right+ 2 Down+ 4",
-          "buttons": 6,
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Soggy Bottoms",
+          "sequence": "Left+ 1 4+ ~Left",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Thieves In Edenian Temple",
+          "sequence": "Left+ 2 1 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "What The Hail",
+          "sequence": "Left+ 1 4 HOLD_4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Insatiable Prince",
+          "sequence": "2 4 2 1+ 3",
+          "buttons": 5,
           "difficulty": "easy"
         },
         {
           "name": "Prince Of Pain",
           "sequence": "Right+ 2 1+ 3 4",
-          "buttons": 7,
-          "difficulty": "medium"
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Удлинённый вариант · без бара",
+          "sequence": "133 ~ DB1 242 ~ DB1",
+          "buttons": 10,
+          "difficulty": "hard",
+          "damage": 270,
+          "meter": "без бара",
+          "position": "средняя",
+          "source": "https://mortalkombo.com/mk11/rain/"
         }
       ],
       "fatalities": [
@@ -2712,8 +2962,32 @@
           "difficulty": "easy"
         },
         {
+          "name": "Civilian Life",
+          "sequence": "Right+ 2 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Code Of Honor",
           "sequence": "1 2 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Day By Day",
+          "sequence": "Left+ 2 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Deadly Boondocks",
+          "sequence": "Left+ 3 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "First Blood",
+          "sequence": "Right+ 1 2",
           "buttons": 3,
           "difficulty": "easy"
         },
@@ -2724,64 +2998,50 @@
           "difficulty": "easy"
         },
         {
-          "name": "Civilian Life",
-          "sequence": "Right+ 2 1",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Day By Day",
-          "sequence": "Left+ 2 2",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Deadly Boondocks",
-          "sequence": "Left+ 3 3",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "First Blood",
-          "sequence": "Right+ 1 2",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
           "name": "I'll Give You A War",
           "sequence": "Left+ 1 2",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Blood Trail",
           "sequence": "Right+ 2 1 1",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Diddy-Bopping",
           "sequence": "Left+ 2 2 4",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Lethal Tactics",
           "sequence": "Left+ 1 2 1",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Most Ricky-Tick",
           "sequence": "Right+ 2 1 4",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "No More POWs",
           "sequence": "Left+ 2 2 1",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
+        },
+        {
+          "name": "Средняя · 1 бар · 493 урона",
+          "sequence": "B33 ~ DB3 AMP F3 B221 ~ FB",
+          "buttons": 10,
+          "difficulty": "hard",
+          "damage": 493,
+          "meter": "1 бар",
+          "position": "средняя",
+          "source": "https://mortalkombo.com/mk11/rambo/"
         }
       ],
       "fatalities": [
@@ -2847,70 +3107,80 @@
           "difficulty": "easy"
         },
         {
+          "name": "Directive Klassified",
+          "sequence": "Right+ 4 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Don't Move Creep",
           "sequence": "1 2 1",
           "buttons": 3,
           "difficulty": "easy"
         },
         {
-          "name": "Directive Klassified",
-          "sequence": "Right+ 4 2",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
           "name": "Heavy Hand Of The Law",
           "sequence": "Left+ 1 2",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "I'll Call You An Ambulance",
           "sequence": "Left+ 3 2",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Locked Down",
           "sequence": "Right+ 2 1",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Serve The Public Trust",
           "sequence": "Right+ 3 2",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Close Heavy Hand Of The Law",
           "sequence": "Left+ 1 2 Left",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Far Heavy Hand Of The Law",
           "sequence": "Left+ 1 2 Right",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "I'd Buy That For A Dollar!",
           "sequence": "Right+ 2 1 2",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Protect The Innocent",
           "sequence": "Right+ 3 2 2",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Uphold The Law",
           "sequence": "Right+ 3 2 2 1 1 1",
-          "buttons": 8,
+          "buttons": 7,
           "difficulty": "medium"
+        },
+        {
+          "name": "Средняя · без бара · 378 урона",
+          "sequence": "D2 B2 FF D1 F32 ~ FDB2",
+          "buttons": 10,
+          "difficulty": "hard",
+          "damage": 378,
+          "meter": "без бара",
+          "position": "средняя",
+          "source": "https://mortalkombo.com/mk11/robocop/"
         }
       ],
       "fatalities": [
@@ -2985,32 +3255,42 @@
         {
           "name": "Eternal Vengeance",
           "sequence": "Left+ 1 4",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Falling Ashes",
           "sequence": "Right+ 3 4",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Inner Demon",
           "sequence": "Right+ 4 2",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "The Killing",
           "sequence": "Left+ 1 4 3",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Haunted",
           "sequence": "Left+ 1 4 1",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
+        },
+        {
+          "name": "Угол · 2 бара · 478 урона",
+          "sequence": "B14 ~ DB3 AMP 4 ~ DB3 AMP FF 11 ~ FB",
+          "buttons": 14,
+          "difficulty": "hard",
+          "damage": 478,
+          "meter": "2 бара",
+          "position": "угол",
+          "source": "https://mortalkombo.com/mk11/scorpion/"
         }
       ],
       "fatalities": [
@@ -3070,88 +3350,98 @@
           "difficulty": "easy"
         },
         {
+          "name": "Death Walker",
+          "sequence": "Left+ 1 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Playtime",
           "sequence": "2 1 4",
           "buttons": 3,
           "difficulty": "easy"
         },
         {
-          "name": "Death Walker",
-          "sequence": "Left+ 1 1",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
           "name": "Raising Hell",
           "sequence": "3 Up+ 2",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Shapeshifter",
           "sequence": "Right+ 2 4",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Burning Evil",
           "sequence": "Right+ 2 4 2",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Damned Souls",
           "sequence": "Left+ 2 1 1",
-          "buttons": 5,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Soul Torment",
-          "sequence": "Left+ 1 1 2",
-          "buttons": 5,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Death Trap",
-          "sequence": "Left+ 2 1 1 2",
-          "buttons": 6,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Reserved Pain",
           "sequence": "Left+ 1 Down+ 2",
-          "buttons": 6,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Ruthless",
           "sequence": "Left+ 3 Up+ 4",
-          "buttons": 6,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Sorcerer Sweep",
           "sequence": "Left+ 3 Down+ 4",
-          "buttons": 6,
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Soul Torment",
+          "sequence": "Left+ 1 1 2",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Death Trap",
+          "sequence": "Left+ 2 1 1 2",
+          "buttons": 5,
           "difficulty": "easy"
         },
         {
           "name": "Soul Stealer",
           "sequence": "3 Up+ 2 Down+ 2",
-          "buttons": 7,
-          "difficulty": "medium"
+          "buttons": 5,
+          "difficulty": "easy"
         },
         {
           "name": "Burning Vigor",
           "sequence": "2 1 Up+ 2 Down+ 2",
-          "buttons": 8,
-          "difficulty": "medium"
+          "buttons": 6,
+          "difficulty": "easy"
         },
         {
           "name": "Deadly Truth",
           "sequence": "Left+ 3 Up+ 4 3 4",
-          "buttons": 8,
-          "difficulty": "medium"
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Угол · 2 бара · 542 урона",
+          "sequence": "D2 4 ~ DB4 AMP 4 ~ BF4 AMP",
+          "buttons": 9,
+          "difficulty": "hard",
+          "damage": 542,
+          "meter": "2 бара",
+          "position": "угол",
+          "source": "https://mortalkombo.com/mk11/shang-tsung/"
         }
       ],
       "fatalities": [
@@ -3224,6 +3514,12 @@
           "difficulty": "easy"
         },
         {
+          "name": "Fear Me",
+          "sequence": "Right+ 2 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Is That Your Best",
           "sequence": "2 1 2",
           "buttons": 3,
@@ -3236,34 +3532,38 @@
           "difficulty": "easy"
         },
         {
-          "name": "Fear Me",
-          "sequence": "Right+ 2 4",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
           "name": "Will You Fail",
           "sequence": "Right+ 2 1",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Bow to Me",
           "sequence": "Right+ 2 1 2",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "DIE",
           "sequence": "1 2 1+ 3",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Last Breath",
           "sequence": "Right+ 3 1+ 3",
-          "buttons": 6,
+          "buttons": 4,
           "difficulty": "easy"
+        },
+        {
+          "name": "Средняя · 2 бара · 513 урона",
+          "sequence": "D2 B3 FF 4 ~ BF3 AMP FF 4 ~ BF3 AMP FF D2",
+          "buttons": 17,
+          "difficulty": "hard",
+          "damage": 513,
+          "meter": "2 бара",
+          "position": "средняя",
+          "source": "https://mortalkombo.com/mk11/shao-kahn/"
         }
       ],
       "fatalities": [
@@ -3312,58 +3612,68 @@
           "difficulty": "easy"
         },
         {
+          "name": "Centurian Hunter",
+          "sequence": "Right+ 1 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Deadly Kuatan",
           "sequence": "1 2 1",
           "buttons": 3,
           "difficulty": "easy"
         },
         {
-          "name": "Centurian Hunter",
-          "sequence": "Right+ 1 4",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
           "name": "Draco's Guidance",
           "sequence": "Right+ 4 4",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Ruthless Shokan",
           "sequence": "Left+ 2 4",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Goddess Of Destruction",
           "sequence": "Right+ 4 4 3",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Outworld Warrior",
           "sequence": "Left+ 1 2 2",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Shokan Beauty",
           "sequence": "Left+ 2 1 1",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Heir To The Throne",
           "sequence": "Left+ 2 1 1 2",
-          "buttons": 6,
+          "buttons": 5,
           "difficulty": "easy"
         },
         {
           "name": "Queen Of The Shokan",
           "sequence": "Left+ 1 2 2 1",
-          "buttons": 6,
+          "buttons": 5,
           "difficulty": "easy"
+        },
+        {
+          "name": "Угол · 2 бара · 485 урона",
+          "sequence": "D2 4 ~ BF4 AMP FF 21 ~ BF4 AMP B122 ~ DB4",
+          "buttons": 17,
+          "difficulty": "hard",
+          "damage": 485,
+          "meter": "2 бара",
+          "position": "угол",
+          "source": "https://mortalkombo.com/mk11/sheeva/"
         }
       ],
       "fatalities": [
@@ -3432,44 +3742,54 @@
         {
           "name": "Jerrod's Betrayer",
           "sequence": "Left+ 3 4",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Queen's Wrath",
           "sequence": "Right+ 2 1",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Back It Up",
           "sequence": "Left+ 3 4 2",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Bride Of Kahn",
           "sequence": "Left+ 3 4 4",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Dark Intentions",
           "sequence": "Right+ 4 Up+ 3",
-          "buttons": 6,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Evil Queen",
           "sequence": "Right+ 2 1 Up+ 2",
-          "buttons": 7,
-          "difficulty": "medium"
+          "buttons": 5,
+          "difficulty": "easy"
         },
         {
           "name": "Malevolent Queen",
           "sequence": "Right+ 2 1 Down+ 2",
-          "buttons": 7,
-          "difficulty": "medium"
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Угол · 2 бара · 519 урона",
+          "sequence": "D2 B34 ~ DB1 AMP F4 ~ DB1 AMP B2 U3 ~ DB4",
+          "buttons": 14,
+          "difficulty": "hard",
+          "damage": 519,
+          "meter": "2 бара",
+          "position": "угол",
+          "source": "https://mortalkombo.com/mk11/sindel/"
         }
       ],
       "fatalities": [
@@ -3523,8 +3843,26 @@
           "difficulty": "easy"
         },
         {
+          "name": "Bleeding",
+          "sequence": "Right+ 4 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Marrow Massacre",
           "sequence": "1 2 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Quick Transfusion",
+          "sequence": "Right+ 2 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Simple Slaughter",
+          "sequence": "Left+ 3 4",
           "buttons": 3,
           "difficulty": "easy"
         },
@@ -3535,22 +3873,14 @@
           "difficulty": "easy"
         },
         {
-          "name": "Bleeding",
-          "sequence": "Right+ 4 3",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Quick Transfusion",
-          "sequence": "Right+ 2 1",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Simple Slaughter",
-          "sequence": "Left+ 3 4",
-          "buttons": 4,
-          "difficulty": "easy"
+          "name": "Удлинённый вариант · без бара",
+          "sequence": "U 2 212 44 ~ BF4F",
+          "buttons": 10,
+          "difficulty": "hard",
+          "damage": 285,
+          "meter": "без бара",
+          "position": "средняя",
+          "source": "https://mortalkombo.com/mk11/skarlet/"
         }
       ],
       "fatalities": [
@@ -3610,8 +3940,20 @@
           "difficulty": "easy"
         },
         {
+          "name": "Ambush",
+          "sequence": "Left+ 1 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "At Ease",
           "sequence": "1 3 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "No Withdrawal",
+          "sequence": "Right+ 2 1",
           "buttons": 3,
           "difficulty": "easy"
         },
@@ -3622,14 +3964,32 @@
           "difficulty": "easy"
         },
         {
+          "name": "Raided",
+          "sequence": "Left+ 2 3",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Shoot And Scoot",
+          "sequence": "Left+ 1 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Target Acquired",
           "sequence": "1 1 2",
           "buttons": 3,
           "difficulty": "easy"
         },
         {
-          "name": "Ambush",
-          "sequence": "Left+ 1 2",
+          "name": "Going In Loud",
+          "sequence": "Left+ 3 Up+ 4",
+          "buttons": 4,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Going Rogue",
+          "sequence": "Left+ 3 Down+ 4",
           "buttons": 4,
           "difficulty": "easy"
         },
@@ -3640,76 +4000,56 @@
           "difficulty": "easy"
         },
         {
-          "name": "No Withdrawal",
-          "sequence": "Right+ 2 1",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Raided",
-          "sequence": "Left+ 2 3",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Shoot And Scoot",
-          "sequence": "Left+ 1 4",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
           "name": "No Back Up",
           "sequence": "Right+ 2 1 4",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Overwatch",
           "sequence": "Left+ 1 2 3",
-          "buttons": 5,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Going In Loud",
-          "sequence": "Left+ 3 Up+ 4",
-          "buttons": 6,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Going Rogue",
-          "sequence": "Left+ 3 Down+ 4",
-          "buttons": 6,
-          "difficulty": "easy"
-        },
-        {
-          "name": "HOOAH",
-          "sequence": "Left+ 2 3 4+ ~Down",
-          "buttons": 6,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Bravo Zulu",
           "sequence": "Right+ 4 1+ 3 MASH_2",
-          "buttons": 7,
-          "difficulty": "medium"
+          "buttons": 5,
+          "difficulty": "easy"
         },
         {
-          "name": "Frontal Assault",
-          "sequence": "2 1 2 2 1+ 3",
-          "buttons": 7,
-          "difficulty": "medium"
+          "name": "HOOAH",
+          "sequence": "Left+ 2 3 4+ ~Down",
+          "buttons": 5,
+          "difficulty": "easy"
         },
         {
           "name": "Last Patrol",
           "sequence": "Left+ 3 Up+ 4 3",
-          "buttons": 7,
-          "difficulty": "medium"
+          "buttons": 5,
+          "difficulty": "easy"
         },
         {
           "name": "Under Siege",
           "sequence": "Left+ 2 3 Down+ 3",
-          "buttons": 7,
-          "difficulty": "medium"
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Frontal Assault",
+          "sequence": "2 1 2 2 1+ 3",
+          "buttons": 6,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Угол · без бара · 513 урона",
+          "sequence": "B123 3 3 134 ~ FB",
+          "buttons": 9,
+          "difficulty": "hard",
+          "damage": 513,
+          "meter": "без бара",
+          "position": "угол",
+          "source": "https://mortalkombo.com/mk11/sonya-blade/"
         }
       ],
       "fatalities": [
@@ -3771,44 +4111,54 @@
         {
           "name": "Fighting The Phlebiacs",
           "sequence": "Left+ 1 2",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "The King Of Hell",
           "sequence": "Right+ 2 3",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Vaporizer's Visage",
           "sequence": "Right+ 2 1",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "For Wanda",
           "sequence": "Right+ 4 1 3",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Soul Chamber",
           "sequence": "1 1+ Left++2",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Heaven And Hell",
           "sequence": "2 4 Up+ 3 2",
-          "buttons": 6,
+          "buttons": 5,
           "difficulty": "easy"
         },
         {
           "name": "Vacillator's Decision",
           "sequence": "Right+ 2 1 Up+ 2",
-          "buttons": 7,
-          "difficulty": "medium"
+          "buttons": 5,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Средняя · 2 бара · 541 урона",
+          "sequence": "D2 F2 ~ BF3 AMP F2 ~ DB3 AMP D2",
+          "buttons": 10,
+          "difficulty": "hard",
+          "damage": 541,
+          "meter": "2 бара",
+          "position": "средняя",
+          "source": "https://mortalkombo.com/mk11/spawn/"
         }
       ],
       "fatalities": [
@@ -3863,8 +4213,26 @@
           "difficulty": "easy"
         },
         {
+          "name": "Icy Grave",
+          "sequence": "Left+ 1 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Permafrost",
+          "sequence": "Left+ 3 2",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Kold Encounter",
           "sequence": "1 2 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Final Draw",
+          "sequence": "Right+ 2 4",
           "buttons": 3,
           "difficulty": "easy"
         },
@@ -3875,34 +4243,26 @@
           "difficulty": "easy"
         },
         {
-          "name": "Icy Grave",
-          "sequence": "Left+ 1 4",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Permafrost",
-          "sequence": "Left+ 3 2",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
-          "name": "Final Draw",
-          "sequence": "Right+ 2 4",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
           "name": "Frosty",
           "sequence": "Left+ 3 2 1",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Frozen Over",
           "sequence": "Left+ 1 4 3",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
+        },
+        {
+          "name": "Угол · 2 бара · 595 урона",
+          "sequence": "D2 3 ~ DB3 AMP 2 3 ~ DB3 AMP3 2 124",
+          "buttons": 15,
+          "difficulty": "hard",
+          "damage": 595,
+          "meter": "2 бара",
+          "position": "угол",
+          "source": "https://mortalkombo.com/mk11/sub-zero/"
         }
       ],
       "fatalities": [
@@ -3956,40 +4316,50 @@
           "difficulty": "easy"
         },
         {
+          "name": "System Overload",
+          "sequence": "Left+ 3 1",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
           "name": "Eliminate All Humanity",
           "sequence": "1 2 1",
           "buttons": 3,
           "difficulty": "easy"
         },
         {
-          "name": "System Overload",
-          "sequence": "Left+ 3 1",
-          "buttons": 4,
-          "difficulty": "easy"
-        },
-        {
           "name": "No Escape",
           "sequence": "Right+ 3 2",
-          "buttons": 4,
+          "buttons": 3,
           "difficulty": "easy"
         },
         {
           "name": "Unstoppable Machine",
           "sequence": "Right+ 3 4",
+          "buttons": 3,
+          "difficulty": "easy"
+        },
+        {
+          "name": "Say Goodbye",
+          "sequence": "Right+ 2 1+ 3",
           "buttons": 4,
           "difficulty": "easy"
         },
         {
           "name": "Catastrophic Crash",
           "sequence": "Left+ 3 1 2",
-          "buttons": 5,
+          "buttons": 4,
           "difficulty": "easy"
         },
         {
-          "name": "Say Goodbye",
-          "sequence": "Right+ 2 1+ 3",
-          "buttons": 6,
-          "difficulty": "easy"
+          "name": "Средняя · 1 бар · 512 урона",
+          "sequence": "D2 B31 ~ DBF2 AMP FF B31 ~ DBF2",
+          "buttons": 14,
+          "difficulty": "hard",
+          "damage": 512,
+          "meter": "1 бар",
+          "position": "средняя",
+          "source": "https://mortalkombo.com/mk11/terminator/"
         }
       ],
       "fatalities": [

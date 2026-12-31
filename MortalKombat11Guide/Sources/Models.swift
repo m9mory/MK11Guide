@@ -21,6 +21,10 @@ struct Combo: Codable, Hashable, Identifiable {
     let sequence: String
     let buttons: Int
     let difficulty: String
+    let damage: Int?
+    let meter: String?
+    let position: String?
+    let source: String?
 
     var id: String { name + "|" + sequence }
 
@@ -130,17 +134,37 @@ enum ControllerPlatform: String, CaseIterable, Identifiable {
 enum InputNotation {
     static func display(_ sequence: String, for platform: ControllerPlatform) -> String {
         var result = sequence
+        let fatalBlowPlaceholder = "__FATAL_BLOW__"
+        result = result.replacingOccurrences(of: "\\bFB\\b", with: fatalBlowPlaceholder, options: [.regularExpression, .caseInsensitive])
+        for (notation, arrows) in [
+            ("DBF", "↓←→"), ("DF", "↓→"), ("DB", "↓←"), ("BF", "←→"), ("BD", "←↓"),
+            ("JF", "↗"), ("JB", "↖"), ("FF", "→→"), ("BB", "←←"), ("UU", "↑↑"), ("DD", "↓↓")
+        ] {
+            result = result.replacingOccurrences(of: notation, with: arrows, options: .caseInsensitive)
+        }
         for (word, arrow) in [("Right", "→"), ("Left", "←"), ("Up", "↑"), ("Down", "↓")] {
             result = result.replacingOccurrences(of: word, with: arrow, options: .caseInsensitive)
         }
-        for number in ["1", "2", "3", "4"] {
-            let pattern = "(?<![0-9])\(number)(?![0-9])"
+        for (direction, arrow) in [("F", "→"), ("B", "←"), ("U", "↑"), ("D", "↓")] {
             result = result.replacingOccurrences(
-                of: pattern,
-                with: platform.buttonLabel(for: number),
-                options: .regularExpression
+                of: "\(direction)(?=[1-4])",
+                with: arrow,
+                options: [.regularExpression, .caseInsensitive]
+            )
+            result = result.replacingOccurrences(
+                of: "(?<=[1-4])\(direction)(?=\\s|~|\\)|$)",
+                with: arrow,
+                options: [.regularExpression, .caseInsensitive]
             )
         }
+        for number in ["1", "2", "3", "4"] {
+            result = result.replacingOccurrences(
+                of: number,
+                with: platform.buttonLabel(for: number),
+                options: []
+            )
+        }
+        result = result.replacingOccurrences(of: fatalBlowPlaceholder, with: "FB")
         return result
     }
 }

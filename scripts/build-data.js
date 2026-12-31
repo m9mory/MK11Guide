@@ -9,6 +9,7 @@ const parsedDir = path.join(dataRoot);
 const scratchDir = dataRoot;
 
 const roster = JSON.parse(fs.readFileSync(path.join(scratchDir, 'roster.json'), 'utf8').replace(/^\uFEFF/, ''));
+const communityCombos = JSON.parse(fs.readFileSync(path.join(dataRoot, 'community-combos.json'), 'utf8'));
 
 const BTN_LABEL = {
   button_1: '1',
@@ -197,7 +198,8 @@ for (const entry of roster) {
   const kombo = cats['Kombo Attacks'] || [];
   const combos = kombo.map(m => {
     const seq = buildSequence(m.tokens);
-    const n = m.tokens.length;
+    // '+' joins simultaneous inputs; it is notation, not a separate input.
+    const n = m.tokens.filter(t => t !== 'plus' && t !== '+').length;
     return {
       name: cleanName(m.name),
       sequence: seq,
@@ -205,6 +207,18 @@ for (const entry of roster) {
       difficulty: difficultyFor(n),
     };
   });
+  for (const route of communityCombos[entry.slug] || []) {
+    combos.push({
+      name: route.name,
+      sequence: route.sequence,
+      buttons: route.buttons,
+      difficulty: route.difficulty || difficultyFor(route.buttons),
+      damage: route.damage,
+      meter: route.meter,
+      position: route.position,
+      source: route.source,
+    });
+  }
   combos.sort((a, b) => a.buttons - b.buttons);
 
   chars.push({
